@@ -1,7 +1,7 @@
 {
-  "id": "2f84891653",
-  "slug": "hc-andhra-pradesh-judgment-2f8489",
-  "status": "draft",
+  "id": "39157f4a04",
+  "slug": "hc-andhra-pradesh-judgment-39157f-2",
+  "status": "rejected",
   "title": "Judgment — High Court of Andhra Pradesh",
   "organization": "High Court of Andhra Pradesh",
   "sourceId": "hc-andhra-pradesh",
@@ -21,20 +21,21 @@
   },
   "howToApply": null,
   "links": {
-    "notification": "https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/tel/231118155332_tel.pdf",
+    "notification": "https://digi-services.aphc.ap.gov.in/eaphcr/docs/sci/eng/231121142131_eng.pdf",
     "official": "https://aphc.gov.in/",
     "apply": null
   },
   "timeline": [],
-  "foundAt": "2026-11-08T09:18:59.278Z",
-  "updatedAt": "2026-11-08T09:18:59.278Z",
+  "foundAt": "2026-11-08T13:36:09.234Z",
+  "updatedAt": "2026-11-08T13:36:09.234Z",
   "extraction": {
     "method": "link-only",
     "fields": [],
     "evidence": {},
     "reader": 2,
-    "error": "PDF not read (ETIMEDOUT: )",
+    "error": "PDF not read (timeout)",
     "tries": 3
   },
-  "review": "Only the link was read. Fill in the details from the official notification.\n(PDF not read (ETIMEDOUT: ))"
+  "notes": "Rejected automatically: unclear for 21+ days.",
+  "review": "Only the link was read. Fill in the details from the official notification.\n(PDF not read (getaddrinfo EAI_AGAIN digi-services.aphc.ap.gov.in))"
 }

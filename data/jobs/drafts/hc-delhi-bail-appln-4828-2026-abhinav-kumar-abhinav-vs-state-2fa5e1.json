@@ -1,0 +1,42 @@
+{
+  "id": "2fa5e12d26",
+  "slug": "hc-delhi-bail-appln-4828-2026-abhinav-kumar-abhinav-vs-state-2fa5e1",
+  "status": "draft",
+  "title": "BAIL Appln. - 4828/2026, Abhinav Kumar@abhinav Vs State (Govt. of NCT of Delhi), Judgment Date 27.11.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-09-24",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/58727112026BA48282026_132229.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-11-29T17:57:17.811Z",
+  "updatedAt": "2026-11-29T17:57:17.811Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 24.09.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 24.09.2026”"
+}
