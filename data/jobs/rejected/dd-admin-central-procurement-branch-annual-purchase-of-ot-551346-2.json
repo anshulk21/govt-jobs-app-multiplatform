@@ -1,0 +1,45 @@
+{
+  "id": "551346e44c",
+  "slug": "dd-admin-central-procurement-branch-annual-purchase-of-ot-551346-2",
+  "status": "rejected",
+  "title": "Central Procurement Branch: Annual Purchase of OT Materials for NAMO Hospital under Medical and Public Health Department, DNH for the year 2026-27",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-30",
+    "applyStart": null,
+    "lastDate": "2026-12-22",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/central-procurement-branch-annual-purchase-of-ot-materials-for-namo-hospital-under-medical-and-public-health-department-dnh-for-the-year-2026-27/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-11-30T13:54:42.650Z",
+  "updatedAt": "2026-11-30T13:54:42.650Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "End Date/Time 22-12-2026",
+      "dates.notification": "Dated: 30-11-2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “End Date/Time 22-12-2026”\n• Notification date: from “Dated: 30-11-2026”"
+}

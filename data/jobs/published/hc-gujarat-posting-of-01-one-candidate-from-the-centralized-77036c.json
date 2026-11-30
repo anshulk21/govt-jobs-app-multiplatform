@@ -1,0 +1,50 @@
+{
+  "id": "77036c86db",
+  "slug": "hc-gujarat-posting-of-01-one-candidate-from-the-centralized-77036c",
+  "status": "published",
+  "title": "Posting of 01 (One) Candidate from the Centralized Wait List dated 02/12/2025 vis-à-vis Recruitment to the Post of Gujarati Stenographer Grade III on the Establishment of the…",
+  "organization": "High Court of Gujarat",
+  "sourceId": "hc-gujarat",
+  "level": "state",
+  "state": "GJ",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-12-02",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/117_202425_2026_11_30_682.pdf",
+    "official": "https://gujarathighcourt.nic.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2025-12-02",
+      "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/117_202425_2026_11_30_682.pdf"
+    }
+  ],
+  "foundAt": "2026-11-30T13:54:42.650Z",
+  "updatedAt": "2026-11-30T14:13:51.648Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 02/12/2025"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 02/12/2025”",
+  "publishedAt": "2026-11-30T14:13:51.648Z"
+}

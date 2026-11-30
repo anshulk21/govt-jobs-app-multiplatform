@@ -1,0 +1,42 @@
+{
+  "id": "fcab101912",
+  "slug": "hc-madhya-pradesh-28-nov-2026-umashankar-tiwari-vs-south-fcab10",
+  "status": "draft",
+  "title": "UMASHANKAR TIWARI vs SOUTH EASTERN COAL FIELD LTD. - WP/41500/2026 Principal Seat Jabalpur",
+  "organization": "High Court of Madhya Pradesh",
+  "sourceId": "hc-madhya-pradesh",
+  "level": "state",
+  "state": "MP",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-03-28",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://mphc.gov.in/storage/upload/jabalpur/MPHCJB/2026/WP/41500/WP_41500_2026_FinalOrder_28-11-2026_digi.pdf",
+    "official": "https://mphc.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-11-30T13:54:42.650Z",
+  "updatedAt": "2026-11-30T13:54:42.650Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 28/03/2025"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 28/03/2025”"
+}

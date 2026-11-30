@@ -1,0 +1,42 @@
+{
+  "id": "026006b833",
+  "slug": "hc-manipur-notification-regarding-regular-sitting-of-026006",
+  "status": "draft",
+  "title": "Notification regarding regular sitting of division and single bench constitute w.e.f. 01.12.2026.",
+  "organization": "High Court of Manipur",
+  "sourceId": "hc-manipur",
+  "level": "state",
+  "state": "MN",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-08-07",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hcmimphal.nic.in/Documents/bench%20constitute%2030-11-2026.pdf",
+    "official": "https://hcmimphal.nic.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-11-30T13:54:42.650Z",
+  "updatedAt": "2026-11-30T13:54:42.650Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 7th August, 2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 7th August, 2026”"
+}
