@@ -1,0 +1,53 @@
+{
+  "id": "f7662ef88d",
+  "slug": "goa-gssc-notice-reg-cbt-ii-on-20-12-2026-for-various-posts-f7662e",
+  "status": "published",
+  "title": "Notice reg. CBT-II on 20.12.2026 - for various posts - Advertisement No. 2 of Year 2026(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": 4,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-02-20",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/whats-new/notice-reg-cbt-ii-on-20-12-2026-for-various-posts-advt-no-2-year-2026.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-02-20",
+      "url": "https://gssc.goa.gov.in/docs/whats-new/notice-reg-cbt-ii-on-20-12-2026-for-various-posts-advt-no-2-year-2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-02T02:52:40.513Z",
+  "updatedAt": "2026-12-02T03:11:46.102Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "vacancies"
+    ],
+    "evidence": {
+      "dates.notification": "dated 20/02/2026",
+      "vacancies": "Number of Posts 4"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 20/02/2026”\n• Vacancies: from “Number of Posts 4”",
+  "publishedAt": "2026-12-02T03:11:46.102Z"
+}

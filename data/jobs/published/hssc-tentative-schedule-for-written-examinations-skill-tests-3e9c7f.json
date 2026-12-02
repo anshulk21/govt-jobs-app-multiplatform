@@ -1,0 +1,52 @@
+{
+  "id": "3e9c7fe5c6",
+  "slug": "hssc-tentative-schedule-for-written-examinations-skill-tests-3e9c7f",
+  "status": "published",
+  "title": "Tentative schedule for written examinations/skill tests for various posts as advertised in Advt. No. 12/2024, 02/2026, 03/2026, 04/2026 & 05/2026",
+  "organization": "Haryana Staff Selection Commission (also Haryana Police)",
+  "sourceId": "hssc",
+  "level": "state",
+  "state": "HR",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-01",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": "2027-01-16"
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
+    "official": "https://hssc.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-01",
+      "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice"
+    }
+  ],
+  "foundAt": "2026-12-02T02:52:40.513Z",
+  "updatedAt": "2026-12-02T03:11:46.102Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.exam",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.exam": "Date of Written Exam 8 Junior Engineer (Horticulture) 16-01-2027",
+      "dates.notification": "Dated: 01/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Exam date: from “Date of Written Exam 8 Junior Engineer (Horticulture) 16-01-2027”\n• Notification date: from “Dated: 01/12/2026”",
+  "publishedAt": "2026-12-02T03:11:46.102Z"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "b0b4c889cb",
+  "slug": "hc-delhi-crl-m-c-8398-2026-nidhi-sachdeva-vs-state-nct-of-b0b4c8",
+  "status": "draft",
+  "title": "Crl.m.c. - 8398/2026, Nidhi Sachdeva Vs State (NCT of Delhi) & ORS., Judgment Date 01.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-24",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/60801122026CRLMM83982026_173420.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-02T02:52:40.513Z",
+  "updatedAt": "2026-12-02T02:52:40.513Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 24.10.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 24.10.2026”"
+}

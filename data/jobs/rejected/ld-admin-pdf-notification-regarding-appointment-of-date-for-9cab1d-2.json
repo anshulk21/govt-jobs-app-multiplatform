@@ -1,0 +1,43 @@
+{
+  "id": "9cab1d96fe",
+  "slug": "ld-admin-pdf-notification-regarding-appointment-of-date-for-9cab1d-2",
+  "status": "rejected",
+  "title": "Notification regarding appointment of date for commencement of Lakshadweep Excise Regulation, 2026 (Gazette Vol.LXII No.74)",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-30",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/12/17961271577591.pdf",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-02T02:52:40.513Z",
+  "updatedAt": "2026-12-02T02:52:40.513Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated:30.11.2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated:30.11.2026”"
+}

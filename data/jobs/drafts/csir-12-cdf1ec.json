@@ -1,0 +1,42 @@
+{
+  "id": "cdf1ec9628",
+  "slug": "csir-12-cdf1ec",
+  "status": "draft",
+  "title": "पारंपरिक ज्ञान, बौद्धिक संपदा अधिकारों और लोगों के अधिकारों पर आईकेएस-टीकेडीएल की 12वीं कार्यशाला।",
+  "organization": "CSIR",
+  "sourceId": "csir",
+  "level": "central",
+  "state": null,
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": "2026-12-10",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.csir.res.in/sites/default/files/2026-12/12th_csir_tkdl_iks_workshop_dec_2026.pdf",
+    "official": "https://www.csir.res.in/hi",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-02T02:52:40.513Z",
+  "updatedAt": "2026-12-02T02:52:40.513Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.lastDate": "Registration closes: 10 December 2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Registration closes: 10 December 2026”"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "8e26182076",
+  "slug": "nta-inviting-online-applications-for-empanelment-of-8e2618",
+  "status": "published",
+  "title": "Inviting Online Applications for Empanelment of Invigilators for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg.",
+  "organization": "National Testing Agency",
+  "sourceId": "nta",
+  "level": "central",
+  "state": null,
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": "2026-12-29",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://nta.ac.in/Download/Notice/Notice_20261130194632.pdf",
+    "official": "https://nta.ac.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261130194632.pdf"
+    }
+  ],
+  "foundAt": "2026-12-02T02:52:40.513Z",
+  "updatedAt": "2026-12-02T03:11:46.102Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date for Submission 29th December 2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last Date for Submission 29th December 2026”",
+  "publishedAt": "2026-12-02T03:11:46.102Z"
+}

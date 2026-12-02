@@ -1,0 +1,59 @@
+{
+  "id": "36c9622e55",
+  "slug": "pb-pspcl-notification-for-selection-of-candidates-for-36c962",
+  "status": "published",
+  "title": "Notification for selection of candidates for Apprenticeship in Lineman Trade for the Session 2026-27",
+  "organization": "Punjab State Power Corporation Ltd",
+  "sourceId": "pb-pspcl",
+  "level": "state",
+  "state": "PB",
+  "category": "Electricity",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "10th",
+    "iti"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-30",
+    "applyStart": "2026-12-01",
+    "lastDate": "2026-12-29",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27FinalwithAnnexure-A-01_12_2026_12_19_32.pdf",
+    "official": "https://www.pspcl.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-11-30",
+      "url": "https://home.pspcl.in/LatestNewsDoc/Advertisement2026-27FinalwithAnnexure-A-01_12_2026_12_19_32.pdf"
+    }
+  ],
+  "foundAt": "2026-12-02T02:52:40.513Z",
+  "updatedAt": "2026-12-02T03:11:46.102Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart",
+      "dates.notification",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date of online registration/submission of application 29.12.2026",
+      "dates.applyStart": "Start date of online registration/submission of application and fees Deposit 01.12.2026",
+      "dates.notification": "Dated: 30.11.2026",
+      "qualifications": "Eligibility Criteria i) Essential Qualification: Candidate must have done ITI in WIREMAN or ELECTRICIAN Trade upto last date of Submission/Registration of online application (Certificate should be duly issued by NCVT/SCVT). ii) Knowledge/Qu"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last date of online registration/submission of application 29.12.2026”\n• Apply from: from “Start date of online registration/submission of application and fees Deposit 01.12.2026”\n• Notification date: from “Dated: 30.11.2026”\n• Qualification: from “Eligibility Criteria i) Essential Qualification: Candidate must have done ITI in WIREMAN or ELECTRICIAN Trade upto last date of Submission/Registration of online application (Certificate should be duly issued by NCVT/SCVT). ii) Knowledge/Qu”",
+  "publishedAt": "2026-12-02T03:11:46.102Z"
+}
