@@ -1,0 +1,44 @@
+{
+  "id": "6f1458fd64",
+  "slug": "goa-gssc-notice-reg-cbt-ii-on-20-12-2026-round-forester-and-6f1458",
+  "status": "draft",
+  "title": "Notice reg. CBT-II on 20.12.2026 - Round Forester and Forest Guard(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": 23,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-02-20",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/whats-new/notice-reg-cbt-ii-on-20-12-2026-round-forester-forest-guard.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-03T02:33:15.737Z",
+  "updatedAt": "2026-12-03T02:33:15.737Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "vacancies"
+    ],
+    "evidence": {
+      "dates.notification": "dated 20/02/2026",
+      "vacancies": "Number of Posts 23"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 20/02/2026”\n• Vacancies: from “Number of Posts 23”"
+}

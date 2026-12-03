@@ -1,0 +1,45 @@
+{
+  "id": "aab7576589",
+  "slug": "dd-admin-central-procurement-branch-annual-purchase-of-aab757-2",
+  "status": "rejected",
+  "title": "Central Procurement Branch: Annual Purchase of Surgical Materials for NAMO Hospital under Medical & Public Health Department, D&NH for the Year 2026-27",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-01",
+    "applyStart": null,
+    "lastDate": "2026-12-23",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/central-procurement-branch-annual-purchase-of-surgical-materials-for-namo-hospital-under-medical-public-health-department-dnh-for-the-year-2026-27/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-03T02:33:15.737Z",
+  "updatedAt": "2026-12-03T02:33:15.737Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "End Date/Time 23-12-2026",
+      "dates.notification": "Dated: 01-12-2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “End Date/Time 23-12-2026”\n• Notification date: from “Dated: 01-12-2026”"
+}

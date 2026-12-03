@@ -1,0 +1,50 @@
+{
+  "id": "82d69c8ecd",
+  "slug": "dsssb-notice-no-1678-release-of-marks-and-calling-of-e-82d69c",
+  "status": "published",
+  "title": "Notice No. 1678 Release of marks and calling of e-dossier to the post of Mason under Post Code 21/25 in NDMC Date: 02-12-2026 View",
+  "organization": "Delhi Subordinate Services Selection Board",
+  "sourceId": "dsssb",
+  "level": "ut",
+  "state": "DL",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": 58,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://dsssb.delhi.gov.in/dsssb/notice-no-1678release-marks-and-calling-e-dossier-post-mason-under-post-code-2125-ndmc",
+    "official": "https://dsssb.delhi.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://dsssb.delhi.gov.in/dsssb/notice-no-1678release-marks-and-calling-e-dossier-post-mason-under-post-code-2125-ndmc"
+    }
+  ],
+  "foundAt": "2026-12-03T02:33:15.737Z",
+  "updatedAt": "2026-12-03T02:42:10.087Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "vacancies"
+    ],
+    "evidence": {
+      "vacancies": "58 vacancies"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Vacancies: from “58 vacancies”",
+  "publishedAt": "2026-12-03T02:42:10.087Z"
+}
