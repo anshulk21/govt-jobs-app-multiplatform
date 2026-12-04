@@ -1,0 +1,51 @@
+{
+  "id": "923c2f52d1",
+  "slug": "npsc-guidelines-for-conducting-speed-test-for-stenographers-923c2f",
+  "status": "published",
+  "title": "Guidelines for Conducting Speed Test for Stenographers New",
+  "organization": "Nagaland Public Service Commission",
+  "sourceId": "npsc",
+  "level": "state",
+  "state": "NL",
+  "category": "PSC",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-04",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://npsc.nagaland.gov.in/notification/179636606193161",
+    "official": "https://npsc.nagaland.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-04",
+      "url": "https://npsc.nagaland.gov.in/notification/179636606193161"
+    }
+  ],
+  "foundAt": "2026-12-04T14:59:06.321Z",
+  "updatedAt": "2026-12-04T15:10:04.504Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated : 4 December 2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Notification date: from “dated : 4 December 2026”",
+  "publishedAt": "2026-12-04T15:10:04.504Z"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ec307c9d97",
+  "slug": "dd-admin-the-dean-namo-meri-d-nh-rate-for-physiotherapy-ec307c-2",
+  "status": "rejected",
+  "title": "The DEAN, NAMO (MERI) D&NH: Rate for Physiotherapy Books for NAMO Allied Health Sciences under Medical & Health Services, D&NH.",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-04",
+    "applyStart": null,
+    "lastDate": "2026-12-14",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/the-dean-namo-meri-dnh-rate-for-physiotherapy-books-for-namo-allied-health-sciences-under-medical-health-services-dnh/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-04T14:59:06.321Z",
+  "updatedAt": "2026-12-04T14:59:06.321Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date: 14/12/2026",
+      "dates.notification": "Date of publication: 04/12/2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last date: 14/12/2026”\n• Notification date: from “Date of publication: 04/12/2026”"
+}

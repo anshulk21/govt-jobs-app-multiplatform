@@ -1,5 +1,5 @@
 {
-  "runCount": 358,
+  "runCount": 359,
   "sources": {
     "aai": {
       "consecutiveFailures": 141,
@@ -19,8 +19,8 @@
     "aiims-exams": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 1
     },
     "ap-health": {
@@ -30,10 +30,10 @@
       "lastError": "timeout"
     },
     "ap-slprb": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastError": "getaddrinfo EAI_AGAIN slprb.ap.gov.in"
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastError": "timeout"
     },
     "ap-teacher": {
       "consecutiveFailures": 122,
@@ -50,37 +50,37 @@
       "lastError": "ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR: 407ED25C6D7B0000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:918:SSL alert number 80\n"
     },
     "appsc": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastError": "getaddrinfo EAI_AGAIN psc.ap.gov.in"
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastError": "timeout"
     },
     "appsc-arunachal": {
-      "consecutiveFailures": 335,
+      "consecutiveFailures": 336,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-10-23T00:26:27.709Z",
       "lastLinkCount": 6,
       "lastError": "timeout"
     },
     "apsc": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "ar-apssb": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 19
     },
     "ar-police": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 25
     },
     "ar-power": {
@@ -117,14 +117,14 @@
     "as-slprb": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 80
     },
     "assam-rifles": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "bank-of-baroda": {
@@ -172,15 +172,15 @@
     "bpsc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 10
     },
     "br-bpssc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 155
     },
     "br-bsphcl": {
@@ -200,8 +200,8 @@
     "br-csbc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 205
     },
     "br-shsb": {
@@ -211,16 +211,16 @@
       "lastError": "HTTP 404"
     },
     "bsf": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "HTTP 403"
     },
     "bssc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 1
     },
     "canara-bank": {
@@ -247,41 +247,41 @@
       "lastError": "timeout"
     },
     "cg-police": {
-      "consecutiveFailures": 357,
+      "consecutiveFailures": 358,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastError": "timeout"
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 164.100.131.78:443, 103.191.170.66:443, timeout: 30000ms)"
     },
     "cg-vyapam": {
-      "consecutiveFailures": 357,
+      "consecutiveFailures": 358,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastError": "timeout"
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted addresses: 164.100.131.254:443, 103.191.170.86:443, timeout: 30000ms)"
     },
     "cgpsc": {
-      "consecutiveFailures": 357,
+      "consecutiveFailures": 358,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "ch-admin": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 10
     },
     "ch-police": {
       "consecutiveFailures": 0,
-      "emptyRuns": 356,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "emptyRuns": 357,
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 0
     },
     "cisf": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "coal-india": {
@@ -306,9 +306,9 @@
       "lastLinkCount": 19
     },
     "crpf": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "csir": {
@@ -328,9 +328,9 @@
     "dd-admin": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
-      "lastLinkCount": 12
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
+      "lastLinkCount": 13
     },
     "dl-police": {
       "consecutiveFailures": 0,
@@ -354,9 +354,9 @@
     "dsssb": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
-      "lastLinkCount": 45
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
+      "lastLinkCount": 44
     },
     "ecil": {
       "consecutiveFailures": 173,
@@ -365,9 +365,9 @@
       "lastError": "robots.txt disallows this page"
     },
     "employment-news": {
-      "consecutiveFailures": 24,
+      "consecutiveFailures": 25,
       "emptyRuns": 302,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-11-22T11:53:45.854Z",
       "lastLinkCount": 0,
       "lastError": "timeout"
@@ -379,9 +379,9 @@
       "lastError": "HTTP 403"
     },
     "esic": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "exim-bank": {
@@ -412,11 +412,12 @@
       "lastError": "HTTP 403"
     },
     "ga-police": {
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-12-04T04:46:21.312Z",
-      "lastLinkCount": 24
+      "lastLinkCount": 24,
+      "lastError": "timeout"
     },
     "ga-teacher": {
       "consecutiveFailures": 173,
@@ -451,9 +452,9 @@
       "lastError": "timeout"
     },
     "gj-ojas": {
-      "consecutiveFailures": 357,
+      "consecutiveFailures": 358,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "ETIMEDOUT: "
     },
     "gj-teacher": {
@@ -474,20 +475,20 @@
     "goa-gssc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 63
     },
     "gpsc-goa": {
-      "consecutiveFailures": 357,
+      "consecutiveFailures": 358,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "HTTP 403"
     },
     "gpsc-gujarat": {
-      "consecutiveFailures": 357,
+      "consecutiveFailures": 358,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "ETIMEDOUT: "
     },
     "grse": {
@@ -498,9 +499,9 @@
       "lastLinkCount": 147
     },
     "gsssb": {
-      "consecutiveFailures": 357,
+      "consecutiveFailures": 358,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "ETIMEDOUT: "
     },
     "hal": {
@@ -693,11 +694,12 @@
       "lastLinkCount": 0
     },
     "hp-rca": {
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "emptyRuns": 105,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-12-04T04:46:21.312Z",
-      "lastLinkCount": 0
+      "lastLinkCount": 0,
+      "lastError": "timeout"
     },
     "hpcl": {
       "consecutiveFailures": 173,
@@ -706,16 +708,17 @@
       "lastError": "HTTP 403"
     },
     "hppsc": {
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-12-04T04:46:21.312Z",
-      "lastLinkCount": 4
+      "lastLinkCount": 4,
+      "lastError": "timeout"
     },
     "hpsc": {
-      "consecutiveFailures": 357,
+      "consecutiveFailures": 358,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "hr-bseh": {
@@ -742,20 +745,20 @@
     "hssc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 16
     },
     "iaf-afcat": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "getaddrinfo ENOTFOUND afcat.cdac.in"
     },
     "iaf-agniveer": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "getaddrinfo ENOTFOUND agnipathvayu.cdac.in"
     },
     "iaf-careers": {
@@ -767,8 +770,8 @@
     "ibps": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 12
     },
     "icmr": {
@@ -786,9 +789,9 @@
       "lastLinkCount": 82
     },
     "indian-army": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "indian-bank": {
@@ -799,9 +802,9 @@
       "lastLinkCount": 0
     },
     "indian-navy": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "indiapost": {
@@ -814,8 +817,8 @@
     "indiapost-gds": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 153
     },
     "iocl": {
@@ -839,9 +842,9 @@
       "lastLinkCount": 17
     },
     "itbp": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "jh-health": {
@@ -858,45 +861,45 @@
       "lastLinkCount": 17
     },
     "jh-police": {
-      "consecutiveFailures": 247,
+      "consecutiveFailures": 248,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-10-30T06:26:25.362Z",
       "lastLinkCount": 4,
       "lastError": "timeout"
     },
     "jk-police": {
-      "consecutiveFailures": 356,
+      "consecutiveFailures": 357,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "jkpsc": {
-      "consecutiveFailures": 356,
+      "consecutiveFailures": 357,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "jkssb": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 5
     },
     "jpsc": {
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-12-03T02:40:51.075Z",
       "lastLinkCount": 54,
       "lastError": "timeout"
     },
     "jssc": {
-      "consecutiveFailures": 356,
+      "consecutiveFailures": 357,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: jssc.jharkhand.gov.in:443, timeout: 30000ms)"
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastError": "timeout"
     },
     "ka-health": {
       "consecutiveFailures": 173,
@@ -905,9 +908,9 @@
       "lastError": "timeout"
     },
     "ka-kea": {
-      "consecutiveFailures": 356,
+      "consecutiveFailures": 357,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "ka-kptcl": {
@@ -917,9 +920,9 @@
       "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: kptcl.karnataka.gov.in:443, timeout: 30000ms)"
     },
     "ka-police": {
-      "consecutiveFailures": 356,
+      "consecutiveFailures": 357,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "ka-school-education": {
@@ -931,9 +934,9 @@
     "kerala-psc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
-      "lastLinkCount": 17
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
+      "lastLinkCount": 14
     },
     "kl-kseb": {
       "consecutiveFailures": 177,
@@ -949,31 +952,31 @@
       "lastLinkCount": 1
     },
     "kpsc": {
-      "consecutiveFailures": 356,
+      "consecutiveFailures": 357,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "Response does not match the HTTP/1.1 protocol (Invalid header token)"
     },
     "kvs": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 34
     },
     "la-admin": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 8
     },
     "ld-admin": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
-      "lastLinkCount": 12
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
+      "lastLinkCount": 13
     },
     "lic": {
       "consecutiveFailures": 0,
@@ -1006,8 +1009,8 @@
     "mh-police": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 37
     },
     "mh-teacher": {
@@ -1026,8 +1029,8 @@
     "ml-police": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 8
     },
     "ml-power": {
@@ -1045,17 +1048,17 @@
       "lastLinkCount": 23
     },
     "mn-police": {
-      "consecutiveFailures": 32,
+      "consecutiveFailures": 33,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-11-20T06:36:57.688Z",
       "lastLinkCount": 4,
-      "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: manipurpolice.gov.in:443, timeout: 30000ms)"
+      "lastError": "timeout"
     },
     "mp-esb": {
-      "consecutiveFailures": 355,
+      "consecutiveFailures": 356,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "mp-mppgcl": {
@@ -1071,36 +1074,36 @@
       "lastError": "timeout"
     },
     "mppsc": {
-      "consecutiveFailures": 355,
+      "consecutiveFailures": 356,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "mpsc": {
       "consecutiveFailures": 0,
-      "emptyRuns": 355,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "emptyRuns": 356,
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 0
     },
     "mpsc-manipur": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 32
     },
     "mpsc-meghalaya": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 614
     },
     "mpsc-mizoram": {
-      "consecutiveFailures": 269,
+      "consecutiveFailures": 270,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-10-28T06:26:22.530Z",
       "lastLinkCount": 62,
       "lastError": "HTTP 403"
@@ -1114,9 +1117,9 @@
       "lastError": "HTTP 403"
     },
     "mz-police": {
-      "consecutiveFailures": 269,
+      "consecutiveFailures": 270,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-10-28T06:26:22.530Z",
       "lastLinkCount": 7,
       "lastError": "HTTP 403"
@@ -1186,17 +1189,18 @@
       "lastLinkCount": 3
     },
     "nl-nssb": {
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-12-04T04:46:21.312Z",
-      "lastLinkCount": 13
+      "lastLinkCount": 13,
+      "lastError": "timeout"
     },
     "nl-police": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 7
     },
     "nlc": {
@@ -1221,8 +1225,8 @@
     "npsc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 9
     },
     "nta": {
@@ -1240,9 +1244,9 @@
       "lastLinkCount": 3
     },
     "nvs": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "ETIMEDOUT: "
     },
     "od-health": {
@@ -1259,10 +1263,10 @@
       "lastLinkCount": 7
     },
     "od-police": {
-      "consecutiveFailures": 355,
+      "consecutiveFailures": 356,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: odishapolice.gov.in:443, timeout: 30000ms)"
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastError": "timeout"
     },
     "od-teacher": {
       "consecutiveFailures": 173,
@@ -1287,22 +1291,22 @@
     "opsc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 6
     },
     "ossc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 8
     },
     "osssc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 5
     },
     "pb-health": {
@@ -1312,9 +1316,9 @@
       "lastError": "timeout"
     },
     "pb-police": {
-      "consecutiveFailures": 350,
+      "consecutiveFailures": 351,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "pb-pspcl": {
@@ -1344,29 +1348,29 @@
       "lastLinkCount": 5
     },
     "ppsc": {
-      "consecutiveFailures": 355,
+      "consecutiveFailures": 356,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "psssb": {
-      "consecutiveFailures": 354,
+      "consecutiveFailures": 355,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "py-admin": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 6
     },
     "rbi-careers": {
       "consecutiveFailures": 0,
-      "emptyRuns": 357,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "emptyRuns": 358,
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 0
     },
     "rites": {
@@ -1391,16 +1395,16 @@
       "lastError": "timeout"
     },
     "rj-police": {
-      "consecutiveFailures": 338,
+      "consecutiveFailures": 339,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "rj-recruitment": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 5
     },
     "rj-teacher": {
@@ -1412,9 +1416,9 @@
       "lastError": "timeout"
     },
     "rpsc": {
-      "consecutiveFailures": 339,
+      "consecutiveFailures": 340,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "ETIMEDOUT: "
     },
     "rrb-ahmedabad": {
@@ -1430,9 +1434,9 @@
       "lastError": "timeout"
     },
     "rrb-apply": {
-      "consecutiveFailures": 358,
+      "consecutiveFailures": 359,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "HTTP 404"
     },
     "rrb-bengaluru": {
@@ -1669,9 +1673,9 @@
       "lastLinkCount": 530
     },
     "rssb": {
-      "consecutiveFailures": 339,
+      "consecutiveFailures": 340,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "sail": {
@@ -1682,9 +1686,9 @@
       "lastLinkCount": 20
     },
     "sbi-careers": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-11-29T18:14:56.512Z",
       "lastLinkCount": 17,
       "lastError": "ETIMEDOUT: "
@@ -1704,24 +1708,24 @@
       "lastLinkCount": 3
     },
     "spsc-sikkim": {
-      "consecutiveFailures": 330,
+      "consecutiveFailures": 331,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastError": "timeout"
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: spscskm.gov.in:443, timeout: 30000ms)"
     },
     "ssb": {
-      "consecutiveFailures": 271,
+      "consecutiveFailures": 272,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-10-28T03:26:41.422Z",
       "lastLinkCount": 12,
       "lastError": "robots.txt disallows this page"
     },
     "ssc": {
       "consecutiveFailures": 0,
-      "emptyRuns": 358,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
-      "lastOkAt": "2026-12-04T04:46:21.312Z",
+      "emptyRuns": 359,
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 0
     },
     "tg-mhsrb": {
@@ -1733,9 +1737,9 @@
     },
     "tg-police": {
       "consecutiveFailures": 0,
-      "emptyRuns": 297,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
-      "lastOkAt": "2026-12-03T02:40:51.075Z",
+      "emptyRuns": 298,
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 0
     },
     "tg-power": {
@@ -1751,9 +1755,9 @@
       "lastError": "read ECONNRESET"
     },
     "tgpsc": {
-      "consecutiveFailures": 2,
+      "consecutiveFailures": 3,
       "emptyRuns": 2,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-11-30T14:12:25.547Z",
       "lastLinkCount": 0,
       "lastError": "HTTP 403"
@@ -1782,20 +1786,20 @@
     "tnpsc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
-      "lastOkAt": "2026-12-03T02:40:51.075Z",
-      "lastLinkCount": 36
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
+      "lastLinkCount": 37
     },
     "tnusrb": {
-      "consecutiveFailures": 297,
+      "consecutiveFailures": 298,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "tpsc": {
-      "consecutiveFailures": 249,
+      "consecutiveFailures": 250,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "tr-health": {
@@ -1837,9 +1841,9 @@
       "lastLinkCount": 78
     },
     "uk-police": {
-      "consecutiveFailures": 194,
+      "consecutiveFailures": 195,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "uk-teacher": {
@@ -1856,16 +1860,16 @@
       "lastError": "timeout"
     },
     "ukpsc": {
-      "consecutiveFailures": 205,
+      "consecutiveFailures": 206,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
-      "lastError": "UND_ERR_CONNECT_TIMEOUT: Connect Timeout Error (attempted address: psc.uk.gov.in:443, timeout: 30000ms)"
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastError": "timeout"
     },
     "uksssc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
-      "lastOkAt": "2026-12-03T02:40:51.075Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 28
     },
     "union-bank": {
@@ -1898,29 +1902,29 @@
     "uppbpb": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
-      "lastOkAt": "2026-12-03T02:40:51.075Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 8
     },
     "uppsc": {
       "consecutiveFailures": 0,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
-      "lastOkAt": "2026-12-03T02:40:51.075Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
+      "lastOkAt": "2026-12-04T15:07:56.572Z",
       "lastLinkCount": 57
     },
     "upsc": {
-      "consecutiveFailures": 31,
+      "consecutiveFailures": 32,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-04T04:46:21.312Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastOkAt": "2026-11-20T09:26:32.883Z",
       "lastLinkCount": 29,
       "lastError": "HTTP 403"
     },
     "upsssc": {
-      "consecutiveFailures": 186,
+      "consecutiveFailures": 187,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "wb-hrb": {
@@ -1930,9 +1934,9 @@
       "lastError": "HTTP 526"
     },
     "wb-prb": {
-      "consecutiveFailures": 179,
+      "consecutiveFailures": 180,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "wb-wbsedcl": {
@@ -1943,9 +1947,9 @@
       "lastLinkCount": 0
     },
     "wbpsc": {
-      "consecutiveFailures": 179,
+      "consecutiveFailures": 180,
       "emptyRuns": 0,
-      "lastCheckedAt": "2026-12-03T02:40:51.075Z",
+      "lastCheckedAt": "2026-12-04T15:07:56.572Z",
       "lastError": "timeout"
     },
     "wbssc": {
@@ -1956,5 +1960,5 @@
       "lastLinkCount": 31
     }
   },
-  "lastRunAt": "2026-12-04T04:46:21.312Z"
+  "lastRunAt": "2026-12-04T15:07:56.572Z"
 }
