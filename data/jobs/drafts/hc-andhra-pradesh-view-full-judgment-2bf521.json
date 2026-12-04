@@ -1,0 +1,45 @@
+{
+  "id": "2bf52157e5",
+  "slug": "hc-andhra-pradesh-view-full-judgment-2bf521",
+  "status": "draft",
+  "title": "Full Judgment — High Court of Andhra Pradesh",
+  "organization": "High Court of Andhra Pradesh",
+  "sourceId": "hc-andhra-pradesh",
+  "level": "state",
+  "state": "AP",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "12th",
+    "law"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://aphc.gov.in/docs/imp_judgements/990715a4e2df7bceab69d42517bc29d1.pdf",
+    "official": "https://aphc.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-04T22:34:26.628Z",
+  "updatedAt": "2026-12-04T22:34:26.628Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "qualifications"
+    ],
+    "evidence": {
+      "qualifications": "qualification for enrolment as an advocate and, for that purpose, visit and inspect universities. 4. Chapter III of the Advocates Act pertains to the admission and enrolment of advocates. Section 17 mandates the SBCs to prepare and maintai"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Qualification: from “qualification for enrolment as an advocate and, for that purpose, visit and inspect universities. 4. Chapter III of the Advocates Act pertains to the admission and enrolment of advocates. Section 17 mandates the SBCs to prepare and maintai”"
+}

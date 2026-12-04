@@ -1,0 +1,56 @@
+{
+  "id": "3f6a65b0e6",
+  "slug": "exim-bank-addendum-2-to-advertisement-no-hrm-mt-m-2026-27-05-3f6a65",
+  "status": "published",
+  "title": "Addendum (2) to Advertisement No. Hrm/Mt/M/2026-27/05",
+  "organization": "Exim Bank — Careers",
+  "sourceId": "exim-bank",
+  "level": "central",
+  "state": null,
+  "category": "Bank",
+  "postName": null,
+  "vacancies": 2,
+  "qualifications": [
+    "postgraduate",
+    "law"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%282%29.pdf",
+    "official": "https://www.eximbankindia.in/careers",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://www.eximbankindia.in/sites/default/files/2026-12/Addendum%20%282%29.pdf"
+    }
+  ],
+  "foundAt": "2026-12-04T22:34:26.628Z",
+  "updatedAt": "2026-12-04T22:54:49.435Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "vacancies",
+      "qualifications"
+    ],
+    "evidence": {
+      "vacancies": "Total No. of posts – 2",
+      "qualifications": "Eligibility criteria for the positions Management Trainee (Compliance) and Manager (Compliance) are to be read as under: Positions Essential Academic Qualifications/ Experience Management Trainee ( Compliance) (Total No. of posts – 2) (i) A"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Vacancies: from “Total No. of posts – 2”\n• Qualification: from “Eligibility criteria for the positions Management Trainee (Compliance) and Manager (Compliance) are to be read as under: Positions Essential Academic Qualifications/ Experience Management Trainee ( Compliance) (Total No. of posts – 2) (i) A”",
+  "publishedAt": "2026-12-04T22:54:49.435Z"
+}

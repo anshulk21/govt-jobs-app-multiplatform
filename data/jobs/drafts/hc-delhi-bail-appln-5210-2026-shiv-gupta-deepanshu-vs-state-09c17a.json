@@ -1,0 +1,42 @@
+{
+  "id": "09c17aecd8",
+  "slug": "hc-delhi-bail-appln-5210-2026-shiv-gupta-deepanshu-vs-state-09c17a",
+  "status": "draft",
+  "title": "BAIL Appln. - 5210/2026, SHIV Gupta @ Deepanshu Vs State (Govt. of NCT of Delhi) & ANR., Judgment Date 04.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-08-06",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/60804122026BA52102026_173900.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-04T22:34:26.628Z",
+  "updatedAt": "2026-12-04T22:34:26.628Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 06.08.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 06.08.2026”"
+}
