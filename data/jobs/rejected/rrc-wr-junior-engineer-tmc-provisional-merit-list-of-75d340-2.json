@@ -1,0 +1,43 @@
+{
+  "id": "75d3408167",
+  "slug": "rrc-wr-junior-engineer-tmc-provisional-merit-list-of-75d340-2",
+  "status": "rejected",
+  "title": "Junior Engineer (TMC) – Provisional Merit List of Employees Qualified for Document Verification",
+  "organization": "RRC Western Railway (Mumbai)",
+  "sourceId": "rrc-wr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-01-08",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrc-wr.com/rrwc/Files/1c738696-5ef5-4f01-98d2-c258c0dc9912.pdf",
+    "official": "https://www.rrc-wr.com/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-04T04:28:58.876Z",
+  "updatedAt": "2026-12-04T04:28:58.876Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 08-01-2025"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: old notice (newest date mentioned: 2025-01-08).",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 08-01-2025”"
+}

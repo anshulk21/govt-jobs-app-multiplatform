@@ -1,0 +1,56 @@
+{
+  "id": "d5d5dff63a",
+  "slug": "sail-bokaro-steel-plant-result-of-the-walk-in-interview-held-d5d5df",
+  "status": "published",
+  "title": "Bokaro Steel Plant: Result of the 'Walk-in-Interview' held on 12/11/2026 for Engagement of Consultants (Doctors in Medical Discipline) against Advertisement No. BSL/R-C/2026-09.",
+  "organization": "SAIL — Careers",
+  "sourceId": "sail",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-27",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News%20&%20Jobs_02122026_171618.pdf",
+    "official": "https://sailcareers.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-10-27",
+      "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News%20&%20Jobs_02122026_171618.pdf"
+    },
+    {
+      "stage": "result",
+      "date": "2026-12-04",
+      "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BSP_News%20&%20Jobs_02122026_171618.pdf"
+    }
+  ],
+  "foundAt": "2026-12-04T04:28:58.876Z",
+  "updatedAt": "2026-12-04T04:47:53.484Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated 27.10.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated 27.10.2026”",
+  "publishedAt": "2026-12-04T04:47:53.484Z"
+}

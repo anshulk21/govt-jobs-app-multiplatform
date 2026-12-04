@@ -1,0 +1,51 @@
+{
+  "id": "040dcd1240",
+  "slug": "npsc-routine-for-stenographer-examination-2026-new-040dcd",
+  "status": "published",
+  "title": "Routine for Stenographer Examination 2026 New",
+  "organization": "Nagaland Public Service Commission",
+  "sourceId": "npsc",
+  "level": "state",
+  "state": "NL",
+  "category": "PSC",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-03",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://npsc.nagaland.gov.in/routines/179628636652917",
+    "official": "https://npsc.nagaland.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-03",
+      "url": "https://npsc.nagaland.gov.in/routines/179628636652917"
+    }
+  ],
+  "foundAt": "2026-12-04T04:28:58.876Z",
+  "updatedAt": "2026-12-04T04:47:53.484Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated : 3 December 2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Notification date: from “dated : 3 December 2026”",
+  "publishedAt": "2026-12-04T04:47:53.484Z"
+}

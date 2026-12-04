@@ -1,0 +1,42 @@
+{
+  "id": "133edf8083",
+  "slug": "pb-pspcl-resumption-of-online-registration-for-selection-of-133edf",
+  "status": "draft",
+  "title": "Resumption of Online Registration for selection of Apprenticeship in Lineman Trade",
+  "organization": "Punjab State Power Corporation Ltd",
+  "sourceId": "pb-pspcl",
+  "level": "state",
+  "state": "PB",
+  "category": "Electricity",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-02",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://home.pspcl.in/LatestNewsDoc/PublicNotice-Resumption-03_12_2026_07_28_29.pdf",
+    "official": "https://www.pspcl.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-04T04:28:58.876Z",
+  "updatedAt": "2026-12-04T04:28:58.876Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 02.12.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 02.12.2026”"
+}

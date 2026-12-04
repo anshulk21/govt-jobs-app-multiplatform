@@ -1,0 +1,56 @@
+{
+  "id": "8e53eeb4b3",
+  "slug": "rrc-wr-click-here-to-view-download-revised-provisional-merit-8e53ee",
+  "status": "published",
+  "title": "/ Revised Provisional Merit List of Employees Qualified For Document Verification - Junior Engineer (TMC)",
+  "organization": "RRC Western Railway (Mumbai)",
+  "sourceId": "rrc-wr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-01-08",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrc-wr.com/rrwc/Files/f2d1cd14-7b6e-4b84-9d73-53f293d350fb.pdf",
+    "official": "https://www.rrc-wr.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2025-01-08",
+      "url": "https://www.rrc-wr.com/rrwc/Files/f2d1cd14-7b6e-4b84-9d73-53f293d350fb.pdf"
+    },
+    {
+      "stage": "result",
+      "date": "2026-12-04",
+      "url": "https://www.rrc-wr.com/rrwc/Files/f2d1cd14-7b6e-4b84-9d73-53f293d350fb.pdf"
+    }
+  ],
+  "foundAt": "2026-12-04T04:28:58.876Z",
+  "updatedAt": "2026-12-04T04:47:53.484Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 08-01-2025"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 08-01-2025”",
+  "publishedAt": "2026-12-04T04:47:53.484Z"
+}

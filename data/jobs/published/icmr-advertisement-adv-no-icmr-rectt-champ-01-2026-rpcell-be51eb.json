@@ -1,0 +1,56 @@
+{
+  "id": "be51eb194c",
+  "slug": "icmr-advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-be51eb",
+  "status": "published",
+  "title": "Advertisement (Adv. No. ICMR/Rectt/CHAMP/01/2026-RPCell) for the recruitment of 03 (three) posts of Scientist-C (01 Medical and 02 Non-Medical) for the ICMR Centre for High…",
+  "organization": "ICMR",
+  "sourceId": "icmr",
+  "level": "central",
+  "state": null,
+  "category": "Health",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "medical"
+  ],
+  "ageLimit": null,
+  "fee": "₹1,500, nil for some categories",
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": "2027-01-04",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027",
+    "official": "https://www.icmr.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-champ-01-2026-rpcell-for-the-recruitment-of-03-three-posts-of-scientist-c-01-medical-and-02-non-medical-for-the-icmr-centre-for-high-altitude-medicine-and-public-health-research-icmr-champ-last-date-jan-4-2027"
+    }
+  ],
+  "foundAt": "2026-12-04T04:28:58.876Z",
+  "updatedAt": "2026-12-04T04:47:53.484Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "fee",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "LAST DATE FOR RECEIPT OF APPLICATIONS: 04.01.2027",
+      "fee": "Application Fee (non-refundable) of Rs.1500/- (Rupees one thousand five hundred only) is required. SC/ST/Women/PwBD/EWS candidates are exempted from application fee. Application Fee is to be paid by c",
+      "qualifications": "Essential Qualifications Essential Experience Desirable Experience (DE) / Qualification (DQ) Scientist-C (Medical) (ICMR-CHAMP, Keylong, H.P.) 01 MBBS or equivalent degree recognised by MCI/NMC 4 Years DQ: MD/MS or equivalent degree recogni"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “LAST DATE FOR RECEIPT OF APPLICATIONS: 04.01.2027”\n• Fee: from “Application Fee (non-refundable) of Rs.1500/- (Rupees one thousand five hundred only) is required. SC/ST/Women/PwBD/EWS candidates are exempted from application fee. Application Fee is to be paid by c”\n• Qualification: from “Essential Qualifications Essential Experience Desirable Experience (DE) / Qualification (DQ) Scientist-C (Medical) (ICMR-CHAMP, Keylong, H.P.) 01 MBBS or equivalent degree recognised by MCI/NMC 4 Years DQ: MD/MS or equivalent degree recogni”",
+  "publishedAt": "2026-12-04T04:47:53.484Z"
+}
