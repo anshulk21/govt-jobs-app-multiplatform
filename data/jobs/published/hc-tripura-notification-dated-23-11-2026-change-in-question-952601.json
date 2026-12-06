@@ -1,0 +1,50 @@
+{
+  "id": "9526016412",
+  "slug": "hc-tripura-notification-dated-23-11-2026-change-in-question-952601",
+  "status": "published",
+  "title": "NOTIFICATION Dated 23-11-2026:Change in Question Pattern for Written Examination under Advertisement No. DC 01/2025, dated 23.05.2025 for recruitment to the post of Group-D…",
+  "organization": "High Court of Tripura",
+  "sourceId": "hc-tripura",
+  "level": "state",
+  "state": "TR",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-05-23",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26858",
+    "official": "https://thc.nic.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2025-05-23",
+      "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26858"
+    }
+  ],
+  "foundAt": "2026-12-06T07:44:40.404Z",
+  "updatedAt": "2026-12-06T08:03:33.665Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 23.05.2025"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 23.05.2025”",
+  "publishedAt": "2026-12-06T08:03:33.665Z"
+}

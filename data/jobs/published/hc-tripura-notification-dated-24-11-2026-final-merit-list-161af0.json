@@ -1,0 +1,56 @@
+{
+  "id": "161af01fdb",
+  "slug": "hc-tripura-notification-dated-24-11-2026-final-merit-list-161af0",
+  "status": "published",
+  "title": "NOTIFICATION Dated 24-11-2026: Final merit list for recruitment to the posts of Junior Grade Translator for the establishment of the High Court of Tripura (Advertisement No.…",
+  "organization": "High Court of Tripura",
+  "sourceId": "hc-tripura",
+  "level": "state",
+  "state": "TR",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-05-11",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26861",
+    "official": "https://thc.nic.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-05-11",
+      "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26861"
+    },
+    {
+      "stage": "result",
+      "date": "2026-12-06",
+      "url": "https://thc.tripura.gov.in/page/Noticedettc.aspx?NoticeId=26861"
+    }
+  ],
+  "foundAt": "2026-12-06T07:44:40.404Z",
+  "updatedAt": "2026-12-06T08:03:33.665Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 11.05.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 11.05.2026”",
+  "publishedAt": "2026-12-06T08:03:33.665Z"
+}
