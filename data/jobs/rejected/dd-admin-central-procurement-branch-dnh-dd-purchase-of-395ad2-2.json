@@ -1,0 +1,45 @@
+{
+  "id": "395ad22ac4",
+  "slug": "dd-admin-central-procurement-branch-dnh-dd-purchase-of-395ad2-2",
+  "status": "rejected",
+  "title": "Central Procurement Branch, DNH & DD: Purchase of various consumables for use at NAMO Hospital, Daman",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-04",
+    "applyStart": null,
+    "lastDate": "2026-12-25",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/central-procurement-branch-dnh-dd-purchase-of-various-consumables-for-use-at-namo-hospital-daman/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-07T13:42:29.906Z",
+  "updatedAt": "2026-12-07T13:42:29.906Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "End Date/Time 25-12-2026",
+      "dates.notification": "Dated: 04-12-2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “End Date/Time 25-12-2026”\n• Notification date: from “Dated: 04-12-2026”"
+}

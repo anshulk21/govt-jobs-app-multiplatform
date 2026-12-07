@@ -1,0 +1,45 @@
+{
+  "id": "a934e4df59",
+  "slug": "ld-admin-extension-of-bid-due-date-eco-tourism-project-at-a934e4-2",
+  "status": "rejected",
+  "title": "Extension of Bid due date – Eco Tourism project at Minicoy Island.",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-07",
+    "applyStart": null,
+    "lastDate": "2027-01-07",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://lakshadweep.gov.in/notice/extension-of-bid-due-date-eco-tourism-project-at-minicoy-island/",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-07T13:42:29.906Z",
+  "updatedAt": "2026-12-07T13:42:29.906Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date: 07/01/2027",
+      "dates.notification": "Date of publication: 07/12/2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last date: 07/01/2027”\n• Notification date: from “Date of publication: 07/12/2026”"
+}
