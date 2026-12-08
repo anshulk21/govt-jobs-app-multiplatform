@@ -1,0 +1,51 @@
+{
+  "id": "aa16c344b4",
+  "slug": "icmr-notification-shortlisted-candidates-for-phd-interviews-aa16c3",
+  "status": "published",
+  "title": "Notification: Shortlisted candidates for PhD Interviews under AcSIR ICMR Faculty of Medical Research January 2027 Session",
+  "organization": "ICMR",
+  "sourceId": "icmr",
+  "level": "central",
+  "state": null,
+  "category": "Health",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": "2026-12-10",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.icmr.gov.in/post/notification-shortlisted-candidates-for-phd-interviews-under-acsir-icmr-faculty-of-medical-research-january-2027-session",
+    "official": "https://www.icmr.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://www.icmr.gov.in/post/notification-shortlisted-candidates-for-phd-interviews-under-acsir-icmr-faculty-of-medical-research-january-2027-session"
+    }
+  ],
+  "foundAt": "2026-12-08T04:28:14.172Z",
+  "updatedAt": "2026-12-08T04:47:02.992Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date: December 10, 2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last Date: December 10, 2026”",
+  "publishedAt": "2026-12-08T04:47:02.992Z"
+}

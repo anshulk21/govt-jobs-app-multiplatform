@@ -1,0 +1,63 @@
+{
+  "id": "6710a7b794",
+  "slug": "cochin-shipyard-3-notification-for-engagement-of-interns-6710a7",
+  "status": "published",
+  "title": "Notification for Engagement of Interns under the Prime Minister Internship Scheme (PMIS). 22-12-2026 Cansru (Andaman)",
+  "organization": "Cochin Shipyard — Careers",
+  "sourceId": "cochin-shipyard",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "iti",
+    "diploma",
+    "engineering",
+    "medical"
+  ],
+  "ageLimit": "18–25 years",
+  "fee": "nil for some categories",
+  "dates": {
+    "notification": null,
+    "applyStart": "2026-12-07",
+    "lastDate": "2026-12-22",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://cochinshipyard.in/careerdetail/career_locations/835",
+    "official": "https://cochinshipyard.in/Careers",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://cochinshipyard.in/careerdetail/career_locations/835"
+    }
+  ],
+  "foundAt": "2026-12-08T04:28:14.172Z",
+  "updatedAt": "2026-12-08T04:47:02.992Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart",
+      "ageLimit",
+      "fee",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date of Online Application : 22 December 2026",
+      "dates.applyStart": "Commencement of Online Application: 07 December 2026",
+      "ageLimit": "Age 18-25 years",
+      "fee": "APPLICATION FEE: Nil X. General (i) Applicants must ensure that they meet the eligibility requirements by checking the scheme details at https://pminternship.mca.gov.in. -- 3 of 5 -- 4 | P a g e (ii",
+      "qualifications": "ELIGIBILITY CRITERIA: Criteria Education I(A) a. Pass in XIIth standard /ITI (National Trade Certificate - NTC). I (B) a. Pass in Xth standard/ XIIth standard b. Pass in ITI (National Trade Certificate - NTC). I (C) a. A Diploma in Engineer"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last Date of Online Application : 22 December 2026”\n• Apply from: from “Commencement of Online Application: 07 December 2026”\n• Age limit: from “Age 18-25 years”\n• Fee: from “APPLICATION FEE: Nil X. General (i) Applicants must ensure that they meet the eligibility requirements by checking the scheme details at https://pminternship.mca.gov.in. -- 3 of 5 -- 4 | P a g e (ii”\n• Qualification: from “ELIGIBILITY CRITERIA: Criteria Education I(A) a. Pass in XIIth standard /ITI (National Trade Certificate - NTC). I (B) a. Pass in Xth standard/ XIIth standard b. Pass in ITI (National Trade Certificate - NTC). I (C) a. A Diploma in Engineer”",
+  "publishedAt": "2026-12-08T04:47:02.992Z"
+}
