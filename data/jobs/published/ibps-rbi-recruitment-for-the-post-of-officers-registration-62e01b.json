@@ -1,0 +1,52 @@
+{
+  "id": "62e01ba755",
+  "slug": "ibps-rbi-recruitment-for-the-post-of-officers-registration-62e01b",
+  "status": "published",
+  "title": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+  "organization": "Institute of Banking Personnel Selection",
+  "sourceId": "ibps",
+  "level": "central",
+  "state": null,
+  "category": "Bank",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": "2026-12-04",
+    "lastDate": "2027-01-10",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+    "official": "https://www.ibps.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://ibpsreg.ibps.in/rbiocsgaug26/"
+    }
+  ],
+  "foundAt": "2026-12-08T18:41:25.688Z",
+  "updatedAt": "2026-12-08T18:50:00.206Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date for printing your application 10/01/2027",
+      "dates.applyStart": "Commencement of online registration of application 04/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last date for printing your application 10/01/2027”\n• Apply from: from “Commencement of online registration of application 04/12/2026”",
+  "publishedAt": "2026-12-08T18:50:00.206Z"
+}

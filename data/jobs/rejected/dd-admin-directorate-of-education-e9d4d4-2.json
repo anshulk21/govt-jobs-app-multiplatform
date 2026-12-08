@@ -1,0 +1,51 @@
+{
+  "id": "e9d4d4149c",
+  "slug": "dd-admin-directorate-of-education-e9d4d4-2",
+  "status": "rejected",
+  "title": "Directorate of Education — Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "12th",
+    "diploma",
+    "bed"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-07",
+    "applyStart": null,
+    "lastDate": "2026-12-21",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/directorate-of-education-27/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-08T18:41:25.688Z",
+  "updatedAt": "2026-12-08T18:41:25.688Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "qualifications",
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "qualifications": "Essential Qualification/ Eligibility Criteria Age limit 101 For Primary School Teacher (Classes I to V): - a) Senior Secondary (Class XII pass) with at least 50Yo marks and 2 years Diploma in Elementary Education (by whatever name known) OR",
+      "dates.lastDate": "Last date: 21/12/2026",
+      "dates.notification": "Date of publication: 07/12/2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Qualification: from “Essential Qualification/ Eligibility Criteria Age limit 101 For Primary School Teacher (Classes I to V): - a) Senior Secondary (Class XII pass) with at least 50Yo marks and 2 years Diploma in Elementary Education (by whatever name known) OR”\n• Last date: from “Last date: 21/12/2026”\n• Notification date: from “Date of publication: 07/12/2026”"
+}
