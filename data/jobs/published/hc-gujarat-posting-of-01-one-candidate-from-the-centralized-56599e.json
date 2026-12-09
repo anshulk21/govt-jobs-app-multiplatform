@@ -1,0 +1,50 @@
+{
+  "id": "56599e2baa",
+  "slug": "hc-gujarat-posting-of-01-one-candidate-from-the-centralized-56599e",
+  "status": "published",
+  "title": "Posting of 01 (One) Candidate from the Centralized Wait List dated 11/02/2026 vis-à-vis Recruitment to the post of DRIVER on the establishment of the District Judiciary in the…",
+  "organization": "High Court of Gujarat",
+  "sourceId": "hc-gujarat",
+  "level": "state",
+  "state": "GJ",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-02-11",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/124_202526_2026_12_8_892.pdf",
+    "official": "https://gujarathighcourt.nic.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-02-11",
+      "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/124_202526_2026_12_8_892.pdf"
+    }
+  ],
+  "foundAt": "2026-12-09T05:53:13.330Z",
+  "updatedAt": "2026-12-09T06:13:12.360Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 11/02/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 11/02/2026”",
+  "publishedAt": "2026-12-09T06:13:12.360Z"
+}

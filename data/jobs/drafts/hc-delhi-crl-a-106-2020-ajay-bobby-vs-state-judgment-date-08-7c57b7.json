@@ -1,0 +1,42 @@
+{
+  "id": "7c57b7a63f",
+  "slug": "hc-delhi-crl-a-106-2020-ajay-bobby-vs-state-judgment-date-08-7c57b7",
+  "status": "draft",
+  "title": "CRL.A. - 106/2020, AJAY @ BOBBY Vs STATE, Judgment date 08.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": "16–17 years",
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/75508122026CRLA1062020_195320.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-09T05:53:13.330Z",
+  "updatedAt": "2026-12-09T05:53:13.330Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "ageLimit"
+    ],
+    "evidence": {
+      "ageLimit": "age of the victim was found to be between 16 to 17 years"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Age limit: from “age of the victim was found to be between 16 to 17 years”"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "3685580f6f",
+  "slug": "hc-patna-notification-regarding-sri-ranvir-singh-principal-368558",
+  "status": "draft",
+  "title": "Notification regarding Sri Ranvir Singh, Principal District & Sessions Judge, Katihar.",
+  "organization": "Patna High Court",
+  "sourceId": "hc-patna",
+  "level": "state",
+  "state": "BR",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-07",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://patnahighcourt.gov.in/getfile/MTEzMzc=---am1--S87prjPHt0=",
+    "official": "https://patnahighcourt.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-09T05:53:13.330Z",
+  "updatedAt": "2026-12-09T05:53:13.330Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 07.12.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 07.12.2026”"
+}
