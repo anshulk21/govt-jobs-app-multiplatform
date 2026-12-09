@@ -1,0 +1,51 @@
+{
+  "id": "856d72bd62",
+  "slug": "goa-gssc-notice-for-person-with-benchmark-disability-856d72",
+  "status": "published",
+  "title": "Notice for Person with Benchmark Disability Candidates - Lower Division Clerk-Recovery Clerk and Junior Assistant(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-09-11",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/whats-new/notice-for-person-with-benchmark-disability-candidates-ldc-recovery-clerk-junior-asst.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-09-11",
+      "url": "https://gssc.goa.gov.in/docs/whats-new/notice-for-person-with-benchmark-disability-candidates-ldc-recovery-clerk-junior-asst.pdf"
+    }
+  ],
+  "foundAt": "2026-12-09T21:15:18.133Z",
+  "updatedAt": "2026-12-09T21:24:09.691Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 11/09/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 11/09/2026”",
+  "publishedAt": "2026-12-09T21:24:09.691Z"
+}

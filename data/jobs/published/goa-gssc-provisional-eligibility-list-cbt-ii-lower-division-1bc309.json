@@ -1,0 +1,50 @@
+{
+  "id": "1bc309736b",
+  "slug": "goa-gssc-provisional-eligibility-list-cbt-ii-lower-division-1bc309",
+  "status": "published",
+  "title": "Provisional Eligibility list - CBT-II - Lower Division Clerk-Recovery Clerk(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-09",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/recruitment/candidates/results/provisional-eligibility-list-cbt-ii-ldc-recovery-clerk.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-09",
+      "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/results/provisional-eligibility-list-cbt-ii-ldc-recovery-clerk.pdf"
+    }
+  ],
+  "foundAt": "2026-12-09T21:15:18.133Z",
+  "updatedAt": "2026-12-09T21:24:09.691Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 09.12.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 09.12.2026”",
+  "publishedAt": "2026-12-09T21:24:09.691Z"
+}
