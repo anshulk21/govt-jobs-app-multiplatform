@@ -1,0 +1,45 @@
+{
+  "id": "73dfa94362",
+  "slug": "ld-admin-draft-report-sia-study-on-expansion-of-rajiv-gandhi-73dfa9-2",
+  "status": "rejected",
+  "title": "Draft Report – SIA study on Expansion of Rajiv Gandhi Specialty Hospital Agatti Wakf land",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-08",
+    "applyStart": null,
+    "lastDate": "2027-01-31",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://lakshadweep.gov.in/notice/draft-report-sia-study-on-expansion-of-rajiv-gandhi-specialty-hospital-agatti-wakf-land/",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-10T09:48:08.992Z",
+  "updatedAt": "2026-12-10T09:48:08.992Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date: 31/01/2027",
+      "dates.notification": "Date of publication: 08/12/2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last date: 31/01/2027”\n• Notification date: from “Date of publication: 08/12/2026”"
+}

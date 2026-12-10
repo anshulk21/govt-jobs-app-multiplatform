@@ -1,0 +1,42 @@
+{
+  "id": "bc4516a706",
+  "slug": "hc-delhi-o-m-p-misc-44-2026-national-skill-development-bc4516",
+  "status": "draft",
+  "title": "O.M.P. (MISC.) - 44/2026, National Skill Development Corporation Vs M/S Volksy Technologies PVT LTD & ANR., Judgment Date 09.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-05-19",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/75209122026OMPMISC442026_170725.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-10T09:48:08.992Z",
+  "updatedAt": "2026-12-10T09:48:08.992Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 19.05.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 19.05.2026”"
+}

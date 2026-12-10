@@ -1,0 +1,51 @@
+{
+  "id": "45fc78a517",
+  "slug": "ap-health-notification-of-the-regular-examinations-of-mphw-f-45fc78",
+  "status": "published",
+  "title": "Notification of the Regular Examinations of MPHW(F) in December-2026.",
+  "organization": "Andhra Pradesh — Health / Medical Recruitment Board",
+  "sourceId": "ap-health",
+  "level": "state",
+  "state": "AP",
+  "category": "Health",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": "2026-11-13",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://cfw.ap.nic.in/pdf/Regular%20Examination%20Notification%20December%20-2026.pdf",
+    "official": "https://cfw.ap.nic.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://cfw.ap.nic.in/pdf/Regular%20Examination%20Notification%20December%20-2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-10T09:48:08.992Z",
+  "updatedAt": "2026-12-10T10:06:59.686Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.lastDate": "LAST DATE FOR PAYMENT OF EXAMINATION FEE OF Rg.SOO/- AND SUBMISSION OF FILLED IN APPLICATIONS WITH ENCLOSERS IS 13-11-2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “LAST DATE FOR PAYMENT OF EXAMINATION FEE OF Rg.SOO/- AND SUBMISSION OF FILLED IN APPLICATIONS WITH ENCLOSERS IS 13-11-2026”",
+  "publishedAt": "2026-12-10T10:06:59.686Z"
+}
