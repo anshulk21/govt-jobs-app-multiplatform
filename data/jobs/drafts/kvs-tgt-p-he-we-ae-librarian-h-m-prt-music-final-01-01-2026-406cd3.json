@@ -1,0 +1,46 @@
+{
+  "id": "406cd3d091",
+  "slug": "kvs-tgt-p-he-we-ae-librarian-h-m-prt-music-final-01-01-2026-406cd3",
+  "status": "draft",
+  "title": "TGT (P&HE, WE, AE), Librarian, H.M. तथा PRT Music पद की अंतिम (FINAL) अखिल भारतीय वरिष्ठता सूची 01.01.2026 के संबंध मे। नई",
+  "organization": "Kendriya Vidyalaya Sangathan",
+  "sourceId": "kvs",
+  "level": "central",
+  "state": null,
+  "category": "Teaching",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "diploma",
+    "law",
+    "bed"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121037.pdf",
+    "official": "https://kvs.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-11T05:57:28.942Z",
+  "updatedAt": "2026-12-11T05:57:28.942Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "qualifications"
+    ],
+    "evidence": {
+      "qualifications": "QUALIFICATION DATE OF BIRTH (DD- MM-YYYY) DOJ AS P&HE IN KVS (DD- MM-YYYY) CATEG ORY NAME OF KV WHERE WORKING REGION REMARK 1 16833 ANURAG MISHRA B.P.ED. 03-11-1968 27-06-1994 GEN HOSHANGABAD BHOPAL 2 30261 PANKAJ DUTT MISHRA B.SC., B.P"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Qualification: from “QUALIFICATION DATE OF BIRTH (DD- MM-YYYY) DOJ AS P&HE IN KVS (DD- MM-YYYY) CATEG ORY NAME OF KV WHERE WORKING REGION REMARK 1 16833 ANURAG MISHRA B.P.ED. 03-11-1968 27-06-1994 GEN HOSHANGABAD BHOPAL 2 30261 PANKAJ DUTT MISHRA B.SC., B.P”"
+}

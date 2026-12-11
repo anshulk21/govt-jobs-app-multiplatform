@@ -1,0 +1,45 @@
+{
+  "id": "c765ee4cc8",
+  "slug": "ld-admin-public-hearing-notice-draft-sia-report-for-c765ee-2",
+  "status": "rejected",
+  "title": "Public Hearing Notice – Draft SIA Report for Additional land for the Development of City Centre at Agatti",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-09",
+    "applyStart": null,
+    "lastDate": "2026-12-31",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://lakshadweep.gov.in/notice/public-hearing-notice-draft-sia-report-for-additional-land-for-the-development-of-city-centre-at-agatti/",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-11T05:57:28.942Z",
+  "updatedAt": "2026-12-11T05:57:28.942Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.notification": "Dated:09.12.2026",
+      "dates.lastDate": "Last date: 31/12/2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated:09.12.2026”\n• Last date: from “Last date: 31/12/2026”"
+}

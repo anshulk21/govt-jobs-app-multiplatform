@@ -1,0 +1,50 @@
+{
+  "id": "004f295b0e",
+  "slug": "py-admin-economics-statistics-notification-engagement-of-one-004f29",
+  "status": "published",
+  "title": "Economics & Statistics - Notification - Engagement of one Consultant on Contract basis - Applications from the retired Officials - Called for - Reg.",
+  "organization": "Government of Puducherry",
+  "sourceId": "py-admin",
+  "level": "ut",
+  "state": "PY",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": "2026-12-18",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://py.gov.in/economics-statistics-notification-engagement-one-consultant-contract-basis-applications-retired",
+    "official": "https://py.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://py.gov.in/economics-statistics-notification-engagement-one-consultant-contract-basis-applications-retired"
+    }
+  ],
+  "foundAt": "2026-12-11T05:57:28.942Z",
+  "updatedAt": "2026-12-11T06:05:29.774Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.lastDate": "last date for receipt of applications is'18-12-2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “last date for receipt of applications is'18-12-2026”",
+  "publishedAt": "2026-12-11T06:05:29.774Z"
+}
