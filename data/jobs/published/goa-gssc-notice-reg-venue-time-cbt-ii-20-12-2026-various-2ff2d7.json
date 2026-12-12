@@ -1,0 +1,51 @@
+{
+  "id": "2ff2d7915e",
+  "slug": "goa-gssc-notice-reg-venue-time-cbt-ii-20-12-2026-various-2ff2d7",
+  "status": "published",
+  "title": "Notice reg. Venue & Time - CBT-II - 20.12.2026 - various posts - Advertisement No. 2 of Year 2026(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-11",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/whats-new/notice-reg-venue-time-cbt-ii-20-12-2026.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-11",
+      "url": "https://gssc.goa.gov.in/docs/whats-new/notice-reg-venue-time-cbt-ii-20-12-2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-11T23:41:26.372Z",
+  "updatedAt": "2026-12-12T00:00:35.667Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 11/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 11/12/2026”",
+  "publishedAt": "2026-12-12T00:00:35.667Z"
+}

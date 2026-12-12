@@ -1,0 +1,50 @@
+{
+  "id": "08974f62c4",
+  "slug": "aai-updated-on-23-10-2023-08974f-2",
+  "status": "rejected",
+  "title": "Notice dated 23 Oct 2023 — Airports Authority of India",
+  "organization": "Airports Authority of India — Recruitment",
+  "sourceId": "aai",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "10th",
+    "12th",
+    "graduate",
+    "engineering"
+  ],
+  "ageLimit": "Up to 27 years",
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.aai.aero/en/recruitment/release/383257",
+    "official": "https://www.aai.aero/en/careers/recruitment",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-11T23:41:26.372Z",
+  "updatedAt": "2026-12-11T23:41:26.372Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "ageLimit",
+      "qualifications"
+    ],
+    "evidence": {
+      "ageLimit": "Maximum age 27 years",
+      "qualifications": "QUALIFICATION Post Code Name of post Educational Qualification 01 Junior Executive (Air Traffic Control) Full Time Regular Bachelors' Degree of three years in Science (B.Sc) with Physics and Mathematics. OR Full Time Regular Bachelor's D"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: old notice (newest date mentioned: 2023-10-23).",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Age limit: from “Maximum age 27 years”\n• Qualification: from “QUALIFICATION Post Code Name of post Educational Qualification 01 Junior Executive (Air Traffic Control) Full Time Regular Bachelors' Degree of three years in Science (B.Sc) with Physics and Mathematics. OR Full Time Regular Bachelor's D”"
+}

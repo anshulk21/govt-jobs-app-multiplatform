@@ -1,0 +1,51 @@
+{
+  "id": "f97ae911f7",
+  "slug": "hc-manipur-notification-regarding-part-heard-division-bench-f97ae9",
+  "status": "published",
+  "title": "Notification regarding Part heard division bench matters of Hon'ble Chief Justice and Hon'ble Mr. Justice A. Guneshwar Sharma to be listed on 11/12/2026 (Friday) is rescheduled…",
+  "organization": "High Court of Manipur",
+  "sourceId": "hc-manipur",
+  "level": "state",
+  "state": "MN",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-10",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hcmimphal.nic.in/Documents/10-12-2026_0001_a.pdf",
+    "official": "https://hcmimphal.nic.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-10",
+      "url": "https://hcmimphal.nic.in/Documents/10-12-2026_0001_a.pdf"
+    }
+  ],
+  "foundAt": "2026-12-11T23:41:26.372Z",
+  "updatedAt": "2026-12-12T00:00:35.667Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 10.12.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 10.12.2026”",
+  "publishedAt": "2026-12-12T00:00:35.667Z"
+}

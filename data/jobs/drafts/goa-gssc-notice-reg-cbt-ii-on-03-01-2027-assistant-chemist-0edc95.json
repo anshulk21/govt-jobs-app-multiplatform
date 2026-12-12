@@ -1,0 +1,44 @@
+{
+  "id": "0edc9567bc",
+  "slug": "goa-gssc-notice-reg-cbt-ii-on-03-01-2027-assistant-chemist-0edc95",
+  "status": "draft",
+  "title": "Notice reg. CBT-II on 03.01.2027 - Assistant Chemist, Range Forest Officer, Desktop Publishing Operator, Lower Division Clerk - Recovery Clerk, Data Entry Operator, Junior…",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": 5,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-11",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/whats-new/notice-reg-cbt-ii-on-03-01-2027-asst-chemist-range-forest-officer-dpo-ldc-recovery-clerk-deo-junior-asst.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-11T23:41:26.372Z",
+  "updatedAt": "2026-12-11T23:41:26.372Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "vacancies"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 11/12/2026",
+      "vacancies": "Number of Posts 5"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 11/12/2026”\n• Vacancies: from “Number of Posts 5”"
+}

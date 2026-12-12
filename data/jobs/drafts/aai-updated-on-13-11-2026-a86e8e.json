@@ -1,0 +1,44 @@
+{
+  "id": "a86e8ef564",
+  "slug": "aai-updated-on-13-11-2026-a86e8e",
+  "status": "draft",
+  "title": "Notice dated 13 Nov 2026 — Airports Authority of India",
+  "organization": "Airports Authority of India — Recruitment",
+  "sourceId": "aai",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": "2026-11-14",
+    "lastDate": "2026-11-14",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.aai.aero/en/recruitment/release/761837",
+    "official": "https://www.aai.aero/en/careers/recruitment",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-11T23:41:26.372Z",
+  "updatedAt": "2026-12-11T23:41:26.372Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date for receiving of applications) 3. Important Dates: 3.1 Opening date for submission of applications 14.11.2026",
+      "dates.applyStart": "Opening date for submission of applications 14.11.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last date for receiving of applications) 3. Important Dates: 3.1 Opening date for submission of applications 14.11.2026”\n• Apply from: from “Opening date for submission of applications 14.11.2026”"
+}

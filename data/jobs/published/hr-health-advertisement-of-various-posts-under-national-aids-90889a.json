@@ -1,0 +1,56 @@
+{
+  "id": "90889ad130",
+  "slug": "hr-health-advertisement-of-various-posts-under-national-aids-90889a",
+  "status": "published",
+  "title": "Advertisement of various posts under National AIDS Control Program in Haryana",
+  "organization": "Haryana — Health / Medical Recruitment Board",
+  "sourceId": "hr-health",
+  "level": "state",
+  "state": "HR",
+  "category": "Health",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "10th"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-11",
+    "applyStart": null,
+    "lastDate": "2027-12-01",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://haryanahealth.gov.in/notice/advertisement-of-various-posts-under-national-aids-control-program-in-haryana/",
+    "official": "https://haryanahealth.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-11",
+      "url": "https://haryanahealth.gov.in/notice/advertisement-of-various-posts-under-national-aids-control-program-in-haryana/"
+    }
+  ],
+  "foundAt": "2026-12-11T23:41:26.372Z",
+  "updatedAt": "2026-12-12T00:00:35.667Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "qualifications",
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "qualifications": "qualifications Post qualification relevant experience in same field in any State Govt./Semi Govt./UT/any Govt. Board/Corporation/NHM /SACS shall be considered. Facilities OR Post Qualification experience in same field in private h",
+      "dates.lastDate": "Last date: 01/12/2027",
+      "dates.notification": "Date of publication: 11/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Qualification: from “qualifications Post qualification relevant experience in same field in any State Govt./Semi Govt./UT/any Govt. Board/Corporation/NHM /SACS shall be considered. Facilities OR Post Qualification experience in same field in private h”\n• Last date: from “Last date: 01/12/2027”\n• Notification date: from “Date of publication: 11/12/2026”",
+  "publishedAt": "2026-12-12T00:00:35.667Z"
+}

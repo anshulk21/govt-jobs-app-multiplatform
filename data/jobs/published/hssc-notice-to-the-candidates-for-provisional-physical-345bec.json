@@ -1,0 +1,51 @@
+{
+  "id": "345bec382d",
+  "slug": "hssc-notice-to-the-candidates-for-provisional-physical-345bec",
+  "status": "published",
+  "title": "Notice to the Candidates for Provisional Physical Measurement Test (PMT) for the Post of Forest Guard Against Advertisement No. 04/2026 of Forest Department",
+  "organization": "Haryana Staff Selection Commission (also Haryana Police)",
+  "sourceId": "hssc",
+  "level": "state",
+  "state": "HR",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-05-04",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-65909ded0025/result",
+    "official": "https://hssc.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-05-04",
+      "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-65909ded0025/result"
+    }
+  ],
+  "foundAt": "2026-12-11T23:41:26.372Z",
+  "updatedAt": "2026-12-12T00:00:35.667Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 04.05.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 04.05.2026”",
+  "publishedAt": "2026-12-12T00:00:35.667Z"
+}
