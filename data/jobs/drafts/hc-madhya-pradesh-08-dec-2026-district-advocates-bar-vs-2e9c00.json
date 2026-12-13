@@ -1,0 +1,44 @@
+{
+  "id": "2e9c005e4c",
+  "slug": "hc-madhya-pradesh-08-dec-2026-district-advocates-bar-vs-2e9c00",
+  "status": "draft",
+  "title": "District Advocates BAR Vs State BAR Council of Madhya - WP/49290/2026 Bench Gwalior",
+  "organization": "High Court of Madhya Pradesh",
+  "sourceId": "hc-madhya-pradesh",
+  "level": "state",
+  "state": "MP",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-23",
+    "applyStart": null,
+    "lastDate": "2026-11-30",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://mphc.gov.in/storage/upload/gwalior/MPHCGWL/2026/WP/49290/WP_49290_2026_FinalOrder_08-12-2026_digi.pdf",
+    "official": "https://mphc.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-13T05:59:56.680Z",
+  "updatedAt": "2026-12-13T05:59:56.680Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "last date for deposit of the membership fee was fixed as 30.11.2026",
+      "dates.notification": "dated 23.11.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “last date for deposit of the membership fee was fixed as 30.11.2026”\n• Notification date: from “dated 23.11.2026”"
+}

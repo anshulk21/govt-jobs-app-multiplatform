@@ -1,0 +1,51 @@
+{
+  "id": "d6080e112a",
+  "slug": "uk-mssb-2025-d6080e",
+  "status": "published",
+  "title": "स्वास्थ्य कार्यकर्ता (महिला) परीक्षा-2025 (आंशिक संशोधन तृतीय)",
+  "organization": "Uttarakhand Medical Service Selection Board",
+  "sourceId": "uk-mssb",
+  "level": "state",
+  "state": "UK",
+  "category": "Health",
+  "postName": null,
+  "vacancies": 24,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ukmssb.org/wp-content/uploads/2026/11/ANM-Sansodhan.pdf",
+    "official": "https://ukmssb.org/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://ukmssb.org/wp-content/uploads/2026/11/ANM-Sansodhan.pdf"
+    }
+  ],
+  "foundAt": "2026-12-13T05:59:56.680Z",
+  "updatedAt": "2026-12-13T06:19:20.413Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "vacancies"
+    ],
+    "evidence": {
+      "vacancies": "Number of Post-24"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Vacancies: from “Number of Post-24”",
+  "publishedAt": "2026-12-13T06:19:20.413Z"
+}
