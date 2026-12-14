@@ -1,0 +1,43 @@
+{
+  "id": "6ea33ea8fa",
+  "slug": "ld-admin-pdf-order-under-section-30-of-police-act-1861-6ea33e-2",
+  "status": "rejected",
+  "title": "Order Under Section 30 of Police Act-1861 (Gazette Vol. LXII No. 76)",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-07",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/12/17972251992093.pdf",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-14T14:24:11.717Z",
+  "updatedAt": "2026-12-14T14:24:11.717Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 07-12-2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 07-12-2026”"
+}

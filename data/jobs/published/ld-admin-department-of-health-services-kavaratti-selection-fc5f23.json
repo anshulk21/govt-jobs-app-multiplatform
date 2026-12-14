@@ -1,0 +1,58 @@
+{
+  "id": "fc5f23e425",
+  "slug": "ld-admin-department-of-health-services-kavaratti-selection-fc5f23",
+  "status": "published",
+  "title": "Department of Health Services, Kavaratti – Selection list and Waiting list for Nursing Officers and Allied Healthcare Staff",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-14",
+    "applyStart": null,
+    "lastDate": "2026-12-20",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://lakshadweep.gov.in/notice/department-of-health-services-kavaratti-selection-list-and-waiting-list-for-nursing-officers-and-allied-healthcare-staff/",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-14",
+      "url": "https://lakshadweep.gov.in/notice/department-of-health-services-kavaratti-selection-list-and-waiting-list-for-nursing-officers-and-allied-healthcare-staff/"
+    },
+    {
+      "stage": "result",
+      "date": "2026-12-14",
+      "url": "https://lakshadweep.gov.in/notice/department-of-health-services-kavaratti-selection-list-and-waiting-list-for-nursing-officers-and-allied-healthcare-staff/"
+    }
+  ],
+  "foundAt": "2026-12-14T14:24:11.717Z",
+  "updatedAt": "2026-12-14T14:42:54.043Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date: 20/12/2026",
+      "dates.notification": "Date of publication: 14/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last date: 20/12/2026”\n• Notification date: from “Date of publication: 14/12/2026”",
+  "publishedAt": "2026-12-14T14:42:54.043Z"
+}

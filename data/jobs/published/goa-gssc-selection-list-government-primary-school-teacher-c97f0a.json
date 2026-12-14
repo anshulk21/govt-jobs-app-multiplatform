@@ -1,0 +1,58 @@
+{
+  "id": "c97f0ac7c3",
+  "slug": "goa-gssc-selection-list-government-primary-school-teacher-c97f0a",
+  "status": "published",
+  "title": "Selection list - Government Primary School Teacher- Marathi Medium, and Konkani Medium - 14.12.2026(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": 52,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-14",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/recruitment/candidates/selection-list/selection-list-govt-primary-school-teacher-marathi-medium-konkani-medium-14-12-2026.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-14",
+      "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/selection-list/selection-list-govt-primary-school-teacher-marathi-medium-konkani-medium-14-12-2026.pdf"
+    },
+    {
+      "stage": "result",
+      "date": "2026-12-14",
+      "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/selection-list/selection-list-govt-primary-school-teacher-marathi-medium-konkani-medium-14-12-2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-14T14:24:11.717Z",
+  "updatedAt": "2026-12-14T14:42:54.043Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "vacancies"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 14/12/2026",
+      "vacancies": "52 posts"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 14/12/2026”\n• Vacancies: from “52 posts”",
+  "publishedAt": "2026-12-14T14:42:54.043Z"
+}

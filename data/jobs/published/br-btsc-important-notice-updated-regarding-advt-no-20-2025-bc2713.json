@@ -1,0 +1,51 @@
+{
+  "id": "bc27137962",
+  "slug": "br-btsc-important-notice-updated-regarding-advt-no-20-2025-bc2713",
+  "status": "published",
+  "title": "Important Notice (Updated) regarding Advt No-20/2025 (Dentist) (Letter No. 3885,3887)",
+  "organization": "Bihar Technical Service Commission",
+  "sourceId": "br-btsc",
+  "level": "state",
+  "state": "BR",
+  "category": "Health",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-02",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://btsc.bihar.gov.in/index.php/node/1245",
+    "official": "https://btsc.bihar.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-02",
+      "url": "https://btsc.bihar.gov.in/index.php/node/1245"
+    }
+  ],
+  "foundAt": "2026-12-14T14:24:11.717Z",
+  "updatedAt": "2026-12-14T14:42:54.043Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 02-12-2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Notification date: from “dated 02-12-2026”",
+  "publishedAt": "2026-12-14T14:42:54.043Z"
+}

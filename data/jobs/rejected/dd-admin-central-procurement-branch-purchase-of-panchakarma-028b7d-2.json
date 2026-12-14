@@ -1,0 +1,45 @@
+{
+  "id": "028b7dc014",
+  "slug": "dd-admin-central-procurement-branch-purchase-of-panchakarma-028b7d-2",
+  "status": "rejected",
+  "title": "Central Procurement Branch: Purchase of Panchakarma Equipments for 100 Bedded Government Ayurvedic Hospital, Pati, Silvassa, DNH and DD",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-12",
+    "applyStart": null,
+    "lastDate": "2027-01-02",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/central-procurement-branch-purchase-of-panchakarma-equipments-for-100-bedded-government-ayurvedic-hospital-pati-silvassa-dnh-and-dd/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-14T14:24:11.717Z",
+  "updatedAt": "2026-12-14T14:24:11.717Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "End Date : 02.01.2027",
+      "dates.notification": "Date of publication: 12/12/2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “End Date : 02.01.2027”\n• Notification date: from “Date of publication: 12/12/2026”"
+}

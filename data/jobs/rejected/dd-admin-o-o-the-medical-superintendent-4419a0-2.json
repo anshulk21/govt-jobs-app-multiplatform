@@ -1,0 +1,53 @@
+{
+  "id": "4419a04487",
+  "slug": "dd-admin-o-o-the-medical-superintendent-4419a0-2",
+  "status": "rejected",
+  "title": "O/O. the Medical Superintendent — Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": 1,
+  "qualifications": [
+    "diploma",
+    "medical",
+    "nursing"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-10",
+    "applyStart": null,
+    "lastDate": "2026-12-24",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/o-o-the-medical-superintendent/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-14T14:24:11.717Z",
+  "updatedAt": "2026-12-14T14:24:11.717Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "vacancies",
+      "qualifications",
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 10.12.2026",
+      "vacancies": "Number of Vacancies 01",
+      "qualifications": "Essential Qualifications 1. MBBS/BDS/M.Sc (Nursing)/Graduate with MBA in Hospital Administration/Healthcare Management (Full-time two-year course). 2. Minimum two years of experience in healthcare/hospital management. 3. Proficiency in Engl",
+      "dates.lastDate": "Last date: 24/12/2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 10.12.2026”\n• Vacancies: from “Number of Vacancies 01”\n• Qualification: from “Essential Qualifications 1. MBBS/BDS/M.Sc (Nursing)/Graduate with MBA in Hospital Administration/Healthcare Management (Full-time two-year course). 2. Minimum two years of experience in healthcare/hospital management. 3. Proficiency in Engl”\n• Last date: from “Last date: 24/12/2026”"
+}
