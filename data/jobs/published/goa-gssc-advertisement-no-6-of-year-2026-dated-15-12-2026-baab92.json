@@ -1,0 +1,56 @@
+{
+  "id": "baab92609d",
+  "slug": "goa-gssc-advertisement-no-6-of-year-2026-dated-15-12-2026-baab92",
+  "status": "published",
+  "title": "Advertisement No. 6 of Year 2026 dated 15.12.2026(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": 5,
+  "qualifications": [],
+  "ageLimit": "Up to 45 years",
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-15",
+    "applyStart": null,
+    "lastDate": "2027-01-05",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-15",
+      "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-15T12:04:46.879Z",
+  "updatedAt": "2026-12-15T12:14:46.925Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification",
+      "vacancies",
+      "ageLimit"
+    ],
+    "evidence": {
+      "dates.lastDate": "last date for submitting the 05/01/2027",
+      "dates.notification": "Dated: 15/12/2026",
+      "vacancies": "Number of posts: 05",
+      "ageLimit": "Age Limit Not exceeding 45 years"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “last date for submitting the 05/01/2027”\n• Notification date: from “Dated: 15/12/2026”\n• Vacancies: from “Number of posts: 05”\n• Age limit: from “Age Limit Not exceeding 45 years”",
+  "publishedAt": "2026-12-15T12:14:46.925Z"
+}

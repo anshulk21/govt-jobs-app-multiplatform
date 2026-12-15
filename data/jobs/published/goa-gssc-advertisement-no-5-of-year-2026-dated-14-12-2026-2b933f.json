@@ -1,0 +1,61 @@
+{
+  "id": "2b933f854c",
+  "slug": "goa-gssc-advertisement-no-5-of-year-2026-dated-14-12-2026-2b933f",
+  "status": "published",
+  "title": "Advertisement No. 5 of Year 2026 dated 14.12.2026(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": 42,
+  "qualifications": [
+    "10th",
+    "iti"
+  ],
+  "ageLimit": "Up to 45 years",
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-14",
+    "applyStart": null,
+    "lastDate": "2027-01-04",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-14",
+      "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-15T12:04:46.879Z",
+  "updatedAt": "2026-12-15T12:14:46.925Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification",
+      "vacancies",
+      "ageLimit",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "last date for submitting the applications for the post is 04/01/2027",
+      "dates.notification": "Dated: 14/12/2026",
+      "vacancies": "Number of posts: 42",
+      "ageLimit": "Age Limit Not exceeding 45 years",
+      "qualifications": "qualifications Essential: (1) Passed the Secondary School Certificate Examination from a recognized Board/Institution. OR Successfully completed the course conducted by a recognized Industrial Training Institute or equivalent, in the releva"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “last date for submitting the applications for the post is 04/01/2027”\n• Notification date: from “Dated: 14/12/2026”\n• Vacancies: from “Number of posts: 42”\n• Age limit: from “Age Limit Not exceeding 45 years”\n• Qualification: from “qualifications Essential: (1) Passed the Secondary School Certificate Examination from a recognized Board/Institution. OR Successfully completed the course conducted by a recognized Industrial Training Institute or equivalent, in the releva”",
+  "publishedAt": "2026-12-15T12:14:46.925Z"
+}

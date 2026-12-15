@@ -1,0 +1,51 @@
+{
+  "id": "722f7a8900",
+  "slug": "hssc-public-notice-to-the-male-absentee-candidates-for-722f7a",
+  "status": "published",
+  "title": "Public Notice to the MALE Absentee Candidates for Physical Measurement Test (PMT) for the Post of Forest Guard of Forest Department Against Advt. No. 04/2026",
+  "organization": "Haryana Staff Selection Commission (also Haryana Police)",
+  "sourceId": "hssc",
+  "level": "state",
+  "state": "HR",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-11",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7997e56a002c/publicNotice",
+    "official": "https://hssc.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-11",
+      "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7997e56a002c/publicNotice"
+    }
+  ],
+  "foundAt": "2026-12-15T12:04:46.879Z",
+  "updatedAt": "2026-12-15T12:14:46.925Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 11.12.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 11.12.2026”",
+  "publishedAt": "2026-12-15T12:14:46.925Z"
+}

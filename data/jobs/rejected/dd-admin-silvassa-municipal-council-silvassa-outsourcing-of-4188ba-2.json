@@ -1,0 +1,45 @@
+{
+  "id": "4188baadb2",
+  "slug": "dd-admin-silvassa-municipal-council-silvassa-outsourcing-of-4188ba-2",
+  "status": "rejected",
+  "title": "Silvassa Municipal Council, Silvassa: Outsourcing of Staff under Facility Management Services in Silvassa Municipal Council (Non-Technical Staff).",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-11",
+    "applyStart": null,
+    "lastDate": "2026-12-28",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/silvassa-municipal-council-silvassa-outsourcing-of-staff-under-facility-management-services-in-silvassa-municipal-council-non-technical-staff/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-15T12:04:46.879Z",
+  "updatedAt": "2026-12-15T12:04:46.879Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "End Date 28/12/2026",
+      "dates.notification": "Date of publication: 11/12/2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “End Date 28/12/2026”\n• Notification date: from “Date of publication: 11/12/2026”"
+}
