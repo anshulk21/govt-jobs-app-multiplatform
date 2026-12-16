@@ -1,0 +1,52 @@
+{
+  "id": "b64d343e45",
+  "slug": "sail-engagement-of-apprentices-under-the-apprentice-act-1961-b64d34",
+  "status": "published",
+  "title": "Engagement of Apprentices Under the Apprentice Act, 1961",
+  "organization": "SAIL — Careers",
+  "sourceId": "sail",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "diploma"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News%20&%20Jobs_15122026_165212.pdf",
+    "official": "https://sailcareers.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News%20&%20Jobs_15122026_165212.pdf"
+    }
+  ],
+  "foundAt": "2026-12-16T05:59:42.080Z",
+  "updatedAt": "2026-12-16T06:20:00.995Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "qualifications"
+    ],
+    "evidence": {
+      "qualifications": "educational qualification, Graduate/ Diploma certificate, caste/category certificate, age proof, etc.). 2. Candidates must complete the joining formalities within the time mentioned in the email. Failure to do so will result in **cancellati"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Qualification: from “educational qualification, Graduate/ Diploma certificate, caste/category certificate, age proof, etc.). 2. Candidates must complete the joining formalities within the time mentioned in the email. Failure to do so will result in **cancellati”",
+  "publishedAt": "2026-12-16T06:20:00.995Z"
+}

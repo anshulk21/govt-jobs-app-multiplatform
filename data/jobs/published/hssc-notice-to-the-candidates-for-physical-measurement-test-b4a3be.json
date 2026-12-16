@@ -1,0 +1,51 @@
+{
+  "id": "b4a3be0eb9",
+  "slug": "hssc-notice-to-the-candidates-for-physical-measurement-test-b4a3be",
+  "status": "published",
+  "title": "Notice to the Candidates for Physical Measurement Test (PMT) for Various Posts Against Advertisement No. 01/2026, Category No. 01, 02 and 03 of Police Department, Haryana",
+  "organization": "Haryana Staff Selection Commission (also Haryana Police)",
+  "sourceId": "hssc",
+  "level": "state",
+  "state": "HR",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-05-04",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7a0502250030/result",
+    "official": "https://hssc.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-05-04",
+      "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7a0502250030/result"
+    }
+  ],
+  "foundAt": "2026-12-16T05:59:42.080Z",
+  "updatedAt": "2026-12-16T06:20:00.995Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 04.05.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 04.05.2026”",
+  "publishedAt": "2026-12-16T06:20:00.995Z"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "5d37028dea",
+  "slug": "hr-health-advertisement-and-prescribed-application-form-for-5d3702",
+  "status": "published",
+  "title": "Advertisement and Prescribed Application Form for Inviting Applications for Nomination as Members of Mental Health Review Boards (MHRBs)",
+  "organization": "Haryana — Health / Medical Recruitment Board",
+  "sourceId": "hr-health",
+  "level": "state",
+  "state": "HR",
+  "category": "Health",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "diploma",
+    "postgraduate"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-08",
+    "applyStart": null,
+    "lastDate": "2026-12-21",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://haryanahealth.gov.in/notice/advertisement-and-prescribed-application-form-for-inviting-applications-for-nomination-as-members-of-mental-health-review-boards-mhrbs/",
+    "official": "https://haryanahealth.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-08",
+      "url": "https://haryanahealth.gov.in/notice/advertisement-and-prescribed-application-form-for-inviting-applications-for-nomination-as-members-of-mental-health-review-boards-mhrbs/"
+    }
+  ],
+  "foundAt": "2026-12-16T05:59:42.080Z",
+  "updatedAt": "2026-12-16T06:20:00.995Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "qualifications",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date for Submission: 21st December, 2026",
+      "qualifications": "Eligibility Criteria A. General Eligibility Applicants must: 1) Be an Indian Citizen. 2) Not have attained the age of 70 years on the last date of application. 3) Fulfil the qualifications and experience prescribed under the Mental Healthca",
+      "dates.notification": "Date of publication: 08/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last Date for Submission: 21st December, 2026”\n• Qualification: from “Eligibility Criteria A. General Eligibility Applicants must: 1) Be an Indian Citizen. 2) Not have attained the age of 70 years on the last date of application. 3) Fulfil the qualifications and experience prescribed under the Mental Healthca”\n• Notification date: from “Date of publication: 08/12/2026”",
+  "publishedAt": "2026-12-16T06:20:00.995Z"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "639827b969",
+  "slug": "hc-delhi-cm-m-2544-2026-kanchanjunga-flat-owners-society-639827",
+  "status": "draft",
+  "title": "CM(M) - 2544/2026, Kanchanjunga FLAT Owners Society (KFOS) Vs Union of India & ORS., Judgment Date 15.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-24",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/67915122026CMM25442026_203930.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-16T05:59:42.080Z",
+  "updatedAt": "2026-12-16T05:59:42.080Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 24.10.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 24.10.2026”"
+}

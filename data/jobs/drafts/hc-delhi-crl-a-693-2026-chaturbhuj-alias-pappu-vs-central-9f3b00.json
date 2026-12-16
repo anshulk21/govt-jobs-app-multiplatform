@@ -1,0 +1,42 @@
+{
+  "id": "9f3b006d12",
+  "slug": "hc-delhi-crl-a-693-2026-chaturbhuj-alias-pappu-vs-central-9f3b00",
+  "status": "draft",
+  "title": "CRL.A. - 693/2026, Chaturbhuj Alias Pappu Vs Central Bureau of Investigation & ORS., Judgment Date 15.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-07-06",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/59215122026CRLA6932026_214728.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-16T05:59:42.080Z",
+  "updatedAt": "2026-12-16T05:59:42.080Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 06th July, 2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 06th July, 2026”"
+}
