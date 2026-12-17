@@ -1,0 +1,45 @@
+{
+  "id": "1d3eaccf48",
+  "slug": "dd-admin-assistant-director-of-education-daman-1d3eac-2",
+  "status": "rejected",
+  "title": "Assistant Director of Education, Daman",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-18",
+    "applyStart": null,
+    "lastDate": "2026-12-24",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/assistant-director-of-education-daman/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-17T19:46:56.341Z",
+  "updatedAt": "2026-12-17T19:46:56.341Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date and time for receipt of quotation forms duly filled in is 24/12/2026",
+      "dates.notification": "Date of publication: 18/12/2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last date and time for receipt of quotation forms duly filled in is 24/12/2026”\n• Notification date: from “Date of publication: 18/12/2026”"
+}
