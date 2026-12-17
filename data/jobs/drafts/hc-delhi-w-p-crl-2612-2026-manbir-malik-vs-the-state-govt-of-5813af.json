@@ -1,0 +1,42 @@
+{
+  "id": "5813afb479",
+  "slug": "hc-delhi-w-p-crl-2612-2026-manbir-malik-vs-the-state-govt-of-5813af",
+  "status": "draft",
+  "title": "W.p.(Crl) - 2612/2026, Manbir Malik Vs the State ( Govt of NCT of Delhi) & ORS., Judgment Date 16.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-09-28",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/60816122026CRLW26122026_173013.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-17T00:15:52.399Z",
+  "updatedAt": "2026-12-17T00:15:52.399Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 28.09.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 28.09.2026”"
+}

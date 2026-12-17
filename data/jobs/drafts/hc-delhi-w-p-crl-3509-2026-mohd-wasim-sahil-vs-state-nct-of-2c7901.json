@@ -1,0 +1,42 @@
+{
+  "id": "2c7901e5ea",
+  "slug": "hc-delhi-w-p-crl-3509-2026-mohd-wasim-sahil-vs-state-nct-of-2c7901",
+  "status": "draft",
+  "title": "W.p.(Crl) - 3509/2026, MOHD. Wasim @ Sahil Vs State (NCT of Delhi), Judgment Date 16.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-09-23",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/60816122026CRLW35092026_173055.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-17T00:15:52.399Z",
+  "updatedAt": "2026-12-17T00:15:52.399Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 23.09.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 23.09.2026”"
+}

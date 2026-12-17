@@ -1,0 +1,45 @@
+{
+  "id": "c55915bc26",
+  "slug": "rrc-sr-level-2-c55915",
+  "status": "draft",
+  "title": "Level 2",
+  "organization": "RRC Southern Railway (Chennai)",
+  "sourceId": "rrc-sr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "10th",
+    "12th"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrcmas.in/downloads/S&G-L2-Ineligible-update-141226.pdf",
+    "official": "https://www.rrcmas.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-17T00:15:52.399Z",
+  "updatedAt": "2026-12-17T00:15:52.399Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "qualifications"
+    ],
+    "evidence": {
+      "qualifications": "eligibility 1 261100004 D CHANDRA KUMAR Photo not uploaded in Scout/Guide Uniform Requisite Scout Qualification certificates not uploaded 2 261100025 prasanya v Requisite Educational & Scout Qualification certificates not uploaded 3 2611"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Qualification: from “eligibility 1 261100004 D CHANDRA KUMAR Photo not uploaded in Scout/Guide Uniform Requisite Scout Qualification certificates not uploaded 2 261100025 prasanya v Requisite Educational & Scout Qualification certificates not uploaded 3 2611”"
+}

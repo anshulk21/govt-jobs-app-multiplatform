@@ -1,0 +1,56 @@
+{
+  "id": "972490196e",
+  "slug": "rrc-wr-click-here-to-view-downlaod-corrigendum-to-the-cut-972490",
+  "status": "published",
+  "title": "/downlaod Corrigendum to the cut-off marks published on 16.12.2026",
+  "organization": "RRC Western Railway (Mumbai)",
+  "sourceId": "rrc-wr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-01-22",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrc-wr.com/rrwc/Files/c204a68b-ca68-4ee2-96b2-bdf9b0d38d30.pdf",
+    "official": "https://www.rrc-wr.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2025-01-22",
+      "url": "https://www.rrc-wr.com/rrwc/Files/c204a68b-ca68-4ee2-96b2-bdf9b0d38d30.pdf"
+    },
+    {
+      "stage": "result",
+      "date": "2026-12-17",
+      "url": "https://www.rrc-wr.com/rrwc/Files/c204a68b-ca68-4ee2-96b2-bdf9b0d38d30.pdf"
+    }
+  ],
+  "foundAt": "2026-12-17T00:15:52.399Z",
+  "updatedAt": "2026-12-17T00:34:53.354Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "DATED 22-01-2025"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “DATED 22-01-2025”",
+  "publishedAt": "2026-12-17T00:34:53.354Z"
+}

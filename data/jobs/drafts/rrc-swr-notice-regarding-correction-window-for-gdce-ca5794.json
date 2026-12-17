@@ -1,0 +1,42 @@
+{
+  "id": "ca57944b95",
+  "slug": "rrc-swr-notice-regarding-correction-window-for-gdce-ca5794",
+  "status": "draft",
+  "title": "Notice Regarding Correction Window for GDCE Notification NO.01/2026 Dated 28.10.2026",
+  "organization": "RRC South Western Railway (Hubballi)",
+  "sourceId": "rrc-swr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-28",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrchubli.in/pdf/GDCE%20Correction%20window.pdf",
+    "official": "https://www.rrchubli.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-17T00:15:52.399Z",
+  "updatedAt": "2026-12-17T00:15:52.399Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 28.10.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 28.10.2026”"
+}
