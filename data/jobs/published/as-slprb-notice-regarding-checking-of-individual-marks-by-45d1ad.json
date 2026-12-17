@@ -1,0 +1,51 @@
+{
+  "id": "45d1ada5d3",
+  "slug": "as-slprb-notice-regarding-checking-of-individual-marks-by-45d1ad",
+  "status": "published",
+  "title": "Notice regarding checking of Individual Marks by the Candidates in connection with Departmental Examination held on 22-11-2026 for promotion to the rank of ASI (UB) Notice",
+  "organization": "State Level Police Recruitment Board, Assam",
+  "sourceId": "as-slprb",
+  "level": "state",
+  "state": "AS",
+  "category": "Police",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-17",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://slprbassam.in/pdf/Notice2026/17122026/individual_marks-dept_exam.pdf",
+    "official": "https://slprbassam.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-17",
+      "url": "https://slprbassam.in/pdf/Notice2026/17122026/individual_marks-dept_exam.pdf"
+    }
+  ],
+  "foundAt": "2026-12-17T13:20:40.031Z",
+  "updatedAt": "2026-12-17T13:40:41.252Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated:17-12-2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated:17-12-2026”",
+  "publishedAt": "2026-12-17T13:40:41.252Z"
+}

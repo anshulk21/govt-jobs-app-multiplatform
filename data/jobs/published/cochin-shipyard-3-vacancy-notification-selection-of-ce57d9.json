@@ -1,0 +1,63 @@
+{
+  "id": "ce57d96814",
+  "slug": "cochin-shipyard-3-vacancy-notification-selection-of-ce57d9",
+  "status": "published",
+  "title": "Vacancy Notification - Selection of Storekeeper for CSL AN Ship Repair Unit (CANSRU) 05-01-2027 CANSRU (ANDAMAN)",
+  "organization": "Cochin Shipyard — Careers",
+  "sourceId": "cochin-shipyard",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "diploma",
+    "postgraduate"
+  ],
+  "ageLimit": "Up to 45 years",
+  "fee": "₹400",
+  "dates": {
+    "notification": "2026-12-17",
+    "applyStart": "2026-12-17",
+    "lastDate": "2027-01-05",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://cochinshipyard.in/careerdetail/career_locations/836",
+    "official": "https://cochinshipyard.in/Careers",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-17",
+      "url": "https://cochinshipyard.in/careerdetail/career_locations/836"
+    }
+  ],
+  "foundAt": "2026-12-17T13:20:40.031Z",
+  "updatedAt": "2026-12-17T13:40:41.252Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart",
+      "dates.notification",
+      "ageLimit",
+      "fee",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date of Online Application : 05th January 2027",
+      "dates.applyStart": "Commencement of Online Application : 17th December 2026",
+      "dates.notification": "DATED 17th December 2026",
+      "ageLimit": "maximum age of 45 years",
+      "fee": "Application Fee: (i) Application fee of ₹400/- (non-refundable, plus bank charges extra) should be remitted using the Online payment options (Debit card/Credit card/Internet Banking/Wallets/UPI etc.)",
+      "qualifications": "eligibility requirements for filling up of the following posts in the Workmen category for CSL AN Ship Repair Unit (CANSRU), Sri Vijaya Puram, Andaman & Nicobar Islands: - A. Name of Posts, Educational Qualification & Experience: TABLE 1 SL"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last Date of Online Application : 05th January 2027”\n• Apply from: from “Commencement of Online Application : 17th December 2026”\n• Notification date: from “DATED 17th December 2026”\n• Age limit: from “maximum age of 45 years”\n• Fee: from “Application Fee: (i) Application fee of ₹400/- (non-refundable, plus bank charges extra) should be remitted using the Online payment options (Debit card/Credit card/Internet Banking/Wallets/UPI etc.)”\n• Qualification: from “eligibility requirements for filling up of the following posts in the Workmen category for CSL AN Ship Repair Unit (CANSRU), Sri Vijaya Puram, Andaman & Nicobar Islands: - A. Name of Posts, Educational Qualification & Experience: TABLE 1 SL”",
+  "publishedAt": "2026-12-17T13:40:41.252Z"
+}

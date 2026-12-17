@@ -1,0 +1,42 @@
+{
+  "id": "a823876347",
+  "slug": "hc-sikkim-2026-12-17-crl-rev-p-1-2026-smt-solomit-lepcha-v-s-a82387",
+  "status": "draft",
+  "title": "2026-12-17 - CRL. REV. P/1/2026 - Smt. Solomit Lepcha v/s Shri Jiwan Chettri",
+  "organization": "High Court of Sikkim",
+  "sourceId": "hc-sikkim",
+  "level": "state",
+  "state": "SK",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-01",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hcs.gov.in/hcs/hg_orders/201900000012026_4.pdf",
+    "official": "https://hcs.gov.in/hcs/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-17T13:20:40.031Z",
+  "updatedAt": "2026-12-17T13:20:40.031Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 01-12-2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 01-12-2026”"
+}

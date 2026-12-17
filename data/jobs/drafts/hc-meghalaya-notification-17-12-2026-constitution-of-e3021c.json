@@ -1,0 +1,42 @@
+{
+  "id": "e3021c5fc7",
+  "slug": "hc-meghalaya-notification-17-12-2026-constitution-of-e3021c",
+  "status": "draft",
+  "title": "Notification 17.12.2026: Constitution of Division Benches and Single Benche...",
+  "organization": "High Court of Meghalaya",
+  "sourceId": "hc-meghalaya",
+  "level": "state",
+  "state": "ML",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-03-24",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://meghalayahighcourt.nic.in/notification-17122026-constitution-division-benches-and-single-benches-wef-27th-january-2027",
+    "official": "https://meghalayahighcourt.nic.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-17T13:20:40.031Z",
+  "updatedAt": "2026-12-17T13:20:40.031Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 24th March, 2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 24th March, 2026”"
+}

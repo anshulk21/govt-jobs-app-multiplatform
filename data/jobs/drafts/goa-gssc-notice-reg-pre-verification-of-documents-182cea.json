@@ -1,0 +1,46 @@
+{
+  "id": "182ceabbc5",
+  "slug": "goa-gssc-notice-reg-pre-verification-of-documents-182cea",
+  "status": "draft",
+  "title": "Notice reg. pre-verification of documents - Agriculture Assistant in the Directorate of Agriculture(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "diploma"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-13",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/whats-new/notice-reg-pre-verification-documents-agriculture-asst-in-directorate-agriculture.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-17T13:20:40.031Z",
+  "updatedAt": "2026-12-17T13:20:40.031Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.notification": "dated 13/11/2026",
+      "qualifications": "educational qualification certificates for pre Further, the Commission, vide Notice dated Selection List and Wait List published Assistant in the Directorate of Agriculture. In view of the circums opportunity to such candidates, whose names"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 13/11/2026”\n• Qualification: from “educational qualification certificates for pre Further, the Commission, vide Notice dated Selection List and Wait List published Assistant in the Directorate of Agriculture. In view of the circums opportunity to such candidates, whose names”"
+}

@@ -1,0 +1,54 @@
+{
+  "id": "7894644e5c",
+  "slug": "dsssb-order-representation-legal-notice-dated-12-10-2026-in-789464",
+  "status": "published",
+  "title": "Order:- Representation/Legal Notice dated 12/10/2026 in r/o non-nomination of Ms. Usha Rani for the post of Auxiliary Nurse/Midwife (Post Code 816/24) under PwBD Category-(C)…",
+  "organization": "Delhi Subordinate Services Selection Board",
+  "sourceId": "dsssb",
+  "level": "ut",
+  "state": "DL",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": 144,
+  "qualifications": [],
+  "ageLimit": "Up to 37 years",
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-12",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://dsssb.delhi.gov.in/dsssb/order-representationlegal-notice-dated-12102026-ro-non-nomination-ms-usha-rani-post-auxiliary",
+    "official": "https://dsssb.delhi.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-10-12",
+      "url": "https://dsssb.delhi.gov.in/dsssb/order-representationlegal-notice-dated-12102026-ro-non-nomination-ms-usha-rani-post-auxiliary"
+    }
+  ],
+  "foundAt": "2026-12-17T13:20:40.031Z",
+  "updatedAt": "2026-12-17T13:40:41.252Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "vacancies",
+      "ageLimit",
+      "dates.notification"
+    ],
+    "evidence": {
+      "vacancies": "144 vacancies",
+      "ageLimit": "maximum age relaxation of 1o years or upto 37 years",
+      "dates.notification": "dated 12/10/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Vacancies: from “144 vacancies”\n• Age limit: from “maximum age relaxation of 1o years or upto 37 years”\n• Notification date: from “dated 12/10/2026”",
+  "publishedAt": "2026-12-17T13:40:41.252Z"
+}
