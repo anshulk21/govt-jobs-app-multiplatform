@@ -1,0 +1,42 @@
+{
+  "id": "e57f471a98",
+  "slug": "hc-delhi-w-p-crl-2891-2026-ashish-vs-state-nct-of-delhi-e57f47",
+  "status": "draft",
+  "title": "W.P.(CRL) - 2891/2026, ASHISH Vs STATE (NCT OF DELHI), Judgment date 16.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-09-03",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/58716122026CRLW28912026_201856.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-18T00:44:10.156Z",
+  "updatedAt": "2026-12-18T00:44:10.156Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 03.09.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 03.09.2026”"
+}

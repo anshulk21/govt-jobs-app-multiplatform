@@ -1,0 +1,42 @@
+{
+  "id": "2a41afe0ef",
+  "slug": "hc-delhi-crl-m-c-9369-2026-shivbrat-singh-kushwaha-vs-raghav-2a41af",
+  "status": "draft",
+  "title": "Crl.m.c. - 9369/2026, Shivbrat Singh Kushwaha Vs Raghav Cables PVT LTD, Judgment Date 17.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-21",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/60817122026CRLMM93692026_174755.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-18T00:44:10.156Z",
+  "updatedAt": "2026-12-18T00:44:10.156Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 21.11.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 21.11.2026”"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "9aac0e43be",
+  "slug": "hc-delhi-bail-appln-4397-2026-amir-khan-vs-the-state-nct-of-9aac0e",
+  "status": "draft",
+  "title": "BAIL Appln. - 4397/2026, AMIR KHAN Vs the State (NCT of Delhi) & ANR., Judgment Date 17.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-03-20",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/59217122026BA43972026_192321.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-18T00:44:10.156Z",
+  "updatedAt": "2026-12-18T00:44:10.156Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 20th March 2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 20th March 2026”"
+}

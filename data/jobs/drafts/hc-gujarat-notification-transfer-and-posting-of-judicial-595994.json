@@ -1,0 +1,42 @@
+{
+  "id": "5959947e8b",
+  "slug": "hc-gujarat-notification-transfer-and-posting-of-judicial-595994",
+  "status": "draft",
+  "title": "Notification - Transfer and Posting of Judicial Officers (District Judge cadre) Gujarat High Court 17122026",
+  "organization": "High Court of Gujarat",
+  "sourceId": "hc-gujarat",
+  "level": "state",
+  "state": "GJ",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-07",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notification%20-%20Transfer%20and%20Posting%20of%20Judicial%20Officers%20(District%20Judge%20cadre)%20Gujarat%20High%20Court%2017122026_signed.pdf",
+    "official": "https://gujarathighcourt.nic.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-18T00:44:10.156Z",
+  "updatedAt": "2026-12-18T00:44:10.156Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 07.12.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 07.12.2026”"
+}
