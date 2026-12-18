@@ -1,0 +1,44 @@
+{
+  "id": "431e57dc4b",
+  "slug": "hc-delhi-bail-appln-3701-2026-rahul-ashu-vs-state-govt-of-431e57",
+  "status": "draft",
+  "title": "BAIL Appln. - 3701/2026, Rahul @ ASHU Vs State (Govt. of NCT of Delhi), Judgment Date 18.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-03",
+    "applyStart": null,
+    "lastDate": "2026-11-17",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/60818122026BA37012026_173528.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-18T17:45:08.046Z",
+  "updatedAt": "2026-12-18T17:45:08.046Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "last date, 17.11.2026",
+      "dates.notification": "dated 03.11.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “last date, 17.11.2026”\n• Notification date: from “dated 03.11.2026”"
+}

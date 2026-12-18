@@ -1,0 +1,42 @@
+{
+  "id": "44514cd869",
+  "slug": "hc-sikkim-2026-12-18-bail-appln-4-2026-susan-subba-v-s-state-44514c",
+  "status": "draft",
+  "title": "2026-12-18 - BAIL APPLN./4/2026 - Susan Subba v/s State of Sikkim",
+  "organization": "High Court of Sikkim",
+  "sourceId": "hc-sikkim",
+  "level": "state",
+  "state": "SK",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-09-24",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hcs.gov.in/hcs/hg_orders/203100000042026_4.pdf",
+    "official": "https://hcs.gov.in/hcs/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-18T17:45:08.046Z",
+  "updatedAt": "2026-12-18T17:45:08.046Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 24.09.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 24.09.2026”"
+}

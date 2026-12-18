@@ -1,0 +1,42 @@
+{
+  "id": "adcfcc331a",
+  "slug": "hc-delhi-bail-appln-4703-2026-kunal-vs-the-state-government-adcfcc",
+  "status": "draft",
+  "title": "BAIL Appln. - 4703/2026, Kunal Vs the State (Government of NCT of Delhi), Judgment Date 18.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-02-07",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/59218122026BA47032026_202615.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-18T17:45:08.046Z",
+  "updatedAt": "2026-12-18T17:45:08.046Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 07th February, 2025"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 07th February, 2025”"
+}

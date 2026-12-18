@@ -1,0 +1,42 @@
+{
+  "id": "e5ac3242f5",
+  "slug": "hc-delhi-bail-appln-4646-2026-harsh-pal-vs-state-nct-of-e5ac32",
+  "status": "draft",
+  "title": "BAIL Appln. - 4646/2026, Harsh PAL Vs State NCT of Delhi, Judgment Date 18.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-11-28",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/59218122026BA46462026_202703.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-18T17:45:08.046Z",
+  "updatedAt": "2026-12-18T17:45:08.046Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 28th November, 2025"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 28th November, 2025”"
+}
