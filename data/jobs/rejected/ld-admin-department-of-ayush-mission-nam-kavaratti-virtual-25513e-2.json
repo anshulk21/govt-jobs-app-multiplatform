@@ -1,0 +1,45 @@
+{
+  "id": "25513e2940",
+  "slug": "ld-admin-department-of-ayush-mission-nam-kavaratti-virtual-25513e-2",
+  "status": "rejected",
+  "title": "Department of AYUSH Mission (NAM),Kavaratti – Virtual Interview for the contractual posts under NAM Scheme",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-18",
+    "applyStart": null,
+    "lastDate": "2026-12-25",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://lakshadweep.gov.in/notice/department-of-ayush-mission-namkavaratti-virtual-interview-for-the-contractual-posts-under-nam-scheme/",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-18T09:47:08.324Z",
+  "updatedAt": "2026-12-18T09:47:08.324Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date: 25/12/2026",
+      "dates.notification": "Date of publication: 18/12/2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last date: 25/12/2026”\n• Notification date: from “Date of publication: 18/12/2026”"
+}
