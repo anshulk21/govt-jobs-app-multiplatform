@@ -1,0 +1,50 @@
+{
+  "id": "a11d464f69",
+  "slug": "hc-andhra-pradesh-notification-no-1-2026-dated-20-03-2026-a11d46",
+  "status": "published",
+  "title": "Notification No.1/2026, dated 20-03-2026, List of candidates for submitting certificates and necessary forms, under Sports quota to the posts of Assistant, Examiner and Office…",
+  "organization": "High Court of Andhra Pradesh",
+  "sourceId": "hc-andhra-pradesh",
+  "level": "state",
+  "state": "AP",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-03-20",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://aphc.gov.in/docs/notification_1797679508_0.pdf",
+    "official": "https://aphc.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-03-20",
+      "url": "https://aphc.gov.in/docs/notification_1797679508_0.pdf"
+    }
+  ],
+  "foundAt": "2026-12-19T19:09:49.969Z",
+  "updatedAt": "2026-12-19T19:29:19.571Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 20.03.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 20.03.2026”",
+  "publishedAt": "2026-12-19T19:29:19.571Z"
+}

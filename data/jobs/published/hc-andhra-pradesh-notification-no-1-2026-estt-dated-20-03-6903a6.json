@@ -1,0 +1,56 @@
+{
+  "id": "6903a6bc61",
+  "slug": "hc-andhra-pradesh-notification-no-1-2026-estt-dated-20-03-6903a6",
+  "status": "published",
+  "title": "Notification No.1/2026-Estt., dated 20.03.2026 selected candidates to the posts of Section Officer, Assistant Librarian, Librarian Grade-II in the High Court of Andhra Pradesh.",
+  "organization": "High Court of Andhra Pradesh",
+  "sourceId": "hc-andhra-pradesh",
+  "level": "state",
+  "state": "AP",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-19",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://aphc.gov.in/docs/notification_1797679683_0.pdf",
+    "official": "https://aphc.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-19",
+      "url": "https://aphc.gov.in/docs/notification_1797679683_0.pdf"
+    },
+    {
+      "stage": "result",
+      "date": "2026-12-19",
+      "url": "https://aphc.gov.in/docs/notification_1797679683_0.pdf"
+    }
+  ],
+  "foundAt": "2026-12-19T19:09:49.969Z",
+  "updatedAt": "2026-12-19T19:29:19.571Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "DT.19-12-2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “DT.19-12-2026”",
+  "publishedAt": "2026-12-19T19:29:19.571Z"
+}

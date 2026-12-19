@@ -1,0 +1,42 @@
+{
+  "id": "6aa9c79945",
+  "slug": "hc-delhi-omp-enf-comm-112-2026-m-s-s-and-s-engineers-vs-6aa9c7",
+  "status": "draft",
+  "title": "OMP (ENF.) (COMM.) - 112/2026, M/S S and S Engineers Vs Union of India, Judgment Date 18.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-09-25",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/75218122026OMPENFCOMM1122026_165751.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-19T19:09:49.969Z",
+  "updatedAt": "2026-12-19T19:09:49.969Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 25.09.2025"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 25.09.2025”"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "7abf8c239a",
+  "slug": "coal-india-selection-for-dnb-and-diploma-seats-at-central-7abf8c",
+  "status": "draft",
+  "title": "Selection for DNB and Diploma Seats at Central Hospital, CCL and BCCL, Dhanbad.",
+  "organization": "Coal India Ltd",
+  "sourceId": "coal-india",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-09",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://d3u7ubx0okog7j.cloudfront.net/documents/DNB_-_Diploma_Selection_List.pdf",
+    "official": "https://www.coalindia.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-19T19:09:49.969Z",
+  "updatedAt": "2026-12-19T19:09:49.969Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 9th December, 2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 9th December, 2026”"
+}
