@@ -1,0 +1,42 @@
+{
+  "id": "ac7ab4e029",
+  "slug": "hc-delhi-cm-m-361-2025-umesh-chandra-jain-anr-vs-iifl-home-ac7ab4",
+  "status": "draft",
+  "title": "CM(M) - 361/2025, Umesh Chandra JAIN & ANR. Vs IIFL Home Finance Limited & ORS., Judgment Date 18.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2024-12-24",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/67918122026CMM3612025_170018.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-20T19:23:22.917Z",
+  "updatedAt": "2026-12-20T19:23:22.917Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 24.12.2024"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 24.12.2024”"
+}

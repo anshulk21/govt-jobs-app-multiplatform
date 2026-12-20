@@ -1,8 +1,8 @@
 {
-  "id": "dbfa1b7a1e",
-  "slug": "hc-andhra-pradesh-judgment-dbfa1b",
+  "id": "f8aa14835a",
+  "slug": "hc-andhra-pradesh-view-full-judgment-f8aa14",
   "status": "draft",
-  "title": "Judgment — High Court of Andhra Pradesh",
+  "title": "Full Judgment — High Court of Andhra Pradesh",
   "organization": "High Court of Andhra Pradesh",
   "sourceId": "hc-andhra-pradesh",
   "level": "state",
@@ -21,20 +21,19 @@
   },
   "howToApply": null,
   "links": {
-    "notification": "https://digi-services.aphc.ap.gov.in/citation_files/201200009872008_1.pdf",
+    "notification": "https://aphc.gov.in/docs/imp_judgements/c6be044f250136f58022964173e3315c.pdf",
     "official": "https://aphc.gov.in/",
     "apply": null
   },
   "timeline": [],
-  "foundAt": "2026-11-29T17:57:17.811Z",
-  "updatedAt": "2026-11-29T17:57:17.811Z",
+  "foundAt": "2026-12-20T19:23:22.917Z",
+  "updatedAt": "2026-12-20T19:23:22.917Z",
   "extraction": {
-    "method": "link-only",
+    "method": "pdf-regex",
     "fields": [],
     "evidence": {},
     "reader": 2,
-    "error": "PDF not read (timeout)",
-    "tries": 2
+    "tries": 1
   },
-  "review": "Only the link was read. Fill in the details from the official notification.\n(PDF not read (ETIMEDOUT: ))"
+  "review": "Read from the PDF automatically. Check each value against the notification:"
 }
