@@ -1,0 +1,42 @@
+{
+  "id": "59f6939698",
+  "slug": "hc-sikkim-2026-12-18-rfa-4-2025-sanjay-kumar-jain-and-ano-v-59f693",
+  "status": "draft",
+  "title": "2026-12-18 - RFA/4/2025 - Sanjay Kumar Jain and Ano. v/s Tenzing wangyal Bhutia",
+  "organization": "High Court of Sikkim",
+  "sourceId": "hc-sikkim",
+  "level": "state",
+  "state": "SK",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2024-12-27",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hcs.gov.in/hcs/hg_orders/200100000042025_10.pdf",
+    "official": "https://hcs.gov.in/hcs/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-20T05:13:49.056Z",
+  "updatedAt": "2026-12-20T05:13:49.056Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 27.12.2024"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 27.12.2024”"
+}
