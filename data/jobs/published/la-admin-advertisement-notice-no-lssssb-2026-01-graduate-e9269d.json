@@ -1,0 +1,58 @@
+{
+  "id": "e9269dbfa4",
+  "slug": "la-admin-advertisement-notice-no-lssssb-2026-01-graduate-e9269d",
+  "status": "published",
+  "title": "Advertisement Notice No LSSSSB/2026/01 (Graduate & above level)- for wide publicity-Reg.",
+  "organization": "UT Ladakh Administration",
+  "sourceId": "la-admin",
+  "level": "ut",
+  "state": "LA",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": "18–40 years",
+  "fee": "₹200",
+  "dates": {
+    "notification": "2026-12-18",
+    "applyStart": "2026-12-22",
+    "lastDate": "2027-01-22",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ladakh.gov.in/notice/advertisement-notice-no-lssssb-2026-01-graduate-above-level-for-wide-publicity-reg/",
+    "official": "https://ladakh.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-18",
+      "url": "https://ladakh.gov.in/notice/advertisement-notice-no-lssssb-2026-01-graduate-above-level-for-wide-publicity-reg/"
+    }
+  ],
+  "foundAt": "2026-12-21T10:47:08.066Z",
+  "updatedAt": "2026-12-21T11:06:25.790Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart",
+      "dates.notification",
+      "ageLimit",
+      "fee"
+    ],
+    "evidence": {
+      "dates.lastDate": "Closing date for submission of application 22nd January 2027",
+      "dates.applyStart": "Opening date for online application 22nd December 2026",
+      "dates.notification": "Dated 18.12.2026",
+      "ageLimit": "age limit for the posts as per various Indenting Departments is 18-40 years",
+      "fee": "APPLICATION FEE AND MODE OF PAYMENT OF FEE: i. Fee Payable: ₹ 200/- (Two hundred only) ii. Fee is to be paid online through Net-Banking/ Credit or Debit Card/UPI. iii. Application fee once paid shall"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Closing date for submission of application 22nd January 2027”\n• Apply from: from “Opening date for online application 22nd December 2026”\n• Notification date: from “Dated 18.12.2026”\n• Age limit: from “age limit for the posts as per various Indenting Departments is 18-40 years”\n• Fee: from “APPLICATION FEE AND MODE OF PAYMENT OF FEE: i. Fee Payable: ₹ 200/- (Two hundred only) ii. Fee is to be paid online through Net-Banking/ Credit or Debit Card/UPI. iii. Application fee once paid shall”",
+  "publishedAt": "2026-12-21T11:06:25.790Z"
+}

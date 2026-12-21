@@ -1,0 +1,56 @@
+{
+  "id": "ae7bc04908",
+  "slug": "ld-admin-dhs-kvt-advertisement-for-recruitment-of-specialist-ae7bc0",
+  "status": "published",
+  "title": "DHS, KVT – Advertisement for Recruitment of Specialist Doctors and GDMOs on Contract Basis",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "medical"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-20",
+    "applyStart": null,
+    "lastDate": "2026-12-31",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://lakshadweep.gov.in/notice/dhs-kvt-advertisement-for-recruitment-of-specialist-doctors-and-gdmos-on-contract-basis/",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-20",
+      "url": "https://lakshadweep.gov.in/notice/dhs-kvt-advertisement-for-recruitment-of-specialist-doctors-and-gdmos-on-contract-basis/"
+    }
+  ],
+  "foundAt": "2026-12-21T10:47:08.066Z",
+  "updatedAt": "2026-12-21T11:06:25.790Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "qualifications",
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 20.12.2026",
+      "qualifications": "Qualification ADVERTISEMENT MD/DNIB/DCT in Pacdiatrics MD/ DNB/DA in Anacsthcsia MD (Medicinc) and DM (Cardiology) DNB(Cardiology) MD(Mcdicine) and DM (Neurology) DNB(Neurology) M.S /D.O.in Ophthalmology MBBS No.of posts to be filled 1 2 Pa",
+      "dates.lastDate": "Last date: 31/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 20.12.2026”\n• Qualification: from “Qualification ADVERTISEMENT MD/DNIB/DCT in Pacdiatrics MD/ DNB/DA in Anacsthcsia MD (Medicinc) and DM (Cardiology) DNB(Cardiology) MD(Mcdicine) and DM (Neurology) DNB(Neurology) M.S /D.O.in Ophthalmology MBBS No.of posts to be filled 1 2 Pa”\n• Last date: from “Last date: 31/12/2026”",
+  "publishedAt": "2026-12-21T11:06:25.790Z"
+}

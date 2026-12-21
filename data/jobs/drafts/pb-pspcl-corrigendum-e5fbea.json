@@ -1,0 +1,42 @@
+{
+  "id": "e5fbeaf3a9",
+  "slug": "pb-pspcl-corrigendum-e5fbea",
+  "status": "draft",
+  "title": "Corrigendum — Punjab State Power Corporation Ltd",
+  "organization": "Punjab State Power Corporation Ltd",
+  "sourceId": "pb-pspcl",
+  "level": "state",
+  "state": "PB",
+  "category": "Electricity",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-12",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://home.pspcl.in/LatestNewsDoc/Corrigendum-1-21_12_2026_12_33_47.PDF",
+    "official": "https://www.pspcl.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-21T10:47:08.066Z",
+  "updatedAt": "2026-12-21T10:47:08.066Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 12-11-2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 12-11-2026”"
+}

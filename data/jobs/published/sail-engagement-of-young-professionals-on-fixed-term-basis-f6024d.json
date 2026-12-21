@@ -1,0 +1,58 @@
+{
+  "id": "f6024d3725",
+  "slug": "sail-engagement-of-young-professionals-on-fixed-term-basis-f6024d",
+  "status": "published",
+  "title": "Engagement of Young Professionals on Fixed Term Basis in BSP, Bhilai/CFP, Chandrapur of Steel Authority of India Limited (SAIL) vide Advt. No. BSP-21/26-27, dated 19.12.2026",
+  "organization": "SAIL — Careers",
+  "sourceId": "sail",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "engineering"
+  ],
+  "ageLimit": "Up to 35 years",
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-19",
+    "applyStart": null,
+    "lastDate": "2027-01-07",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News%20&%20Jobs_21122026_143925.pdf",
+    "official": "https://sailcareers.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-19",
+      "url": "https://aima-web-images.s3.ap-south-1.amazonaws.com/sailcareers.com/Downloads/BHILAI_News%20&%20Jobs_21122026_143925.pdf"
+    }
+  ],
+  "foundAt": "2026-12-21T10:47:08.066Z",
+  "updatedAt": "2026-12-21T11:06:25.790Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification",
+      "ageLimit",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "Closing Date for Submitting Online Application 07.01.2027",
+      "dates.notification": "Dt. 19/12/2026",
+      "ageLimit": "Upper Age Limit : 35 Years",
+      "qualifications": "eligibility conditions and satisfactory performance. All the Indian Nationals, who have completed 23-years of age and possess requisite educational/professional qualifications and work experience as hereunder, would be eligible to apply for"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Closing Date for Submitting Online Application 07.01.2027”\n• Notification date: from “Dt. 19/12/2026”\n• Age limit: from “Upper Age Limit : 35 Years”\n• Qualification: from “eligibility conditions and satisfactory performance. All the Indian Nationals, who have completed 23-years of age and possess requisite educational/professional qualifications and work experience as hereunder, would be eligible to apply for”",
+  "publishedAt": "2026-12-21T11:06:25.790Z"
+}
