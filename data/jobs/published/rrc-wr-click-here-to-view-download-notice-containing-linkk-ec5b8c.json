@@ -1,0 +1,56 @@
+{
+  "id": "ec5b8c0082",
+  "slug": "rrc-wr-click-here-to-view-download-notice-containing-linkk-ec5b8c",
+  "status": "published",
+  "title": "/ Notice containing linkk to the Call letter for Document Verification",
+  "organization": "RRC Western Railway (Mumbai)",
+  "sourceId": "rrc-wr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-11",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrc-wr.com/rrwc/Files/1a389cd2-1025-41f9-a114-44db756aa106.pdf",
+    "official": "https://www.rrc-wr.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-11",
+      "url": "https://www.rrc-wr.com/rrwc/Files/1a389cd2-1025-41f9-a114-44db756aa106.pdf"
+    },
+    {
+      "stage": "admit-card",
+      "date": "2026-12-22",
+      "url": "https://www.rrc-wr.com/rrwc/Files/1a389cd2-1025-41f9-a114-44db756aa106.pdf"
+    }
+  ],
+  "foundAt": "2026-12-22T19:25:28.805Z",
+  "updatedAt": "2026-12-22T19:44:43.512Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 11-12-2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 11-12-2026”",
+  "publishedAt": "2026-12-22T19:44:43.512Z"
+}

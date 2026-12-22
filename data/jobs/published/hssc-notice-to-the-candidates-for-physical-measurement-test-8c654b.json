@@ -1,0 +1,51 @@
+{
+  "id": "8c654b3747",
+  "slug": "hssc-notice-to-the-candidates-for-physical-measurement-test-8c654b",
+  "status": "published",
+  "title": "Notice to the Candidates for Physical Measurement Test (PMT) for MALE Constable (GD) and MALE Constable (Government Railway Police) Against Advertisement No. 01/2026, Category…",
+  "organization": "Haryana Staff Selection Commission (also Haryana Police)",
+  "sourceId": "hssc",
+  "level": "state",
+  "state": "HR",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-15",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-9d7a26790033/publicNotice",
+    "official": "https://hssc.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-15",
+      "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-9d7a26790033/publicNotice"
+    }
+  ],
+  "foundAt": "2026-12-22T19:25:28.805Z",
+  "updatedAt": "2026-12-22T19:44:43.512Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 15.12.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 15.12.2026”",
+  "publishedAt": "2026-12-22T19:44:43.512Z"
+}

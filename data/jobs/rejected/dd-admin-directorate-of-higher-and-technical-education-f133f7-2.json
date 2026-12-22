@@ -1,0 +1,49 @@
+{
+  "id": "f133f7302a",
+  "slug": "dd-admin-directorate-of-higher-and-technical-education-f133f7-2",
+  "status": "rejected",
+  "title": "Directorate of Higher and Technical Education",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "postgraduate"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-22",
+    "applyStart": null,
+    "lastDate": "2027-01-06",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/directorate-of-higher-and-technical-education-2/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-22T19:25:28.805Z",
+  "updatedAt": "2026-12-22T19:25:28.805Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date: 06/01/2027",
+      "dates.notification": "Date of publication: 22/12/2026",
+      "qualifications": "qualifications for the following post as Assistant Professor in Post Graduate Courses for a period of six months in Government College, Daman for the subject in Arts. 22/12/2026 06/01/2027 View (1 MB)"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last date: 06/01/2027”\n• Notification date: from “Date of publication: 22/12/2026”\n• Qualification: from “qualifications for the following post as Assistant Professor in Post Graduate Courses for a period of six months in Government College, Daman for the subject in Arts. 22/12/2026 06/01/2027 View (1 MB)”"
+}

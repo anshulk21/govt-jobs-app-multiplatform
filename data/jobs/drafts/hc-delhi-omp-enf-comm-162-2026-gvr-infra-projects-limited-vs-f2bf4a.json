@@ -1,0 +1,42 @@
+{
+  "id": "f2bf4a0c04",
+  "slug": "hc-delhi-omp-enf-comm-162-2026-gvr-infra-projects-limited-vs-f2bf4a",
+  "status": "draft",
+  "title": "OMP (ENF.) (COMM.) - 162/2026, GVR Infra Projects Limited Vs Ministry of Road Transport and Highways & ANR., Judgment Date 22.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-20",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/75222122026OMPENFCOMM1622026_193224.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-22T19:25:28.805Z",
+  "updatedAt": "2026-12-22T19:25:28.805Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 20.11.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 20.11.2026”"
+}

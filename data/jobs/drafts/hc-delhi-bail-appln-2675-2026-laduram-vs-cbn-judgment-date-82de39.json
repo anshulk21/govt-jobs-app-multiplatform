@@ -1,0 +1,42 @@
+{
+  "id": "82de395b53",
+  "slug": "hc-delhi-bail-appln-2675-2026-laduram-vs-cbn-judgment-date-82de39",
+  "status": "draft",
+  "title": "BAIL APPLN. - 2675/2026, LADURAM Vs CBN, Judgment date 22.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-11-04",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/59222122026BA26752026_214441.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-22T19:25:28.805Z",
+  "updatedAt": "2026-12-22T19:25:28.805Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 04th November, 2025"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 04th November, 2025”"
+}

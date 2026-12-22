@@ -1,0 +1,54 @@
+{
+  "id": "a3a411e484",
+  "slug": "ld-admin-the-department-of-women-child-development-invites-a3a411-2",
+  "status": "rejected",
+  "title": "The Department of Women & Child Development invites applications for seven positions at the OSC Kavaratti.",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": 1,
+  "qualifications": [
+    "diploma",
+    "law"
+  ],
+  "ageLimit": "25–45 years",
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-18",
+    "applyStart": null,
+    "lastDate": "2027-01-21",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://lakshadweep.gov.in/notice/the-department-of-women-child-development-invites-applications-for-seven-positions-at-the-osc-kavaratti/",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-22T19:25:28.805Z",
+  "updatedAt": "2026-12-22T19:25:28.805Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "vacancies",
+      "ageLimit",
+      "qualifications",
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.notification": "Dated:18.12.2026",
+      "vacancies": "Number of Positions 1",
+      "ageLimit": "Age Limit 25–45 years",
+      "qualifications": "Educational Qualification Degree/Diploma in Psychology/Psychiatry/Neurosciences with background in health sector. 8. Experience Preferably 3 years’ relevant experience. 9. Job Description / Duties & Responsibilities Provide psycho-social c",
+      "dates.lastDate": "Last date: 21/01/2027"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated:18.12.2026”\n• Vacancies: from “Number of Positions 1”\n• Age limit: from “Age Limit 25–45 years”\n• Qualification: from “Educational Qualification Degree/Diploma in Psychology/Psychiatry/Neurosciences with background in health sector. 8. Experience Preferably 3 years’ relevant experience. 9. Job Description / Duties & Responsibilities Provide psycho-social c”\n• Last date: from “Last date: 21/01/2027”"
+}

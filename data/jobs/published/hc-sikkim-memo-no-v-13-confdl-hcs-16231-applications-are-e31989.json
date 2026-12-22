@@ -1,0 +1,57 @@
+{
+  "id": "e31989e973",
+  "slug": "hc-sikkim-memo-no-v-13-confdl-hcs-16231-applications-are-e31989",
+  "status": "published",
+  "title": "Memo No.: V(13) Confdl./HCS/16231 Applications are hereby invited from eligible candidates with benchmark disabilities (Blindness and Low Vision) for filling up one (01) vacant…",
+  "organization": "High Court of Sikkim",
+  "sourceId": "hc-sikkim",
+  "level": "state",
+  "state": "SK",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "law"
+  ],
+  "ageLimit": null,
+  "fee": "₹600",
+  "dates": {
+    "notification": "2026-09-17",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hcs.gov.in/hcs/sites/default/files/Notification/Employment%20Notice%2022.12.2026.pdf",
+    "official": "https://hcs.gov.in/hcs/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-09-17",
+      "url": "https://hcs.gov.in/hcs/sites/default/files/Notification/Employment%20Notice%2022.12.2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-22T19:25:28.805Z",
+  "updatedAt": "2026-12-22T19:44:43.512Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "fee",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.notification": "dated 17.09.2026",
+      "fee": "Examination fees of ₹600/- shall be payable in favour of the Registrar General, High Court of Sikkim, by way of Account Payee Demand Draft of any Bank, payable at Gangtok, and shall be submitted along",
+      "qualifications": "eligibility criteria prescribed in the said Employment Notice. Accordingly, the present Employment Notice is being re-issued for recruitment to the same one (01) vacant post advertised earlier. The Employment Notice can be accessed by the e"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 17.09.2026”\n• Fee: from “Examination fees of ₹600/- shall be payable in favour of the Registrar General, High Court of Sikkim, by way of Account Payee Demand Draft of any Bank, payable at Gangtok, and shall be submitted along”\n• Qualification: from “eligibility criteria prescribed in the said Employment Notice. Accordingly, the present Employment Notice is being re-issued for recruitment to the same one (01) vacant post advertised earlier. The Employment Notice can be accessed by the e”",
+  "publishedAt": "2026-12-22T19:44:43.512Z"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "a6bbae859d",
+  "slug": "hc-sikkim-employment-notice-no-v-13-confdl-hcs-32-dated-17-a6bbae",
+  "status": "draft",
+  "title": "Employment Notice No. V(13) Confdl./HCS/32 (dated 17.09.2026) regarding Non fulfilment of eligibility criteria by all applications received under the category of Benchmark…",
+  "organization": "High Court of Sikkim",
+  "sourceId": "hc-sikkim",
+  "level": "state",
+  "state": "SK",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-09-17",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hcs.gov.in/hcs/sites/default/files/Notification/Notice%2022.12.2026.pdf",
+    "official": "https://hcs.gov.in/hcs/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-22T19:25:28.805Z",
+  "updatedAt": "2026-12-22T19:25:28.805Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 17.09.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 17.09.2026”"
+}
