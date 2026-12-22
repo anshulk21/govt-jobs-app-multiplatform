@@ -1,0 +1,56 @@
+{
+  "id": "21985e404f",
+  "slug": "goa-gssc-selection-list-mechanic-grade-i-diesel-22-12-2026-21985e",
+  "status": "published",
+  "title": "Selection list - Mechanic Grade I - Diesel - 22.12.2026(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-22",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/recruitment/candidates/selection-list/selection-list-mechanic-grade-i-diesel-22-12-2026.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-22",
+      "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/selection-list/selection-list-mechanic-grade-i-diesel-22-12-2026.pdf"
+    },
+    {
+      "stage": "result",
+      "date": "2026-12-22",
+      "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/selection-list/selection-list-mechanic-grade-i-diesel-22-12-2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-22T10:25:29.966Z",
+  "updatedAt": "2026-12-22T10:34:35.708Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 22/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 22/12/2026”",
+  "publishedAt": "2026-12-22T10:34:35.708Z"
+}
