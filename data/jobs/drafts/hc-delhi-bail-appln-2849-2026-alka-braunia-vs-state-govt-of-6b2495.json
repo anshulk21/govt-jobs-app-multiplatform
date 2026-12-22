@@ -1,0 +1,42 @@
+{
+  "id": "6b24951dbd",
+  "slug": "hc-delhi-bail-appln-2849-2026-alka-braunia-vs-state-govt-of-6b2495",
+  "status": "draft",
+  "title": "BAIL Appln. - 2849/2026, ALKA Braunia Vs State Govt. of NCT of Delhi, Judgment Date 21.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-12",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/60821122026BA28492026_172543.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-22T02:43:33.490Z",
+  "updatedAt": "2026-12-22T02:43:33.490Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 12.10.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 12.10.2026”"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "a204775f41",
+  "slug": "hc-madhya-pradesh-18-dec-2026-nitin-parikh-vs-srm-impex-a20477",
+  "status": "draft",
+  "title": "Nitin Parikh Vs SRM Impex Through Director Sudhir Maheshwari - MP/07626/2026 Bench Indore",
+  "organization": "High Court of Madhya Pradesh",
+  "sourceId": "hc-madhya-pradesh",
+  "level": "state",
+  "state": "MP",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-08",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://mphc.gov.in/storage/upload/indore/MPHCIND/2026/MP/7626/MP_7626_2026_FinalOrder_18-12-2026_digi.pdf",
+    "official": "https://mphc.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-22T02:43:33.490Z",
+  "updatedAt": "2026-12-22T02:43:33.490Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 7.1 Allow the přesent petition and set aside the impugned order dated 08/12/2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 7.1 Allow the přesent petition and set aside the impugned order dated 08/12/2026”"
+}

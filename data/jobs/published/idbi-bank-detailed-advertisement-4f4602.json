@@ -1,0 +1,47 @@
+{
+  "id": "4f460255c6",
+  "slug": "idbi-bank-detailed-advertisement-4f4602",
+  "status": "published",
+  "title": "Detailed Advertisement — IDBI Bank Current Openings",
+  "organization": "IDBI Bank — Current Openings",
+  "sourceId": "idbi-bank",
+  "level": "central",
+  "state": null,
+  "category": "Bank",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.idbi.bank.in/pdf/careers/Detailed-Advertisement-Internal-Ombudsman.pdf",
+    "official": "https://www.idbi.bank.in/idbi-bank-careers-current-openings.aspx",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://www.idbi.bank.in/pdf/careers/Detailed-Advertisement-Internal-Ombudsman.pdf"
+    }
+  ],
+  "foundAt": "2026-12-22T02:43:33.490Z",
+  "updatedAt": "2026-12-22T03:03:40.577Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [],
+    "evidence": {},
+    "reader": 2,
+    "tries": 1
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:",
+  "publishedAt": "2026-12-22T03:03:40.577Z"
+}

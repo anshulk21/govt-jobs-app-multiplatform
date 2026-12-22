@@ -1,0 +1,54 @@
+{
+  "id": "95787a10ed",
+  "slug": "nta-inviting-online-application-forms-for-the-common-95787a",
+  "status": "published",
+  "title": "Inviting Online Application Forms for the Common University Entrance Test [CUET (PG)] – 2027 for Admission to Postgraduate Programmes into Central Universities and Other…",
+  "organization": "National Testing Agency",
+  "sourceId": "nta",
+  "level": "central",
+  "state": null,
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": "₹500",
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": "2027-01-11",
+    "exam": "2027-03-02"
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf",
+    "official": "https://nta.ac.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://nta.ac.in/Download/Notice/Notice_20261221224400.pdf"
+    }
+  ],
+  "foundAt": "2026-12-22T02:43:33.490Z",
+  "updatedAt": "2026-12-22T03:03:40.577Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.exam",
+      "fee"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date for successful transaction of application fee (through Credit /Debit Card/Net Banking/UPI) 11 January 2027",
+      "dates.exam": "Date of Examination 2nd March 2027",
+      "fee": "application fee (through Credit /Debit Card/Net Banking/UPI) 11 January 2027(up to 11:50 PM) Late submission of online application form with late fee of Rs. 500/- Submission of online application Form"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last Date for successful transaction of application fee (through Credit /Debit Card/Net Banking/UPI) 11 January 2027”\n• Exam date: from “Date of Examination 2nd March 2027”\n• Fee: from “application fee (through Credit /Debit Card/Net Banking/UPI) 11 January 2027(up to 11:50 PM) Late submission of online application form with late fee of Rs. 500/- Submission of online application Form”",
+  "publishedAt": "2026-12-22T03:03:40.577Z"
+}

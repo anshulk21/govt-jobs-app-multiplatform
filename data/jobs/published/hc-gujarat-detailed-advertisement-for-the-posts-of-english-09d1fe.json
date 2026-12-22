@@ -1,0 +1,56 @@
+{
+  "id": "09d1feed06",
+  "slug": "hc-gujarat-detailed-advertisement-for-the-posts-of-english-09d1fe",
+  "status": "published",
+  "title": "Detailed Advertisement for the Posts of English Stenographer Grade-II on the Establishment of the High Court of Gujarat. [No.RC/1304/2026(ES2)]",
+  "organization": "High Court of Gujarat",
+  "sourceId": "hc-gujarat",
+  "level": "state",
+  "state": "GJ",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "graduate"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": "2026-12-28",
+    "lastDate": "2027-01-20",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_248.pdf",
+    "official": "https://gujarathighcourt.nic.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_248.pdf"
+    }
+  ],
+  "foundAt": "2026-12-22T02:43:33.490Z",
+  "updatedAt": "2026-12-22T03:03:40.577Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "Closing date for submission of Online Application 20/01/2027",
+      "dates.applyStart": "Starting date for submission of Online Application 28/12/2026",
+      "qualifications": "ELIGIBILITY CRITERIA : (as on the last date for submitting Online Application i.e. 20/01/2027) (a) Graduate from a recognized University. (b) Speed of 100 W.P.M. in English Short Hand (c) Knowledge of Computer operation Will have to pass En"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Closing date for submission of Online Application 20/01/2027”\n• Apply from: from “Starting date for submission of Online Application 28/12/2026”\n• Qualification: from “ELIGIBILITY CRITERIA : (as on the last date for submitting Online Application i.e. 20/01/2027) (a) Graduate from a recognized University. (b) Speed of 100 W.P.M. in English Short Hand (c) Knowledge of Computer operation Will have to pass En”",
+  "publishedAt": "2026-12-22T03:03:40.577Z"
+}

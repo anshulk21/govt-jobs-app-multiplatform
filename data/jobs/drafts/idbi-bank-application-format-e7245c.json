@@ -1,0 +1,44 @@
+{
+  "id": "e7245c684b",
+  "slug": "idbi-bank-application-format-e7245c",
+  "status": "draft",
+  "title": "Application Format — IDBI Bank Current Openings",
+  "organization": "IDBI Bank — Current Openings",
+  "sourceId": "idbi-bank",
+  "level": "central",
+  "state": null,
+  "category": "Bank",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "postgraduate"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.idbi.bank.in/pdf/careers/Application-Format-Internal-Ombudsman.pdf",
+    "official": "https://www.idbi.bank.in/idbi-bank-careers-current-openings.aspx",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-22T02:43:33.490Z",
+  "updatedAt": "2026-12-22T02:43:33.490Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "qualifications"
+    ],
+    "evidence": {
+      "qualifications": "Qualification: Qualification Year of Passing Subject / Specialization Graduation Post Graduation Professional Qualification Others 11. Particulars of Experience: Total (in years): ________________ Sr. No Post / Organisation details Period F"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Qualification: from “Qualification: Qualification Year of Passing Subject / Specialization Graduation Post Graduation Professional Qualification Others 11. Particulars of Experience: Total (in years): ________________ Sr. No Post / Organisation details Period F”"
+}
