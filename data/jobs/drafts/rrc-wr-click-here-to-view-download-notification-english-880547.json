@@ -1,0 +1,46 @@
+{
+  "id": "8805474d05",
+  "slug": "rrc-wr-click-here-to-view-download-notification-english-880547",
+  "status": "draft",
+  "title": "/ Notification (English) — RRC Western Railway (Mumbai)",
+  "organization": "RRC Western Railway (Mumbai)",
+  "sourceId": "rrc-wr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": "₹100, nil for some categories",
+  "dates": {
+    "notification": "2026-12-23",
+    "applyStart": null,
+    "lastDate": "2027-01-23",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrc-wr.com/rrwc/Files/60928f4f-87b3-45ae-b9de-21b00af013b4.pdf",
+    "official": "https://www.rrc-wr.com/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-23T19:05:31.463Z",
+  "updatedAt": "2026-12-23T19:05:31.463Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification",
+      "fee"
+    ],
+    "evidence": {
+      "dates.lastDate": "Closing Date and Time 23/01/2027",
+      "dates.notification": "Dated 23/12/2026",
+      "fee": "application fee (non-refundable) is ₹100/-. 3.2 No fee is required to be paid by SC/ST/PwBD/Women applicants. 3.3 The payment of the application fee must be made online only, through the payment gatew"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Closing Date and Time 23/01/2027”\n• Notification date: from “Dated 23/12/2026”\n• Fee: from “application fee (non-refundable) is ₹100/-. 3.2 No fee is required to be paid by SC/ST/PwBD/Women applicants. 3.3 The payment of the application fee must be made online only, through the payment gatew”"
+}

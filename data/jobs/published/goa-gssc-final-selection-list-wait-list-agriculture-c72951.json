@@ -1,0 +1,56 @@
+{
+  "id": "c7295173fb",
+  "slug": "goa-gssc-final-selection-list-wait-list-agriculture-c72951",
+  "status": "published",
+  "title": "Final Selection list-Wait list - Agriculture Assistant in Directorate of Agriculture - 23.12.2026(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-23",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/recruitment/candidates/selection-list/final-selection-list-wait-list-agriculture-asst-in-directorate-agriculture-23-12-2026.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-23",
+      "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/selection-list/final-selection-list-wait-list-agriculture-asst-in-directorate-agriculture-23-12-2026.pdf"
+    },
+    {
+      "stage": "result",
+      "date": "2026-12-23",
+      "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/selection-list/final-selection-list-wait-list-agriculture-asst-in-directorate-agriculture-23-12-2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-23T19:05:31.463Z",
+  "updatedAt": "2026-12-23T19:24:22.698Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 23/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 23/12/2026”",
+  "publishedAt": "2026-12-23T19:24:22.698Z"
+}

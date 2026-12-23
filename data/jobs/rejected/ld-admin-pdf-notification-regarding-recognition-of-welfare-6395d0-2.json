@@ -1,0 +1,43 @@
+{
+  "id": "6395d0f0e6",
+  "slug": "ld-admin-pdf-notification-regarding-recognition-of-welfare-6395d0-2",
+  "status": "rejected",
+  "title": "Notification Regarding Recognition of Welfare Institution under Section 15(6A) of the Immoral Traffic (Prevention) Act, 1956 (Gazette Vol.No 79)",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-16",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://cdn.s3waas.gov.in/s358238e9ae2dd305d79c2ebc8c1883422/uploads/2026/12/17980196089927.pdf",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-23T19:05:31.463Z",
+  "updatedAt": "2026-12-23T19:05:31.463Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 16.12.2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 16.12.2026”"
+}

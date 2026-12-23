@@ -1,0 +1,52 @@
+{
+  "id": "9720ce641a",
+  "slug": "mn-police-manipur-police-extends-last-date-for-submission-of-9720ce",
+  "status": "published",
+  "title": "Manipur Police Extends Last Date for Submission of Recruitment Application Forms Till December 31, 2026",
+  "organization": "Manipur — Police Recruitment Board",
+  "sourceId": "mn-police",
+  "level": "state",
+  "state": "MN",
+  "category": "Police",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-02",
+    "applyStart": null,
+    "lastDate": "2026-12-31",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://manipurpolice.gov.in/corrigendum-form-fill-up-last-date-31/",
+    "official": "https://manipurpolice.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-11-02",
+      "url": "https://manipurpolice.gov.in/corrigendum-form-fill-up-last-date-31/"
+    }
+  ],
+  "foundAt": "2026-12-23T19:05:31.463Z",
+  "updatedAt": "2026-12-23T19:24:22.698Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date for Submission of Recruitment Application Forms Till December 31, 2026",
+      "dates.notification": "dated 02/11/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last Date for Submission of Recruitment Application Forms Till December 31, 2026”\n• Notification date: from “dated 02/11/2026”",
+  "publishedAt": "2026-12-23T19:24:22.698Z"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "6a4a1e27de",
+  "slug": "hc-gujarat-notice-regarding-non-availability-of-hon-ble-mr-6a4a1e",
+  "status": "draft",
+  "title": "Notice regarding Non availability of Hon'ble Mr. Justice Devan M. Desai on 23.12.2026 and re-arrangement of taking up the matters of Hon'ble Court (Coram: Hon'ble Mr.Justice…",
+  "organization": "High Court of Gujarat",
+  "sourceId": "hc-gujarat",
+  "level": "state",
+  "state": "GJ",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-22",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Re-arrangement_Notice_NSKJ__DMD,J_NA_23.12.2026.pdf",
+    "official": "https://gujarathighcourt.nic.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-23T19:05:31.463Z",
+  "updatedAt": "2026-12-23T19:05:31.463Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 22/12/2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 22/12/2026”"
+}
