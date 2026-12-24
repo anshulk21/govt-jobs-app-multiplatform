@@ -1,0 +1,54 @@
+{
+  "id": "784f7efb1c",
+  "slug": "dd-admin-department-of-social-welfare-women-and-child-784f7e",
+  "status": "published",
+  "title": "Department of Social Welfare / Women and Child Development: Advertisement of the various post on short term contract basis",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": "18–40 years",
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-18",
+    "applyStart": null,
+    "lastDate": "2026-12-28",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/department-of-social-welfare-women-and-child-development-advertisement-of-the-various-post-on-short-term-contract-basis/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-18",
+      "url": "https://ddd.gov.in/notice/department-of-social-welfare-women-and-child-development-advertisement-of-the-various-post-on-short-term-contract-basis/"
+    }
+  ],
+  "foundAt": "2026-12-24T18:52:50.724Z",
+  "updatedAt": "2026-12-24T19:01:51.163Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "ageLimit",
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "ageLimit": "age limit for applicants is 18 to 40 years",
+      "dates.lastDate": "Last date: 28/12/2026",
+      "dates.notification": "Date of publication: 18/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Age limit: from “age limit for applicants is 18 to 40 years”\n• Last date: from “Last date: 28/12/2026”\n• Notification date: from “Date of publication: 18/12/2026”",
+  "publishedAt": "2026-12-24T19:01:51.163Z"
+}

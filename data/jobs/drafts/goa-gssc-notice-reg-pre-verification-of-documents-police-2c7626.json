@@ -1,0 +1,42 @@
+{
+  "id": "2c7626d3da",
+  "slug": "goa-gssc-notice-reg-pre-verification-of-documents-police-2c7626",
+  "status": "draft",
+  "title": "Notice reg. Pre-verification of documents - Police Constable - Male-Female and Police Constable - Armed Police(PDF, opens in the document viewer)",
+  "organization": "Goa Staff Selection Commission",
+  "sourceId": "goa-gssc",
+  "level": "state",
+  "state": "GA",
+  "category": "Subordinate Services",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-24",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gssc.goa.gov.in/docs/whats-new/notice-reg-pre-verification-documents-police-constable-male-female-police-constable-armed-police.pdf",
+    "official": "https://gssc.goa.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-24T18:52:50.724Z",
+  "updatedAt": "2026-12-24T18:52:50.724Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 24/12/2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 24/12/2026”"
+}
