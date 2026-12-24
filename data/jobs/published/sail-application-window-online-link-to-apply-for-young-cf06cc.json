@@ -1,0 +1,59 @@
+{
+  "id": "cf06cc10eb",
+  "slug": "sail-application-window-online-link-to-apply-for-young-cf06cc",
+  "status": "published",
+  "title": "Application window (Online Link) to apply for Young Professionals at Bhilai Steel Plant/Chandrapur Ferro Alloy Plant agst Advt. No. BSP-21/26-27",
+  "organization": "SAIL — Careers",
+  "sourceId": "sail",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "10th",
+    "engineering"
+  ],
+  "ageLimit": null,
+  "fee": "₹500",
+  "dates": {
+    "notification": "2026-12-19",
+    "applyStart": null,
+    "lastDate": "2027-01-07",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://sailcareers.com/SAIL2026YPBSPCFP/Default.aspx",
+    "official": "https://sailcareers.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-19",
+      "url": "https://sailcareers.com/SAIL2026YPBSPCFP/Default.aspx"
+    }
+  ],
+  "foundAt": "2026-12-24T10:35:09.281Z",
+  "updatedAt": "2026-12-24T10:54:56.463Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "fee",
+      "qualifications",
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "fee": "application fee + bank charges 01 GEN / OBC (NCL) / EWS / SC / ST / PwD Rs. 500/- + Bank Charges Before you pay • Read the undertaking and accept it • To edit Personal, Qualification and / or Experien",
+      "qualifications": "educational qualifications, experience and other information • Recent photograph (not more than 3 weeks old): jpg / jpeg, less than 50 KB • Signature with black / blue ink pen: jpg / jpeg, less than 20 KB Scanned documents (PDF, under 300 K",
+      "dates.lastDate": "Last date for applying online is 07-Jan-2027",
+      "dates.notification": "dated 19.12.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Fee: from “application fee + bank charges 01 GEN / OBC (NCL) / EWS / SC / ST / PwD Rs. 500/- + Bank Charges Before you pay • Read the undertaking and accept it • To edit Personal, Qualification and / or Experien”\n• Qualification: from “educational qualifications, experience and other information • Recent photograph (not more than 3 weeks old): jpg / jpeg, less than 50 KB • Signature with black / blue ink pen: jpg / jpeg, less than 20 KB Scanned documents (PDF, under 300 K”\n• Last date: from “Last date for applying online is 07-Jan-2027”\n• Notification date: from “dated 19.12.2026”",
+  "publishedAt": "2026-12-24T10:54:56.463Z"
+}

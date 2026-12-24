@@ -1,0 +1,58 @@
+{
+  "id": "cafc11edf2",
+  "slug": "od-optcl-advertisement-for-the-post-of-chief-general-manager-cafc11",
+  "status": "published",
+  "title": "Advertisement for the post of Chief General Manager (IT).",
+  "organization": "Odisha Power Transmission Corporation Ltd",
+  "sourceId": "od-optcl",
+  "level": "state",
+  "state": "OD",
+  "category": "Electricity",
+  "postName": null,
+  "vacancies": 1,
+  "qualifications": [
+    "engineering"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-24",
+    "applyStart": null,
+    "lastDate": "2027-01-23",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.optcl.co.in/Writereaddata/NewsArea/Advertisement_CGM%20(IT)_Updated.pdf",
+    "official": "https://www.optcl.co.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-24",
+      "url": "https://www.optcl.co.in/Writereaddata/NewsArea/Advertisement_CGM%20(IT)_Updated.pdf"
+    }
+  ],
+  "foundAt": "2026-12-24T10:35:09.281Z",
+  "updatedAt": "2026-12-24T10:54:56.463Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification",
+      "vacancies",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date of Receipt of Application 23.01.2027",
+      "dates.notification": "Dated: 24.12.2026",
+      "vacancies": "NO. OF POSTS 1",
+      "qualifications": "ESSENTIAL QUALIFICATION & EXPERIENCE: Sl. No Name of the Post Essential Qualification Experience 1 Chief General Manager (IT) Full Time Regular B.E. / B. Tech / B.Sc (Engg.) in relevant discipline / MCA / Integrated MCA from recognized Univ"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last Date of Receipt of Application 23.01.2027”\n• Notification date: from “Dated: 24.12.2026”\n• Vacancies: from “NO. OF POSTS 1”\n• Qualification: from “ESSENTIAL QUALIFICATION & EXPERIENCE: Sl. No Name of the Post Essential Qualification Experience 1 Chief General Manager (IT) Full Time Regular B.E. / B. Tech / B.Sc (Engg.) in relevant discipline / MCA / Integrated MCA from recognized Univ”",
+  "publishedAt": "2026-12-24T10:54:56.463Z"
+}
