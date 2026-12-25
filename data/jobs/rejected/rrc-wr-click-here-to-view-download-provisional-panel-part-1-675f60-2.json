@@ -1,0 +1,43 @@
+{
+  "id": "675f60d72e",
+  "slug": "rrc-wr-click-here-to-view-download-provisional-panel-part-1-675f60-2",
+  "status": "rejected",
+  "title": "/ Provisional Panel Part - 1 and category-wise cut-of Normalinsed Marks (%)",
+  "organization": "RRC Western Railway (Mumbai)",
+  "sourceId": "rrc-wr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2025-01-22",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrc-wr.com/rrwc/Files/d300d471-8dca-4cd2-a204-300633a5e3e0.pdf",
+    "official": "https://www.rrc-wr.com/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-25T18:47:19.025Z",
+  "updatedAt": "2026-12-25T18:47:19.025Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated 22-01-2025"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: old notice (newest date mentioned: 2025-01-22).",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated 22-01-2025”"
+}
