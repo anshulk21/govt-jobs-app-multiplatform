@@ -1,0 +1,42 @@
+{
+  "id": "0ba0521d58",
+  "slug": "hc-gujarat-notice-regarding-non-availability-of-hon-ble-mr-0ba052",
+  "status": "draft",
+  "title": "Notice regarding non availability of Hon'ble Mr. Justice Aniruddha P. Mayee and re-arrangement of Hon'ble Court (Coram: Hon'ble Mr. Justice P. M. Raval)on 28.12.2026.",
+  "organization": "High Court of Gujarat",
+  "sourceId": "hc-gujarat",
+  "level": "state",
+  "state": "GJ",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-22",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/Notice%20regarding%20non%20availability%20of%20Honble%20Mr.%20Justice%20Aniruddha%20P.%20Mayee%20and%20re-arrangement%20of%20Honble%20Court%20(Coram:%20Honble%20Mr.%20Justice%20P.%20M.%20Raval)on%2028.12.2026.pdf",
+    "official": "https://gujarathighcourt.nic.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-25T01:25:31.141Z",
+  "updatedAt": "2026-12-25T01:25:31.141Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 22/12/2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 22/12/2026”"
+}

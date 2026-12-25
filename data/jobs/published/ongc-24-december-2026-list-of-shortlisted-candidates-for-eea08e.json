@@ -1,0 +1,51 @@
+{
+  "id": "eea08e2fd5",
+  "slug": "ongc-24-december-2026-list-of-shortlisted-candidates-for-eea08e",
+  "status": "published",
+  "title": "List of shortlisted candidates for document verification – NAPS (Advt. No. ONGC/APPR/1/2026 Dated 29.10.2026) - ONGC Dehradun",
+  "organization": "ONGC",
+  "sourceId": "ongc",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-29",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ongcindia.com/documents/77751/2660534/NAPS-Dehradun241226.pdf/0a5a39d9-c8b5-af49-7e78-16b0573160e4",
+    "official": "https://ongcindia.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-10-29",
+      "url": "https://ongcindia.com/documents/77751/2660534/NAPS-Dehradun241226.pdf/0a5a39d9-c8b5-af49-7e78-16b0573160e4"
+    }
+  ],
+  "foundAt": "2026-12-25T01:25:31.141Z",
+  "updatedAt": "2026-12-25T01:44:33.794Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated 29.10.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated 29.10.2026”",
+  "publishedAt": "2026-12-25T01:44:33.794Z"
+}
