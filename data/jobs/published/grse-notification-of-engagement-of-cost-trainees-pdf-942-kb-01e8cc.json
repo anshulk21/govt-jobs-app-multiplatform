@@ -1,0 +1,52 @@
+{
+  "id": "01e8cc4831",
+  "slug": "grse-notification-of-engagement-of-cost-trainees-pdf-942-kb-01e8cc",
+  "status": "published",
+  "title": "GRSE Notification of Engagement of Cost Trainees ( | PDF | 942 KB | English)",
+  "organization": "GRSE — Careers",
+  "sourceId": "grse",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": "2026-12-24",
+    "lastDate": "2027-01-05",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://grse.in/career/PDFs/Engagement%20of%20Cost%20Trainees.pdf",
+    "official": "https://grse.in/career/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://grse.in/career/PDFs/Engagement%20of%20Cost%20Trainees.pdf"
+    }
+  ],
+  "foundAt": "2026-12-26T10:13:49.450Z",
+  "updatedAt": "2026-12-26T10:32:47.703Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart"
+    ],
+    "evidence": {
+      "dates.lastDate": "Closing Date for submission of application 05 Jan 2027",
+      "dates.applyStart": "Start Date for submission of application 24 Dec 2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Closing Date for submission of application 05 Jan 2027”\n• Apply from: from “Start Date for submission of application 24 Dec 2026”",
+  "publishedAt": "2026-12-26T10:32:47.703Z"
+}

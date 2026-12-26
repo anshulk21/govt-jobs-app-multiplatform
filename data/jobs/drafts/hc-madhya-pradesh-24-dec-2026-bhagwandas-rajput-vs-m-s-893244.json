@@ -1,0 +1,42 @@
+{
+  "id": "893244fdd7",
+  "slug": "hc-madhya-pradesh-24-dec-2026-bhagwandas-rajput-vs-m-s-893244",
+  "status": "draft",
+  "title": "Bhagwandas Rajput Vs M/S Pratibha Syntex Limited - WP/35128/2026 Bench Indore",
+  "organization": "High Court of Madhya Pradesh",
+  "sourceId": "hc-madhya-pradesh",
+  "level": "state",
+  "state": "MP",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-08-17",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://mphc.gov.in/storage/upload/indore/MPHCIND/2026/WP/35128/WP_35128_2026_FinalOrder_24-12-2026.pdf",
+    "official": "https://mphc.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-26T10:13:49.450Z",
+  "updatedAt": "2026-12-26T10:13:49.450Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 17.08.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 17.08.2026”"
+}

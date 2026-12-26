@@ -1,0 +1,53 @@
+{
+  "id": "dcba59efc4",
+  "slug": "ongc-26-december-2026-corrigendum-regarding-vacancies-for-dcba59",
+  "status": "published",
+  "title": "Corrigendum regarding vacancies for Northern Region-Dehradun work centre for Apprenticeship engagement",
+  "organization": "ONGC",
+  "sourceId": "ongc",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": 1,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-29",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ongcindia.com/documents/77751/2660534/Apprentics261226.pdf/3188bfbd-920b-c0d8-f25e-e1b8e365843d",
+    "official": "https://ongcindia.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-10-29",
+      "url": "https://ongcindia.com/documents/77751/2660534/Apprentics261226.pdf/3188bfbd-920b-c0d8-f25e-e1b8e365843d"
+    }
+  ],
+  "foundAt": "2026-12-26T10:13:49.450Z",
+  "updatedAt": "2026-12-26T10:32:47.703Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "vacancies"
+    ],
+    "evidence": {
+      "dates.notification": "Date of Notification: 29.10.2026",
+      "vacancies": "No. of Vacancies 1"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Date of Notification: 29.10.2026”\n• Vacancies: from “No. of Vacancies 1”",
+  "publishedAt": "2026-12-26T10:32:47.703Z"
+}

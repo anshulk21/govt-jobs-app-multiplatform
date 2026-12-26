@@ -1,0 +1,51 @@
+{
+  "id": "d228a359dd",
+  "slug": "ongc-26-december-2026-list-of-shortlisted-candidates-for-d228a3",
+  "status": "published",
+  "title": "List of shortlisted candidates for document verification – NAPS/NATS (Advt. No. ONGC/APPR/1/2026 Dated 29.10.2026) - ONGC Bokaro",
+  "organization": "ONGC",
+  "sourceId": "ongc",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-29",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ongcindia.com/documents/77751/2660534/bokaro261226.pdf/ef180c36-ddbc-bb74-d9a2-f06a95403035",
+    "official": "https://ongcindia.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-10-29",
+      "url": "https://ongcindia.com/documents/77751/2660534/bokaro261226.pdf/ef180c36-ddbc-bb74-d9a2-f06a95403035"
+    }
+  ],
+  "foundAt": "2026-12-26T10:13:49.450Z",
+  "updatedAt": "2026-12-26T10:32:47.703Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated 29.10.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated 29.10.2026”",
+  "publishedAt": "2026-12-26T10:32:47.703Z"
+}
