@@ -1,0 +1,50 @@
+{
+  "id": "bd2063ad5f",
+  "slug": "hc-madras-common-instructions-to-the-candidates-for-the-bd2063",
+  "status": "published",
+  "title": "\"Common Instructions to the candidates for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator)(iii) Transport Assistant / Chauffeur…",
+  "organization": "Madras High Court (also PY)",
+  "sourceId": "hc-madras",
+  "level": "state",
+  "state": "TN",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-27",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.mhc.tn.gov.in/recruitment/docs/COMMON%20INSTRUCTION%20TO%20THE%20CANDIDATES-Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf",
+    "official": "https://www.mhc.tn.gov.in/recruitment/login",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-27",
+      "url": "https://www.mhc.tn.gov.in/recruitment/docs/COMMON%20INSTRUCTION%20TO%20THE%20CANDIDATES-Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-27T05:55:56.882Z",
+  "updatedAt": "2026-12-27T06:15:06.375Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "DATED:27/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “DATED:27/12/2026”",
+  "publishedAt": "2026-12-27T06:15:06.375Z"
+}

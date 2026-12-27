@@ -1,0 +1,58 @@
+{
+  "id": "7c915827b2",
+  "slug": "hc-madras-notification-no-212-2026-dated-27-12-2026-for-the-7c9158",
+  "status": "published",
+  "title": "Notification No.212/2026 dated 27.12.2026 for the posts of (i) Junior Transcriptor (Typist) (ii) Photocopier Operator (Xerox Operator) (iii) Transport Assistant / Chauffeur…",
+  "organization": "Madras High Court (also PY)",
+  "sourceId": "hc-madras",
+  "level": "state",
+  "state": "TN",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": 1,
+  "qualifications": [],
+  "ageLimit": "Up to 53 years",
+  "fee": "₹500",
+  "dates": {
+    "notification": "2026-12-27",
+    "applyStart": null,
+    "lastDate": "2027-01-27",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf",
+    "official": "https://www.mhc.tn.gov.in/recruitment/login",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-27",
+      "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-27T05:55:56.882Z",
+  "updatedAt": "2026-12-27T06:15:06.375Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification",
+      "vacancies",
+      "ageLimit",
+      "fee"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date for submission of Online Application 27/01/2027",
+      "dates.notification": "DATED:27/12/2026",
+      "vacancies": "No. of vacancies 1",
+      "ageLimit": "maximum age limit 53 Years",
+      "fee": "EXAMINATION FEE : Sl. No. Category Amount (i) BC/BCM/MBC&DC/OTHERS/UR Rs.500/- for each post (ii) SC/SC(A)/ST (Fee exemption is applicable only to SC/SC(A)/ ST candidates belonging to the State of Tam"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last date for submission of Online Application 27/01/2027”\n• Notification date: from “DATED:27/12/2026”\n• Vacancies: from “No. of vacancies 1”\n• Age limit: from “maximum age limit 53 Years”\n• Fee: from “EXAMINATION FEE : Sl. No. Category Amount (i) BC/BCM/MBC&DC/OTHERS/UR Rs.500/- for each post (ii) SC/SC(A)/ST (Fee exemption is applicable only to SC/SC(A)/ ST candidates belonging to the State of Tam”",
+  "publishedAt": "2026-12-27T06:15:06.375Z"
+}
