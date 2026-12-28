@@ -1,0 +1,62 @@
+{
+  "id": "b456714fe4",
+  "slug": "cochin-shipyard-1-notification-for-engagement-of-interns-b45671",
+  "status": "published",
+  "title": "Notification for Engagement of Interns under the Prime Minister Internship Scheme (PMIS). 13-01-2027 Cksru (Kolkata)",
+  "organization": "Cochin Shipyard — Careers",
+  "sourceId": "cochin-shipyard",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "iti",
+    "diploma",
+    "medical"
+  ],
+  "ageLimit": "18–25 years",
+  "fee": "nil for some categories",
+  "dates": {
+    "notification": null,
+    "applyStart": "2026-12-29",
+    "lastDate": "2027-01-13",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://cochinshipyard.in/careerdetail/career_locations/837",
+    "official": "https://cochinshipyard.in/Careers",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://cochinshipyard.in/careerdetail/career_locations/837"
+    }
+  ],
+  "foundAt": "2026-12-28T11:45:35.160Z",
+  "updatedAt": "2026-12-28T12:04:50.140Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart",
+      "ageLimit",
+      "fee",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date of Online Application: 13.01.2027",
+      "dates.applyStart": "Commencement of Online Application: 29.12.2026",
+      "ageLimit": "Age 18-25 years",
+      "fee": "APPLICATION FEE: Nil X. General (i) Applicants must ensure that they meet the eligibility requirements by checking the scheme details at https://pminternship.mca.gov.in. (ii) CSL reserves the right t",
+      "qualifications": "ELIGIBILITY CRITERIA: Criteria Education I(A) a. Pass in XIIth standard / ITI (National Trade Certificate - NTC). I (B) a. Pass in Xth standard. b. Pass in ITI (National Trade Certificate - NTC). -- 1 of 5 -- 2 | P a g e I (C) a. A Dipl"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last Date of Online Application: 13.01.2027”\n• Apply from: from “Commencement of Online Application: 29.12.2026”\n• Age limit: from “Age 18-25 years”\n• Fee: from “APPLICATION FEE: Nil X. General (i) Applicants must ensure that they meet the eligibility requirements by checking the scheme details at https://pminternship.mca.gov.in. (ii) CSL reserves the right t”\n• Qualification: from “ELIGIBILITY CRITERIA: Criteria Education I(A) a. Pass in XIIth standard / ITI (National Trade Certificate - NTC). I (B) a. Pass in Xth standard. b. Pass in ITI (National Trade Certificate - NTC). -- 1 of 5 -- 2 | P a g e I (C) a. A Dipl”",
+  "publishedAt": "2026-12-28T12:04:50.140Z"
+}

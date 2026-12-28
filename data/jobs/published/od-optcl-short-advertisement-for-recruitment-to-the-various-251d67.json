@@ -1,0 +1,50 @@
+{
+  "id": "251d6786fe",
+  "slug": "od-optcl-short-advertisement-for-recruitment-to-the-various-251d67",
+  "status": "published",
+  "title": "Short Advertisement for Recruitment to the various posts in OPTCL.",
+  "organization": "Odisha Power Transmission Corporation Ltd",
+  "sourceId": "od-optcl",
+  "level": "state",
+  "state": "OD",
+  "category": "Electricity",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-28",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.optcl.co.in/Writereaddata/NewsArea/Short%20Advertisement.pdf",
+    "official": "https://www.optcl.co.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-28",
+      "url": "https://www.optcl.co.in/Writereaddata/NewsArea/Short%20Advertisement.pdf"
+    }
+  ],
+  "foundAt": "2026-12-28T11:45:35.160Z",
+  "updatedAt": "2026-12-28T12:04:50.140Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 28.12.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 28.12.2026”",
+  "publishedAt": "2026-12-28T12:04:50.140Z"
+}
