@@ -1,0 +1,51 @@
+{
+  "id": "fb39c5eaf0",
+  "slug": "ongc-29-december-2026-list-of-shortlisted-candidates-for-fb39c5",
+  "status": "published",
+  "title": "List of shortlisted candidates for document verification – NAPS/NATS (Advt. No. ONGC/APPR/1/2026 dated 29.10.2026) - ONGC Rajahmundry Asset",
+  "organization": "ONGC",
+  "sourceId": "ongc",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-28",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ongcindia.com/documents/77751/2660534/Rajahmundry291226.pdf/e6085589-80a5-344e-0d07-371883e70be2",
+    "official": "https://ongcindia.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-28",
+      "url": "https://ongcindia.com/documents/77751/2660534/Rajahmundry291226.pdf/e6085589-80a5-344e-0d07-371883e70be2"
+    }
+  ],
+  "foundAt": "2026-12-29T07:19:19.598Z",
+  "updatedAt": "2026-12-29T07:38:43.783Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 28/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 28/12/2026”",
+  "publishedAt": "2026-12-29T07:38:43.783Z"
+}

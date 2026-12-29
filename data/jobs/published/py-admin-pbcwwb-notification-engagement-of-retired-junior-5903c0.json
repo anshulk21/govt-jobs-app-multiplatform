@@ -1,0 +1,50 @@
+{
+  "id": "5903c04adb",
+  "slug": "py-admin-pbcwwb-notification-engagement-of-retired-junior-5903c0",
+  "status": "published",
+  "title": "PBCWWB - Notification - Engagement of Retired Junior Accounts Officer in this Board on Contract basis - Reg.",
+  "organization": "Government of Puducherry",
+  "sourceId": "py-admin",
+  "level": "ut",
+  "state": "PY",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": "2027-01-08",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://py.gov.in/pbcwwb-notification-engagement-retired-junior-accounts-officer-board-contract-basis-reg",
+    "official": "https://py.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://py.gov.in/pbcwwb-notification-engagement-retired-junior-accounts-officer-board-contract-basis-reg"
+    }
+  ],
+  "foundAt": "2026-12-29T07:19:19.598Z",
+  "updatedAt": "2026-12-29T07:38:43.783Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date 08-01-2027"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last Date 08-01-2027”",
+  "publishedAt": "2026-12-29T07:38:43.783Z"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "b017aa5bf0",
+  "slug": "hc-delhi-w-p-c-19366-2026-mohd-asraf-ali-vs-municipal-b017aa",
+  "status": "draft",
+  "title": "W.P.(C) - 19366/2026, MOHD Asraf ALI Vs Municipal Corporation of Delhi and ORS., Judgment Date 24.12.2026",
+  "organization": "Delhi High Court",
+  "sourceId": "hc-delhi",
+  "level": "ut",
+  "state": "DL",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-07-01",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://delhihighcourt.nic.in/app/showFileJudgment/PMS24122026CW193662026_213423.pdf",
+    "official": "https://delhihighcourt.nic.in/web/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-29T07:19:19.598Z",
+  "updatedAt": "2026-12-29T07:19:19.598Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 1st July, 2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 1st July, 2026”"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2e0904b6ca",
+  "slug": "dd-admin-central-procurement-branch-dnh-dd-purchase-of-2e0904-2",
+  "status": "rejected",
+  "title": "Central Procurement Branch, DNH & DD: Purchase of Diclofenac Gel for U-AAM and AAM Centre of Daman District under Directorate of Medical and Health Service, DNH and DD",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-28",
+    "applyStart": null,
+    "lastDate": "2027-01-18",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/central-procurement-branch-dnh-dd-purchase-of-diclofenac-gel-for-u-aam-and-aam-centre-of-daman-district-under-directorate-of-medical-and-health-service-dnh-and-dd/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-29T07:19:19.598Z",
+  "updatedAt": "2026-12-29T07:19:19.598Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "End Date : 18.01.2027",
+      "dates.notification": "Dated: 28.12.2026"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “End Date : 18.01.2027”\n• Notification date: from “Dated: 28.12.2026”"
+}
