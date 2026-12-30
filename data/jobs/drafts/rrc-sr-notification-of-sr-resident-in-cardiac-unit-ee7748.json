@@ -1,0 +1,49 @@
+{
+  "id": "ee7748b490",
+  "slug": "rrc-sr-notification-of-sr-resident-in-cardiac-unit-ee7748",
+  "status": "draft",
+  "title": "Notification of Sr. Resident in Cardiac Unit",
+  "organization": "RRC Southern Railway (Chennai)",
+  "sourceId": "rrc-sr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "diploma",
+    "graduate",
+    "postgraduate",
+    "medical"
+  ],
+  "ageLimit": "33–40 years",
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrcmas.in/downloads/notification_Sr.Residency.pdf",
+    "official": "https://www.rrcmas.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-30T17:06:37.448Z",
+  "updatedAt": "2026-12-30T17:06:37.448Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "ageLimit",
+      "qualifications"
+    ],
+    "evidence": {
+      "ageLimit": "age limit from 33 to 40 years",
+      "qualifications": "Educational Qualification SR. RESIDENT IN CARDIAC ANAESTHESIOLOGY 1 POST-GRADUATE DEGREE /DM/DNB OR DIPLOMA IN CONCERNED SPECIALTY FROM UNIVERSITY RECOGNIZED BY STATE/CENTRAL GOVERNMENT. SR. RESIDENT IN CARDIOLOGY 2 SR. RESIDENT IN CARDIAC"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Age limit: from “age limit from 33 to 40 years”\n• Qualification: from “Educational Qualification SR. RESIDENT IN CARDIAC ANAESTHESIOLOGY 1 POST-GRADUATE DEGREE /DM/DNB OR DIPLOMA IN CONCERNED SPECIALTY FROM UNIVERSITY RECOGNIZED BY STATE/CENTRAL GOVERNMENT. SR. RESIDENT IN CARDIOLOGY 2 SR. RESIDENT IN CARDIAC”"
+}

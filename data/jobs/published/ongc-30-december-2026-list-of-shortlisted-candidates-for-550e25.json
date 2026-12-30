@@ -1,0 +1,51 @@
+{
+  "id": "550e25584a",
+  "slug": "ongc-30-december-2026-list-of-shortlisted-candidates-for-550e25",
+  "status": "published",
+  "title": "List of shortlisted candidates for document verification – NAPS/NATS (Advt. No. ONGC/APPR/1/2026 dated 29.10.2026) - ONGC Tripura Asset",
+  "organization": "ONGC",
+  "sourceId": "ongc",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-29",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ongcindia.com/documents/77751/2660534/tripura301226.pdf/db795122-82e9-c0a7-c5f3-b4f0dd78ab60",
+    "official": "https://ongcindia.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-10-29",
+      "url": "https://ongcindia.com/documents/77751/2660534/tripura301226.pdf/db795122-82e9-c0a7-c5f3-b4f0dd78ab60"
+    }
+  ],
+  "foundAt": "2026-12-30T17:06:37.448Z",
+  "updatedAt": "2026-12-30T17:26:42.089Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 29.10.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 29.10.2026”",
+  "publishedAt": "2026-12-30T17:26:42.089Z"
+}

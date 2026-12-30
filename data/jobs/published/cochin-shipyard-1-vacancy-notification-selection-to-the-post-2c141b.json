@@ -1,0 +1,58 @@
+{
+  "id": "2c141be721",
+  "slug": "cochin-shipyard-1-vacancy-notification-selection-to-the-post-2c141b",
+  "status": "published",
+  "title": "Vacancy Notification - Selection to the post of Chief Executive Officer on Fixed Term Basis at Hooghly Cochin Shipyard Limited 16-01-2027 CSL (KOCHI)",
+  "organization": "Cochin Shipyard — Careers",
+  "sourceId": "cochin-shipyard",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "diploma"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-30",
+    "applyStart": "2026-12-30",
+    "lastDate": "2027-01-16",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://cochinshipyard.in/careerdetail/career_locations/838",
+    "official": "https://cochinshipyard.in/Careers",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-30",
+      "url": "https://cochinshipyard.in/careerdetail/career_locations/838"
+    }
+  ],
+  "foundAt": "2026-12-30T17:06:37.448Z",
+  "updatedAt": "2026-12-30T17:26:42.089Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart",
+      "dates.notification",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date of Online Application : 16 January 2027",
+      "dates.applyStart": "Commencement of Online Application : 30 December 2026",
+      "dates.notification": "dated 30 December 2026",
+      "qualifications": "Educational Qualification, Experience and Job Requirements: - Name of the Post: Chief Executive Officer on fixed term basis Educational Qualification Experience Essential: Bachelor’s Degree in Naval Architecture / Marine Engineering / Mecha"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Last Date of Online Application : 16 January 2027”\n• Apply from: from “Commencement of Online Application : 30 December 2026”\n• Notification date: from “dated 30 December 2026”\n• Qualification: from “Educational Qualification, Experience and Job Requirements: - Name of the Post: Chief Executive Officer on fixed term basis Educational Qualification Experience Essential: Bachelor’s Degree in Naval Architecture / Marine Engineering / Mecha”",
+  "publishedAt": "2026-12-30T17:26:42.089Z"
+}

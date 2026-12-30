@@ -1,0 +1,51 @@
+{
+  "id": "ec9ca523a0",
+  "slug": "ongc-30-december-2026-list-of-shortlisted-candidates-for-ec9ca5",
+  "status": "published",
+  "title": "List of shortlisted candidates for document verification – NAPS/NATS (Advt. No. ONGC/APPR/1/2026 dated 29.10.2026) - ONGC Ankleshwar Asset",
+  "organization": "ONGC",
+  "sourceId": "ongc",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-29",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ongcindia.com/documents/77751/2659209/apprentices-result-ankleshwarDec.pdf/891cc0d8-9b56-dec5-153e-a7d190a80e98",
+    "official": "https://ongcindia.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-10-29",
+      "url": "https://ongcindia.com/documents/77751/2659209/apprentices-result-ankleshwarDec.pdf/891cc0d8-9b56-dec5-153e-a7d190a80e98"
+    }
+  ],
+  "foundAt": "2026-12-30T17:06:37.448Z",
+  "updatedAt": "2026-12-30T17:26:42.089Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated 29.10.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated 29.10.2026”",
+  "publishedAt": "2026-12-30T17:26:42.089Z"
+}

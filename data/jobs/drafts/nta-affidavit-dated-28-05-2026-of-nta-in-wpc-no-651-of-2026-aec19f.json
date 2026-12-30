@@ -1,0 +1,42 @@
+{
+  "id": "aec19fa8be",
+  "slug": "nta-affidavit-dated-28-05-2026-of-nta-in-wpc-no-651-of-2026-aec19f",
+  "status": "draft",
+  "title": "Affidavit Dated 28.05.2026 of NTA in WPC No.651 of 2026 before Supreme Court",
+  "organization": "National Testing Agency",
+  "sourceId": "nta",
+  "level": "central",
+  "state": null,
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-05-25",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://nta.ac.in/Download/Notice/Notice_20261230211416.pdf",
+    "official": "https://nta.ac.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-30T17:06:37.448Z",
+  "updatedAt": "2026-12-30T17:06:37.448Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 25.05.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 25.05.2026”"
+}

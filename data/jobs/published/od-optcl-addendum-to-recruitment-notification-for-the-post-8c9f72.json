@@ -1,0 +1,51 @@
+{
+  "id": "8c9f72fdcf",
+  "slug": "od-optcl-addendum-to-recruitment-notification-for-the-post-8c9f72",
+  "status": "published",
+  "title": "Addendum to Recruitment Notification for the Post of CGM (IT).",
+  "organization": "Odisha Power Transmission Corporation Ltd",
+  "sourceId": "od-optcl",
+  "level": "state",
+  "state": "OD",
+  "category": "Electricity",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-24",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.optcl.co.in/Writereaddata/NewsArea/Addendum%20Notice.pdf",
+    "official": "https://www.optcl.co.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-24",
+      "url": "https://www.optcl.co.in/Writereaddata/NewsArea/Addendum%20Notice.pdf"
+    }
+  ],
+  "foundAt": "2026-12-30T17:06:37.448Z",
+  "updatedAt": "2026-12-30T17:26:42.089Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 24.12.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 24.12.2026”",
+  "publishedAt": "2026-12-30T17:26:42.089Z"
+}

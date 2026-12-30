@@ -1,0 +1,50 @@
+{
+  "id": "4eb6f78b94",
+  "slug": "icmr-notice-for-interview-for-various-faculty-positions-4eb6f7",
+  "status": "published",
+  "title": "Notice for interview for various Faculty Positions which refers to Adv.No.ICMR/Rectt./ BMHRC/Faculty/01/2026-RPCell dated. 15.06.2026 at BMHRC, Bhopal",
+  "organization": "ICMR",
+  "sourceId": "icmr",
+  "level": "central",
+  "state": null,
+  "category": "Health",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-30",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798624216_noticeforinterviewbmhrcfacultypositions2026.pdf",
+    "official": "https://www.icmr.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-30",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798624216_noticeforinterviewbmhrcfacultypositions2026.pdf"
+    }
+  ],
+  "foundAt": "2026-12-30T17:06:37.448Z",
+  "updatedAt": "2026-12-30T17:26:42.089Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "Dated 30th December, 2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated 30th December, 2026”",
+  "publishedAt": "2026-12-30T17:26:42.089Z"
+}

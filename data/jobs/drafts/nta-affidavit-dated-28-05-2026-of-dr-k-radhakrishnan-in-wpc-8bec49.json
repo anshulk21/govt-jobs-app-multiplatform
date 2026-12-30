@@ -1,0 +1,46 @@
+{
+  "id": "8bec497967",
+  "slug": "nta-affidavit-dated-28-05-2026-of-dr-k-radhakrishnan-in-wpc-8bec49",
+  "status": "draft",
+  "title": "Affidavit Dated 28.05.2026 of Dr. K. Radhakrishnan in WPC No.651 of 2026 before Supreme Court",
+  "organization": "National Testing Agency",
+  "sourceId": "nta",
+  "level": "central",
+  "state": null,
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [
+    "medical"
+  ],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-05-28",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://nta.ac.in/Download/Notice/Notice_20261230211502.pdf",
+    "official": "https://nta.ac.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-30T17:06:37.448Z",
+  "updatedAt": "2026-12-30T17:06:37.448Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.notification": "DATED: 28.05.2026",
+      "qualifications": "Eligibility Test for admission to undergraduate medical courses (MBBS, BDS, etc.) in all Medical Institutions across the country, as per the norms set out 2 2 -- 7 of 23 -- in relevant Graduate Medical Regulations of Medical Council of In"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “DATED: 28.05.2026”\n• Qualification: from “Eligibility Test for admission to undergraduate medical courses (MBBS, BDS, etc.) in all Medical Institutions across the country, as per the norms set out 2 2 -- 7 of 23 -- in relevant Graduate Medical Regulations of Medical Council of In”"
+}
