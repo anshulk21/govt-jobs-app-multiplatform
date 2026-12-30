@@ -1,0 +1,42 @@
+{
+  "id": "af1cc9fe25",
+  "slug": "hc-gujarat-high-court-notification-no-a-2403-2026-42-dated-af1cc9",
+  "status": "draft",
+  "title": "High Court Notification No.A.2403 2026[42] dated 29122026 Nomination of JOs in NDPS Courts",
+  "organization": "High Court of Gujarat",
+  "sourceId": "hc-gujarat",
+  "level": "state",
+  "state": "GJ",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-07-16",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://gujarathighcourt.nic.in/hccms/sites/default/files/miscnotifications/NOTIFICATIONNo.A.2403_2026[42]%20dated%2029122026.pdf",
+    "official": "https://gujarathighcourt.nic.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-29T23:45:43.100Z",
+  "updatedAt": "2026-12-29T23:45:43.100Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 16.07.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 16.07.2026”"
+}

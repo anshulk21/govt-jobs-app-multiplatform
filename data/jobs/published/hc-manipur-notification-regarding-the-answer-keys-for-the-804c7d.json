@@ -1,0 +1,56 @@
+{
+  "id": "804c7d3904",
+  "slug": "hc-manipur-notification-regarding-the-answer-keys-for-the-804c7d",
+  "status": "published",
+  "title": "Notification regarding the Answer Keys for the written Examination held on 27th December, 2027 for recruitment to the post of System Assistant.",
+  "organization": "High Court of Manipur",
+  "sourceId": "hc-manipur",
+  "level": "state",
+  "state": "MN",
+  "category": "High Court",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": "2027-01-08",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://hcmimphal.nic.in/Documents/Answer%20key%20for%20System%20Assistant_0001.pdf",
+    "official": "https://hcmimphal.nic.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://hcmimphal.nic.in/Documents/Answer%20key%20for%20System%20Assistant_0001.pdf"
+    },
+    {
+      "stage": "answer-key",
+      "date": "2026-12-29",
+      "url": "https://hcmimphal.nic.in/Documents/Answer%20key%20for%20System%20Assistant_0001.pdf"
+    }
+  ],
+  "foundAt": "2026-12-29T23:45:43.100Z",
+  "updatedAt": "2026-12-30T00:05:04.213Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.lastDate": "last date for submission of claims/objections is 8th January, 2027"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “last date for submission of claims/objections is 8th January, 2027”",
+  "publishedAt": "2026-12-30T00:05:04.213Z"
+}

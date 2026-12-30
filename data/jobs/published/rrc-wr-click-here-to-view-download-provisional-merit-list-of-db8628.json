@@ -1,0 +1,53 @@
+{
+  "id": "db8628bdef",
+  "slug": "rrc-wr-click-here-to-view-download-provisional-merit-list-of-db8628",
+  "status": "published",
+  "title": "/ Provisional Merit List of Employees Qualified for Document Verification",
+  "organization": "RRC Western Railway (Mumbai)",
+  "sourceId": "rrc-wr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrc-wr.com/rrwc/Files/8573fbf6-6e64-4344-8ab1-39e3285eb589.pdf",
+    "official": "https://www.rrc-wr.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://www.rrc-wr.com/rrwc/Files/8573fbf6-6e64-4344-8ab1-39e3285eb589.pdf"
+    },
+    {
+      "stage": "result",
+      "date": "2026-12-29",
+      "url": "https://www.rrc-wr.com/rrwc/Files/8573fbf6-6e64-4344-8ab1-39e3285eb589.pdf"
+    }
+  ],
+  "foundAt": "2026-12-29T23:45:43.100Z",
+  "updatedAt": "2026-12-30T00:05:04.213Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [],
+    "evidence": {},
+    "reader": 2,
+    "tries": 1
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:",
+  "publishedAt": "2026-12-30T00:05:04.213Z"
+}
