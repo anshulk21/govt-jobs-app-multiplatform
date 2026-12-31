@@ -1,0 +1,52 @@
+{
+  "id": "cee561aa70",
+  "slug": "dd-admin-office-of-the-child-development-project-officer-cee561",
+  "status": "published",
+  "title": "Office of the Child Development Project Officer: Advertisement for the Posts of Palna Cum Crèche Worker and Palna Cum Crèche Helper",
+  "organization": "Administration of Dadra & Nagar Haveli and Daman & Diu",
+  "sourceId": "dd-admin",
+  "level": "ut",
+  "state": "DD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-12-29",
+    "applyStart": null,
+    "lastDate": "2027-01-12",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ddd.gov.in/notice/office-of-the-child-development-project-officer-advertisement-for-the-posts-of-palna-cum-creche-worker-and-palna-cum-creche-helper/",
+    "official": "https://ddd.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-12-29",
+      "url": "https://ddd.gov.in/notice/office-of-the-child-development-project-officer-advertisement-for-the-posts-of-palna-cum-creche-worker-and-palna-cum-creche-helper/"
+    }
+  ],
+  "foundAt": "2026-12-31T06:40:31.463Z",
+  "updatedAt": "2026-12-31T07:04:12.280Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date: 12/01/2027",
+      "dates.notification": "Date of publication: 29/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last date: 12/01/2027”\n• Notification date: from “Date of publication: 29/12/2026”",
+  "publishedAt": "2026-12-31T07:04:12.280Z"
+}
