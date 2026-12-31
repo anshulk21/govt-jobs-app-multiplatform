@@ -1,0 +1,52 @@
+{
+  "id": "22d5a81fc0",
+  "slug": "ibps-nabfid-recruitment-of-officers-senior-analyst-grade-on-22d5a8",
+  "status": "published",
+  "title": "NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Registration From 31-Dec-2026",
+  "organization": "Institute of Banking Personnel Selection",
+  "sourceId": "ibps",
+  "level": "central",
+  "state": null,
+  "category": "Bank",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": "2026-12-31",
+    "lastDate": "2027-02-05",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ibpsreg.ibps.in/naboftnov26/",
+    "official": "https://www.ibps.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://ibpsreg.ibps.in/naboftnov26/"
+    }
+  ],
+  "foundAt": "2026-12-31T17:18:49.888Z",
+  "updatedAt": "2026-12-31T17:27:58.242Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date for printing your application 05/02/2027",
+      "dates.applyStart": "Commencement of online registration of application 31/12/2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last date for printing your application 05/02/2027”\n• Apply from: from “Commencement of online registration of application 31/12/2026”",
+  "publishedAt": "2026-12-31T17:27:58.242Z"
+}
