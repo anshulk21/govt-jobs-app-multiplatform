@@ -1,0 +1,61 @@
+{
+  "id": "79ca172327",
+  "slug": "ld-admin-engagement-of-sector-export-transport-under-the-79ca17",
+  "status": "published",
+  "title": "Engagement of Sector Export (Transport) under the State Support Mission (SSM) of NITI Aayog- Re-Notification",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": 1,
+  "qualifications": [
+    "diploma",
+    "postgraduate"
+  ],
+  "ageLimit": "Up to 50 years",
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-29",
+    "applyStart": null,
+    "lastDate": "2027-02-01",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://lakshadweep.gov.in/notice/engagement-of-sector-export-transport-under-the-state-support-mission-ssm-of-niti-aayog-re-notification/",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-10-29",
+      "url": "https://lakshadweep.gov.in/notice/engagement-of-sector-export-transport-under-the-state-support-mission-ssm-of-niti-aayog-re-notification/"
+    }
+  ],
+  "foundAt": "2027-01-01T17:33:05.178Z",
+  "updatedAt": "2027-01-01T17:54:29.419Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "vacancies",
+      "ageLimit",
+      "qualifications",
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.notification": "Dated 29.10.2026",
+      "vacancies": "Number of positions 1",
+      "ageLimit": "Age Limit Candidate should be below 50 years",
+      "qualifications": "qualification Essential Master’s Degree in Shipping Management, Maritime Studies, Port and Shipping Management, Maritime Transport, Logistics and Supply Chain Management, or an MBA/Post Graduate Diploma in Management with specialisation in",
+      "dates.lastDate": "Last date: 01/02/2027"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated 29.10.2026”\n• Vacancies: from “Number of positions 1”\n• Age limit: from “Age Limit Candidate should be below 50 years”\n• Qualification: from “qualification Essential Master’s Degree in Shipping Management, Maritime Studies, Port and Shipping Management, Maritime Transport, Logistics and Supply Chain Management, or an MBA/Post Graduate Diploma in Management with specialisation in”\n• Last date: from “Last date: 01/02/2027”",
+  "publishedAt": "2027-01-01T17:54:29.419Z"
+}

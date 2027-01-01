@@ -1,0 +1,45 @@
+{
+  "id": "0369584eb5",
+  "slug": "ld-admin-interview-of-the-shortlisted-candidates-for-036958-2",
+  "status": "rejected",
+  "title": "Interview of the shortlisted candidates for selection for the position Sector Experts in IT & Data Analytics and Tourism",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2027-01-01",
+    "applyStart": null,
+    "lastDate": "2027-01-05",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://lakshadweep.gov.in/notice/interview-of-the-shortlisted-candidates-for-selection-for-the-position-sector-experts-in-it-data-analytics-and-tourism/",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2027-01-01T17:33:05.178Z",
+  "updatedAt": "2027-01-01T17:33:05.178Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "dates.lastDate"
+    ],
+    "evidence": {
+      "dates.notification": "Dated: 01.01.2027",
+      "dates.lastDate": "Last date: 05/01/2027"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “Dated: 01.01.2027”\n• Last date: from “Last date: 05/01/2027”"
+}

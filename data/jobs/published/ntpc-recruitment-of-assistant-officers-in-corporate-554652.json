@@ -1,0 +1,52 @@
+{
+  "id": "554652907a",
+  "slug": "ntpc-recruitment-of-assistant-officers-in-corporate-554652",
+  "status": "published",
+  "title": "Recruitment of Assistant Officers in Corporate Communication ›",
+  "organization": "NTPC",
+  "sourceId": "ntpc",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": null,
+    "applyStart": "2026-12-29",
+    "lastDate": "2027-01-12",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ntpc.co.in/node/4114",
+    "official": "https://ntpc.co.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://ntpc.co.in/node/4114"
+    }
+  ],
+  "foundAt": "2027-01-01T17:33:05.178Z",
+  "updatedAt": "2027-01-01T17:54:29.419Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date to Apply 12 Jan 2027",
+      "dates.applyStart": "Application Start Date 29 Dec 2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last Date to Apply 12 Jan 2027”\n• Apply from: from “Application Start Date 29 Dec 2026”",
+  "publishedAt": "2027-01-01T17:54:29.419Z"
+}

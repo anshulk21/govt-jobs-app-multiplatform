@@ -1,0 +1,45 @@
+{
+  "id": "584a3da2e7",
+  "slug": "ld-admin-department-of-ayush-mission-nam-kavaratti-selection-584a3d-2",
+  "status": "rejected",
+  "title": "Department of AYUSH Mission (NAM),Kavaratti – Selection of candidates for the contract posts",
+  "organization": "Lakshadweep Administration",
+  "sourceId": "ld-admin",
+  "level": "ut",
+  "state": "LD",
+  "category": "Other",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2027-01-01",
+    "applyStart": null,
+    "lastDate": "2027-01-07",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://lakshadweep.gov.in/notice/department-of-ayush-mission-namkavaratti-selection-of-candidates-for-the-contract-posts/",
+    "official": "https://lakshadweep.gov.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2027-01-01T17:33:05.178Z",
+  "updatedAt": "2027-01-01T17:33:05.178Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last date: 07/01/2027",
+      "dates.notification": "Date of publication: 01/01/2027"
+    },
+    "reader": 2
+  },
+  "notes": "Rejected automatically: general notice from an administration website.",
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last date: 07/01/2027”\n• Notification date: from “Date of publication: 01/01/2027”"
+}
