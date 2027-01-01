@@ -1,0 +1,50 @@
+{
+  "id": "75c423f181",
+  "slug": "ongc-31-december-2026-list-of-shortlisted-candidates-for-75c423",
+  "status": "published",
+  "title": "List of shortlisted candidates for Apprenticeship Training – NAPS/NATS (Advt. No. ONGC/APPR/1/2026 Dated: 29.10.2026) ONGC Delhi",
+  "organization": "ONGC",
+  "sourceId": "ongc",
+  "level": "central",
+  "state": null,
+  "category": "PSU",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-10-29",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://ongcindia.com/documents/77751/2659209/resultNAPS-NATS-delhi.pdf/617fb798-f6e9-8768-0c5e-5859cd166dac",
+    "official": "https://ongcindia.com/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-10-29",
+      "url": "https://ongcindia.com/documents/77751/2659209/resultNAPS-NATS-delhi.pdf/617fb798-f6e9-8768-0c5e-5859cd166dac"
+    }
+  ],
+  "foundAt": "2026-12-31T23:41:49.068Z",
+  "updatedAt": "2027-01-01T00:01:24.303Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 29.10.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 29.10.2026”",
+  "publishedAt": "2027-01-01T00:01:24.303Z"
+}

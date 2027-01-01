@@ -1,0 +1,42 @@
+{
+  "id": "4996fd6b00",
+  "slug": "pb-pspcl-tentative-schedule-for-online-computer-based-test-4996fd",
+  "status": "draft",
+  "title": "Tentative Schedule for Online Computer-Based Test (CBT) for Selection of Apprenticeship in Lineman Trade (Session 2026-27)",
+  "organization": "Punjab State Power Corporation Ltd",
+  "sourceId": "pb-pspcl",
+  "level": "state",
+  "state": "PB",
+  "category": "Electricity",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-11-30",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://home.pspcl.in/LatestNewsDoc/PSPCL_Public_Notice_Exam_Schedule_Feb2027-31_12_2026_04_26_09.pdf",
+    "official": "https://www.pspcl.in/",
+    "apply": null
+  },
+  "timeline": [],
+  "foundAt": "2026-12-31T23:41:49.068Z",
+  "updatedAt": "2026-12-31T23:41:49.068Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.notification": "dated 30.11.2026"
+    },
+    "reader": 2
+  },
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 30.11.2026”"
+}

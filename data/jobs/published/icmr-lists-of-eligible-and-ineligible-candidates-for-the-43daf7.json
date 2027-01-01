@@ -1,0 +1,52 @@
+{
+  "id": "43daf7ef94",
+  "slug": "icmr-lists-of-eligible-and-ineligible-candidates-for-the-43daf7",
+  "status": "published",
+  "title": "Lists of eligible and ineligible candidates, for the posts of Director at ICMR-NITM, Belagavi; ICMR-NIHR South; ICMR-NIHR North; ICMR-RMNIHR, Patna and ICMR-NIMR, New Delhi…",
+  "organization": "ICMR",
+  "sourceId": "icmr",
+  "level": "central",
+  "state": null,
+  "category": "Health",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2026-04-22",
+    "applyStart": null,
+    "lastDate": "2027-01-04",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.icmr.gov.in/post/lists-of-eligible-and-ineligible-candidates-for-the-posts-of-director-at-icmr-nitm-belagavi-icmr-nihr-south-icmr-nihr-north-icmr-rmnihr-patna-and-icmr-nimr-new-delhi-against-advt-no-icmr-dir-02-2026-r-pcell-dated-02-11-2026",
+    "official": "https://www.icmr.gov.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2026-04-22",
+      "url": "https://www.icmr.gov.in/post/lists-of-eligible-and-ineligible-candidates-for-the-posts-of-director-at-icmr-nitm-belagavi-icmr-nihr-south-icmr-nihr-north-icmr-rmnihr-patna-and-icmr-nimr-new-delhi-against-advt-no-icmr-dir-02-2026-r-pcell-dated-02-11-2026"
+    }
+  ],
+  "foundAt": "2026-12-31T23:41:49.068Z",
+  "updatedAt": "2027-01-01T00:01:24.303Z",
+  "extraction": {
+    "method": "page-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Last Date: January 4, 2027",
+      "dates.notification": "dated 22.04.2026"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the notice page automatically. Check each value against the notification:\n• Last date: from “Last Date: January 4, 2027”\n• Notification date: from “dated 22.04.2026”",
+  "publishedAt": "2027-01-01T00:01:24.303Z"
+}
