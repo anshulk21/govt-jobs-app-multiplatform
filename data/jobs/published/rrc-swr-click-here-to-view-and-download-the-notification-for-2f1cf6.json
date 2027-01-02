@@ -1,0 +1,54 @@
+{
+  "id": "2f1cf6ea1f",
+  "slug": "rrc-swr-click-here-to-view-and-download-the-notification-for-2f1cf6",
+  "status": "published",
+  "title": "and the Notification for Sports Quota(Open Advertisement) Recruitment for the year 2026-27 over SWR",
+  "organization": "RRC South Western Railway (Hubballi)",
+  "sourceId": "rrc-swr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": "18–25 years",
+  "fee": "₹500, ₹400",
+  "dates": {
+    "notification": null,
+    "applyStart": null,
+    "lastDate": "2027-01-31",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrchubli.in/pdf/Sports%20Quota(OA)%20Notification%202026-27%20DRAFT%20CorrectedFINAL.pdf",
+    "official": "https://www.rrchubli.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": null,
+      "url": "https://www.rrchubli.in/pdf/Sports%20Quota(OA)%20Notification%202026-27%20DRAFT%20CorrectedFINAL.pdf"
+    }
+  ],
+  "foundAt": "2027-01-02T06:39:17.410Z",
+  "updatedAt": "2027-01-02T06:58:57.998Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "ageLimit",
+      "fee"
+    ],
+    "evidence": {
+      "dates.lastDate": "Closing date and time 23.59 hours of 31.01.2027",
+      "ageLimit": "Age Limit- The candidates should be between 18 and 25 years",
+      "fee": "EXAMINATION FEE/ MODE OF PAYMENT/EXEMPTIONS: (1) The examination fee for all candidates except those mentioned in para (ii) below : Rs.500/- (Five Hundred only) with a provision for refunding Rs.400"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Closing date and time 23.59 hours of 31.01.2027”\n• Age limit: from “Age Limit- The candidates should be between 18 and 25 years”\n• Fee: from “EXAMINATION FEE/ MODE OF PAYMENT/EXEMPTIONS: (1) The examination fee for all candidates except those mentioned in para (ii) below : Rs.500/- (Five Hundred only) with a provision for refunding Rs.400”",
+  "publishedAt": "2027-01-02T06:58:57.998Z"
+}

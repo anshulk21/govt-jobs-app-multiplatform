@@ -1,0 +1,65 @@
+{
+  "id": "59a5abe6ed",
+  "slug": "rrc-swr-click-here-to-view-and-download-the-notification-for-59a5ab",
+  "status": "published",
+  "title": "and the Notification for filling up of posts in Level-2 against Cultural Quota Recruitment for the year 2026-27 over SWR",
+  "organization": "RRC South Western Railway (Hubballi)",
+  "sourceId": "rrc-swr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": 1,
+  "qualifications": [
+    "10th",
+    "12th",
+    "iti",
+    "diploma",
+    "graduate",
+    "postgraduate"
+  ],
+  "ageLimit": "Up to 40 years",
+  "fee": "₹500, ₹400",
+  "dates": {
+    "notification": "2027-01-02",
+    "applyStart": null,
+    "lastDate": null,
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrchubli.in/pdf/Cultural%20Quota(OA)%20Notification%202026-27%20DRAFT.pdf",
+    "official": "https://www.rrchubli.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2027-01-02",
+      "url": "https://www.rrchubli.in/pdf/Cultural%20Quota(OA)%20Notification%202026-27%20DRAFT.pdf"
+    }
+  ],
+  "foundAt": "2027-01-02T06:39:17.410Z",
+  "updatedAt": "2027-01-02T06:58:57.998Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.notification",
+      "vacancies",
+      "ageLimit",
+      "fee",
+      "qualifications"
+    ],
+    "evidence": {
+      "dates.notification": "dated 02.01.2027",
+      "vacancies": "No. of Posts 1",
+      "ageLimit": "upper age limit of 40 years",
+      "fee": "EXAMINATION FEE: (I) The examination fee for all candidates except those mentioned in para (II) below : Rs.500/- (Five Hundred only) with a provision for refunding Rs.400/- to those who actually appea",
+      "qualifications": "QUALIFICATIONS: 2.1 Minimum Prescribed Educational Qualification: Post Essential Minimum Prescribed Qualification Level-2 (I) Passed 12th (+2 stage) or its equivalent examination with not less than 50% marks in the aggregate (50% marks in"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Notification date: from “dated 02.01.2027”\n• Vacancies: from “No. of Posts 1”\n• Age limit: from “upper age limit of 40 years”\n• Fee: from “EXAMINATION FEE: (I) The examination fee for all candidates except those mentioned in para (II) below : Rs.500/- (Five Hundred only) with a provision for refunding Rs.400/- to those who actually appea”\n• Qualification: from “QUALIFICATIONS: 2.1 Minimum Prescribed Educational Qualification: Post Essential Minimum Prescribed Qualification Level-2 (I) Passed 12th (+2 stage) or its equivalent examination with not less than 50% marks in the aggregate (50% marks in”",
+  "publishedAt": "2027-01-02T06:58:57.998Z"
+}

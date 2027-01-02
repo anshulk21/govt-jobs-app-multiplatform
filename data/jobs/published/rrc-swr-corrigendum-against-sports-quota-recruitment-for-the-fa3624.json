@@ -1,0 +1,55 @@
+{
+  "id": "fa36240b79",
+  "slug": "rrc-swr-corrigendum-against-sports-quota-recruitment-for-the-fa3624",
+  "status": "published",
+  "title": "CORRIGENDUM against Sports Quota Recruitment for the year 2026-27 over SWR",
+  "organization": "RRC South Western Railway (Hubballi)",
+  "sourceId": "rrc-swr",
+  "level": "central",
+  "state": null,
+  "category": "Railway",
+  "postName": null,
+  "vacancies": null,
+  "qualifications": [],
+  "ageLimit": null,
+  "fee": null,
+  "dates": {
+    "notification": "2027-01-02",
+    "applyStart": "2027-01-02",
+    "lastDate": "2027-01-31",
+    "exam": null
+  },
+  "howToApply": null,
+  "links": {
+    "notification": "https://www.rrchubli.in/pdf/CORRIGENDUM(Sports%20Quota).pdf",
+    "official": "https://www.rrchubli.in/",
+    "apply": null
+  },
+  "timeline": [
+    {
+      "stage": "notification",
+      "date": "2027-01-02",
+      "url": "https://www.rrchubli.in/pdf/CORRIGENDUM(Sports%20Quota).pdf"
+    }
+  ],
+  "foundAt": "2027-01-02T06:39:17.410Z",
+  "updatedAt": "2027-01-02T06:58:57.998Z",
+  "extraction": {
+    "method": "pdf-regex",
+    "fields": [
+      "dates.lastDate",
+      "dates.applyStart",
+      "dates.notification"
+    ],
+    "evidence": {
+      "dates.lastDate": "Closing Date of Application 31.01.2027",
+      "dates.applyStart": "Opening Date of Application 02.01.2027",
+      "dates.notification": "dated 02.01.2027"
+    },
+    "reader": 2
+  },
+  "autoPublished": true,
+  "quiet": true,
+  "review": "Read from the PDF automatically. Check each value against the notification:\n• Last date: from “Closing Date of Application 31.01.2027”\n• Apply from: from “Opening Date of Application 02.01.2027”\n• Notification date: from “dated 02.01.2027”",
+  "publishedAt": "2027-01-02T06:58:57.998Z"
+}
